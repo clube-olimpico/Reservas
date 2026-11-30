@@ -108,6 +108,13 @@
           "DiasParaExibir": 3,
           "DiasParaLimpar": 3,
           "DuracaoPermitida": "1_2",
+          "HorarioNobre": {
+            "apenas1h": true,
+            "apenasDuplas": true,
+            "dias": "seg_sex",
+            "fim": 23,
+            "inicio": 18
+          },
           "Horarios": {
             "Aulas": {
               "Quadra1": {
@@ -4472,24 +4479,13 @@
             "ativo": true,
             "classe": "B",
             "email": "jog@gamail.com",
+            "fcmTokens": {
+              "elos0X2aPudqFe2O5mtJAl:APA91bGl6htdVG9ervqZ5t9RW0AAGVZFKGRgO__b1yOR_OSOvloJL-BPF_7uhNBgz6o13qQtCcix5BlNw-7nrN9Bk6jALuUtZG-HhgcBC7l4-rQ5oKJjQ3I": true
+            },
             "genero": "MASCULINO",
             "isPro": false,
             "niver": "01/01/2001",
             "nomeCompleto": "ADRIANO GOMES FEITOSA",
-            "notificacoes": {
-              "-P7bA0QUrYdIr3o6lSTQ": {
-                "adversario": "Alex",
-                "categoria": "convite_recusado",
-                "detalhe": "Segunda-feira, das 14:00 às 15:00 hs, na quadra 1 - coberta",
-                "timestamp": 1795953530809
-              },
-              "-P7bCwON83SH0SImbEuu": {
-                "adversario": "Alex",
-                "categoria": "convite_recusado",
-                "detalhe": "Segunda-feira, das 14:00 às 15:00 hs, na quadra 1 - coberta",
-                "timestamp": 1795954296585
-              }
-            },
             "participaRanking": true,
             "receber_notificacoes": true,
             "socio": "titular",
@@ -6337,13 +6333,26 @@
             "ativo": true,
             "classe": "B",
             "email": "a@a",
-            "fcmToken": "fjicZVWf6Q6rvQz4PQzPNT:APA91bHccENeLPvHnmM--jCU4fYD7XLJGVcASrL7trzaj_pDC4IIHuxG-MDnxRxkVCueTbr7C8swwizn4KYIz7A7L44W2i7mFvwHJr-PMybgajfau8jqw8o",
-            "fcmTokens": {
-              "fjicZVWf6Q6rvQz4PQzPNT:APA91bHccENeLPvHnmM--jCU4fYD7XLJGVcASrL7trzaj_pDC4IIHuxG-MDnxRxkVCueTbr7C8swwizn4KYIz7A7L44W2i7mFvwHJr-PMybgajfau8jqw8o": true
-            },
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALEX DE SOUZA",
+            "notificacoes": {
+              "-P7dDXCyn0AtM0fYP4hf": {
+                "categoria": "remocao_jogador",
+                "detalhe": "A partida do dia 30/11/2026, das 15:00 às 16:00 na quadra 1 - coberta, foi cancelada pelo organizador.",
+                "timestamp": 1795988005881
+              },
+              "-P7dDlPuHPDD4VVE9_Uo": {
+                "categoria": "remocao_jogador",
+                "detalhe": "A partida do dia 30/11/2026, das 15:00 às 16:00 na quadra 1 - coberta, foi cancelada pelo organizador.",
+                "timestamp": 1795988068149
+              },
+              "-P7dEpNX9jTj6DkFdeEZ": {
+                "categoria": "remocao_jogador",
+                "detalhe": "A partida do dia 30/11/2026, das 15:00 às 16:00 na quadra 1 - coberta, foi cancelada pelo organizador.",
+                "timestamp": 1795988346524
+              }
+            },
             "participaRanking": true,
             "socio": "titular",
             "whatsapp": "(99) 99999-9999"
@@ -6362,428 +6371,6 @@
           }
         },
         "logs_acesso": {
-          "2026-11-22": {
-            "-P71mY7O9ciV7uJtCf-n": {
-              "entrada": 1795343135377,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795343483663,
-              "status": "offline",
-              "ultimaAtividade": 1795343181921,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P71msEWKnUQT38wvqz_": {
-              "entrada": 1795343222054,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795343247242,
-              "status": "offline",
-              "ultimaAtividade": 1795343222281,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P71n0bAL1kVFtv36Sd4": {
-              "entrada": 1795343260336,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795343320208,
-              "status": "offline",
-              "ultimaAtividade": 1795343312454,
-              "usuario": "ALEX DE MINAUR",
-              "usuarioId": "-P6PzeqDro67SATdozyv",
-              "vinculo": "titular"
-            },
-            "-P71nJwp9Qb6BCZPwN_i": {
-              "entrada": 1795343339552,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795343741919,
-              "status": "offline",
-              "ultimaAtividade": 1795343440978,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P71pZ-1xKJAy3XP-H9O": {
-              "entrada": 1795343925261,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Android App",
-              "saida": 1795344231669,
-              "status": "offline",
-              "ultimaAtividade": 1795344227331,
-              "usuario": "ALEX DE SOUZA",
-              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
-              "vinculo": "titular"
-            },
-            "-P71pawPwZY8c4fzXM6K": {
-              "entrada": 1795343937427,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795344211236,
-              "status": "offline",
-              "ultimaAtividade": 1795344199019,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P71qlUB6A6GwMvAK8vW": {
-              "entrada": 1795344242590,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Android App",
-              "saida": 1795344307881,
-              "status": "offline",
-              "ultimaAtividade": 1795344242590,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P71qnfBwoHkbGf8jERi": {
-              "entrada": 1795344251821,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795344591650,
-              "status": "offline",
-              "ultimaAtividade": 1795344531318,
-              "usuario": "CARLOS ALCARAZ",
-              "usuarioId": "-P6Pq1yd4QuveqJVmNGU",
-              "vinculo": "titular"
-            },
-            "-P71rNoJQTZ3hRb9Y4gd": {
-              "entrada": 1795344403967,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Android Web",
-              "saida": 1795344426061,
-              "status": "offline",
-              "ultimaAtividade": 1795344418009,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P71u3R9HSW84PgOwKhk": {
-              "entrada": 1795345106924,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795345113573,
-              "status": "offline",
-              "ultimaAtividade": 1795345106924,
-              "usuario": "CARLOS ALCARAZ",
-              "usuarioId": "-P6Pq1yd4QuveqJVmNGU",
-              "vinculo": "titular"
-            },
-            "-P72B5onV06qldj_D8pe": {
-              "entrada": 1795349835012,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Android App",
-              "saida": 1795349870016,
-              "status": "offline",
-              "ultimaAtividade": 1795349849076,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P73OBtjz3U-wB5C8HTl": {
-              "entrada": 1795370044981,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Android App",
-              "saida": 1795370135910,
-              "status": "offline",
-              "ultimaAtividade": 1795370045989,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P73OEH5U4xh_xMAqCCV": {
-              "entrada": 1795370054865,
-              "motivoSaida": "Saída manual",
-              "plataforma": "iPhone PWA",
-              "saida": 1795370062229,
-              "status": "offline",
-              "ultimaAtividade": 1795370055821,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P73OJ1O-_e9qnzuFlrY": {
-              "entrada": 1795370074343,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "iPhone PWA",
-              "saida": 1795370381238,
-              "status": "offline",
-              "ultimaAtividade": 1795370314560,
-              "usuario": "ALEX DE SOUZA",
-              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
-              "vinculo": "titular"
-            },
-            "-P73OaH5NN7jmneYd88p": {
-              "entrada": 1795370148906,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Android App",
-              "saida": 1795370214833,
-              "status": "offline",
-              "ultimaAtividade": 1795370148906,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P73R_alFj19ZE1hAdbA": {
-              "entrada": 1795370932565,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Android App",
-              "saida": 1795370938784,
-              "status": "offline",
-              "ultimaAtividade": 1795370933002,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P73RdIVUBSFFAkLDoYg": {
-              "entrada": 1795370947696,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Android App",
-              "saida": 1795370976379,
-              "status": "offline",
-              "ultimaAtividade": 1795370947696,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P73XcMIxkXI77_xdC2R": {
-              "entrada": 1795372516989,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795372557623,
-              "status": "offline",
-              "ultimaAtividade": 1795372517214,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P73YQngCxHDYVY47_wu": {
-              "entrada": 1795372727420,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Android App",
-              "saida": 1795372760079,
-              "status": "offline",
-              "ultimaAtividade": 1795372727939,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P73Y_odnWW4x2khbyAq": {
-              "entrada": 1795372768715,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795372776036,
-              "status": "offline",
-              "ultimaAtividade": 1795372768943,
-              "usuario": "CARLOS ALCARAZ",
-              "usuarioId": "-P6Pq1yd4QuveqJVmNGU",
-              "vinculo": "titular"
-            },
-            "-P73YdRWc91g1EQcvEtj": {
-              "entrada": 1795372783560,
-              "motivoSaida": "Inatividade",
-              "perfis": {
-                "Árbitro": true
-              },
-              "plataforma": "Web PC",
-              "saida": 1795373247652,
-              "status": "offline",
-              "ultimaAtividade": 1795372946912,
-              "usuario": "ALICE ALMEIDA PEREIRA",
-              "usuarioId": "-OwsQrS3a_T8Pf8JQxLY",
-              "vinculo": "titular"
-            },
-            "-P73YkoAWd3WKqTCKNl3": {
-              "entrada": 1795372813902,
-              "motivoSaida": "Saída manual",
-              "perfis": {
-                "Árbitro": true
-              },
-              "plataforma": "Web PC",
-              "saida": 1795372845539,
-              "status": "offline",
-              "ultimaAtividade": 1795372833712,
-              "usuario": "ALICE ALMEIDA PEREIRA",
-              "usuarioId": "-OwsQrS3a_T8Pf8JQxLY",
-              "vinculo": "titular"
-            },
-            "-P73hDHAQpNOC0-ZvnLs": {
-              "entrada": 1795375293745,
-              "motivoSaida": "Saída manual",
-              "perfis": {
-                "Árbitro": true
-              },
-              "plataforma": "Web PC",
-              "saida": 1795375304011,
-              "status": "offline",
-              "ultimaAtividade": 1795375293745,
-              "usuario": "ALICE ALMEIDA PEREIRA",
-              "usuarioId": "-OwsQrS3a_T8Pf8JQxLY",
-              "vinculo": "titular"
-            },
-            "-P73hjCWOxuo7nLrbhFJ": {
-              "entrada": 1795375428336,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Android App",
-              "saida": 1795375451853,
-              "status": "offline",
-              "ultimaAtividade": 1795375428779,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P73hqQEasX3sTy3c2l5": {
-              "entrada": 1795375458149,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795375765796,
-              "status": "offline",
-              "ultimaAtividade": 1795375458364,
-              "usuario": "CARLOS ALCARAZ",
-              "usuarioId": "-P6Pq1yd4QuveqJVmNGU",
-              "vinculo": "titular"
-            },
-            "-P73xzxnQhjKI10CtwPn": {
-              "entrada": 1795379691453,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Android App",
-              "saida": 1795379704258,
-              "status": "offline",
-              "ultimaAtividade": 1795379692109,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P74YVdgkP7LDmNccK_p": {
-              "entrada": 1795389524740,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795390020057,
-              "status": "offline",
-              "ultimaAtividade": 1795389711794,
-              "usuario": "CARLOS ALCARAZ",
-              "usuarioId": "-P6Pq1yd4QuveqJVmNGU",
-              "vinculo": "titular"
-            },
-            "-P74_EPQccgwScRCJapw": {
-              "entrada": 1795389978320,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Android App",
-              "saida": 1795389993049,
-              "status": "offline",
-              "ultimaAtividade": 1795389978320,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P74_FqT4DdE-T5pSo0a": {
-              "entrada": 1795389984252,
-              "motivoSaida": "App fechado / Desconexão",
-              "perfis": {
-                "Professor": true,
-                "Árbitro": true
-              },
-              "plataforma": "iPhone PWA",
-              "saida": 1795390042024,
-              "status": "offline",
-              "ultimaAtividade": 1795390023183,
-              "usuario": "VANIA TABORDA",
-              "usuarioId": "-OwsQvyOzfcs0l55dRE2",
-              "vinculo": "titular"
-            },
-            "-P74dM6TM-p4Hnv5GRpJ": {
-              "entrada": 1795391058450,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Android App",
-              "saida": 1795391074679,
-              "status": "offline",
-              "ultimaAtividade": 1795391059200,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P74i2ITcOYijUuRAB0R": {
-              "entrada": 1795392290154,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Web PC",
-              "saida": 1795397504434,
-              "status": "offline",
-              "ultimaAtividade": 1795392290154,
-              "usuario": "CARLOS ALCARAZ",
-              "usuarioId": "-P6Pq1yd4QuveqJVmNGU",
-              "vinculo": "titular"
-            },
-            "-P74uQZj1RprvFu-Xkn_": {
-              "entrada": 1795395535291,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795395994993,
-              "status": "offline",
-              "ultimaAtividade": 1795395694984,
-              "usuario": "CARLOS ALCARAZ",
-              "usuarioId": "-P6Pq1yd4QuveqJVmNGU",
-              "vinculo": "titular"
-            },
-            "-P75-ylN6GRxe8vVLfdv": {
-              "entrada": 1795397252323,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795397503841,
-              "status": "offline",
-              "ultimaAtividade": 1795397494674,
-              "usuario": "CARLOS ALCARAZ",
-              "usuarioId": "-P6Pq1yd4QuveqJVmNGU",
-              "vinculo": "titular"
-            },
-            "-P750zMniGpYn5m93SSE": {
-              "entrada": 1795397515125,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795397624470,
-              "status": "offline",
-              "ultimaAtividade": 1795397618469,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P751RJ4NIHJFDaeBkbQ": {
-              "entrada": 1795397633449,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795397642168,
-              "status": "offline",
-              "ultimaAtividade": 1795397633636,
-              "usuario": "ALESSANDRO ROMERO XAVIER",
-              "usuarioId": "-OwsQrGGmuPBaD-rCgIg",
-              "vinculo": "titular"
-            },
-            "-P751WxUZdjzOQFcp-7j": {
-              "entrada": 1795397656592,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795398003265,
-              "status": "offline",
-              "ultimaAtividade": 1795397703256,
-              "usuario": "ALEXANDRE CAMARGO",
-              "usuarioId": "-OwsQrNLH_WQE5_SCVCl",
-              "vinculo": "titular"
-            },
-            "-P751rBiBo3rVfwquySA": {
-              "entrada": 1795397743515,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Android App",
-              "saida": 1795397749445,
-              "status": "offline",
-              "ultimaAtividade": 1795397744497,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            }
-          },
           "2026-11-23": {
             "-P76h4_64yFzKGQ09No0": {
               "entrada": 1795425589753,
@@ -7649,6 +7236,162 @@
               "usuario": "ALEX DE SOUZA",
               "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
               "vinculo": "titular"
+            },
+            "-P7cnrSTrA6f76Gpgb2R": {
+              "entrada": 1795981015055,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1795981020983,
+              "status": "offline",
+              "ultimaAtividade": 1795981015055,
+              "usuario": "ALEX DE SOUZA",
+              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
+              "vinculo": "titular"
+            },
+            "-P7cx_5xKgOOQyyns3x6": {
+              "entrada": 1795983561268,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1795984261030,
+              "status": "offline",
+              "ultimaAtividade": 1795983958173,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P7d1Ndn3nQAvOTWs44I": {
+              "entrada": 1795984820976,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1795985368108,
+              "status": "offline",
+              "ultimaAtividade": 1795985041402,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P7d6_sjOSEqnQgGmCV-": {
+              "entrada": 1795986185900,
+              "motivoSaida": "App fechado / Desconexão",
+              "plataforma": "Web PC",
+              "saida": 1795989528936,
+              "status": "offline",
+              "ultimaAtividade": 1795986215488,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P7dE5gKwua1jOvaLyqi": {
+              "entrada": 1795988155413,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1795988558897,
+              "status": "offline",
+              "ultimaAtividade": 1795988546744,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P7dJKeS_C_yXiMO4eiv": {
+              "entrada": 1795989527322,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1795989885811,
+              "status": "offline",
+              "ultimaAtividade": 1795989584627,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P7dJnxITQVOFIT6T2FF": {
+              "entrada": 1795989651531,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1795990735108,
+              "status": "offline",
+              "ultimaAtividade": 1795990434632,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P7dT8v3nX0ncDwXfRQQ": {
+              "entrada": 1795992100676,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1795992485111,
+              "status": "offline",
+              "ultimaAtividade": 1795992162727,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P7dWV7mPimw9j6qUbTu": {
+              "entrada": 1795992978096,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1795993323099,
+              "status": "offline",
+              "ultimaAtividade": 1795993022492,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P7dYYAjxZumTZS2FliE": {
+              "entrada": 1795993514929,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1795993860107,
+              "status": "offline",
+              "ultimaAtividade": 1795993559130,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P7dbMFs3hfIZAxpOOPb": {
+              "entrada": 1795994514656,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1795994527435,
+              "status": "offline",
+              "ultimaAtividade": 1795994519467,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P7do3Pi5Xtl3KzILpvj": {
+              "entrada": 1795997845286,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1795998147339,
+              "status": "offline",
+              "ultimaAtividade": 1795997845286,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P7dxx5arBbjFpGfp987": {
+              "entrada": 1796000436767,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1796000743829,
+              "status": "offline",
+              "ultimaAtividade": 1796000683688,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            }
+          },
+          "2026-11-30": {
+            "-P7gDGQ3wLTI5d0ZC4OU": {
+              "entrada": 1796038268733,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1796038571083,
+              "status": "offline",
+              "ultimaAtividade": 1796038268733,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
             }
           }
         },
@@ -8481,193 +8224,30 @@
           }
         },
         "reservas": {
-          "Quadra - 2": {
-            "4_16": {
+          "Quadra - 1": {
+            "2_15": {
               "borda": "1h",
               "confirmacoes": {
-                "Aline Mazzant": true
+                "Adriano Feitosa": true
               },
-              "dataCompleta": "2026-11-26",
-              "dia": 4,
+              "dataCompleta": "2026-12-01",
+              "dia": 2,
               "duracao": 1,
-              "hora": 16,
+              "hora": 15,
               "isRanking": false,
-              "jogadores": "Aline Mazzant",
-              "jogadores_completo": "ALINE SILVA MAZZANT",
-              "organizador": "Administração (Gestor)",
+              "jogadores": "Adriano Feitosa",
+              "jogadores_completo": "ADRIANO GOMES FEITOSA",
+              "organizador": "ADRIANO GOMES FEITOSA",
               "status": "confirmada",
               "tipo": "comum"
             }
-          },
-          "Quadra - 4": {
-            "4_17": {
-              "borda": "1h",
-              "categoria": "A_MASCULINO",
-              "confirmacoes": {
-                "Medvedev": true,
-                "Zverev": true
-              },
-              "dadosPlacar": {
-                "autorSumula": "Gestor",
-                "categoria": "A_MASCULINO",
-                "dataHoraLancamento": 1795726375943,
-                "desistenteCodigo": "",
-                "expiraValidacaoAt": 1795899175943,
-                "isRET": false,
-                "isWO": false,
-                "motivoRET": "",
-                "motivoWO": "",
-                "parciais": {
-                  "set1": {
-                    "j1": 7,
-                    "j2": 6,
-                    "tbJ1": 7,
-                    "tbJ2": 0
-                  },
-                  "set2": {
-                    "j1": 6,
-                    "j2": 4
-                  }
-                },
-                "placarFormatado": "7/6(0) 6/4",
-                "posicaoP1": "1",
-                "posicaoP2": "4",
-                "prazoAutoHoras": 48,
-                "statusPlacar": "consolidado",
-                "vencedor": "Alexander Zverev",
-                "vencedorCodigo": "J1"
-              },
-              "dataCompleta": "2026-11-26",
-              "dia": 4,
-              "duracao": 1,
-              "hora": 17,
-              "isRanking": true,
-              "jogadores": "Zverev, Medvedev",
-              "jogadores_completo": "ALEXANDER ZVEREV, DANIIL MEDVEDEV",
-              "modelo": "grupos",
-              "organizador": "Administração (Gestor)",
-              "posicaoP1": "1",
-              "posicaoP2": "4",
-              "status": "confirmada",
-              "statusPlacar": "consolidado",
-              "tagFaseRanking": "Grupos - Semi-Finais",
-              "temporadaId": "2026_T1795636216012",
-              "tipo": "ranking"
-            },
-            "4_18": {
-              "borda": "1h",
-              "categoria": "A_MASCULINO",
-              "confirmacoes": {
-                "Alcaraz": true,
-                "Zverev": true
-              },
-              "dadosPlacar": {
-                "autorSumula": "Gestor",
-                "categoria": "A_MASCULINO",
-                "dataHoraLancamento": 1795726841415,
-                "desistenteCodigo": "",
-                "expiraValidacaoAt": 1795899641415,
-                "isRET": false,
-                "isWO": false,
-                "motivoRET": "",
-                "motivoWO": "",
-                "parciais": {
-                  "set1": {
-                    "j1": 6,
-                    "j2": 2
-                  },
-                  "set2": {
-                    "j1": 7,
-                    "j2": 6,
-                    "tbJ1": 9,
-                    "tbJ2": 7
-                  }
-                },
-                "placarFormatado": "6/2 7/6(7)",
-                "posicaoP1": "2",
-                "posicaoP2": "1",
-                "prazoAutoHoras": 48,
-                "statusPlacar": "consolidado",
-                "vencedor": "Carlos Alcaraz",
-                "vencedorCodigo": "J1"
-              },
-              "dataCompleta": "2026-11-26",
-              "dia": 4,
-              "duracao": 1,
-              "hora": 18,
-              "isRanking": true,
-              "jogadores": "Alcaraz, Zverev",
-              "jogadores_completo": "CARLOS ALCARAZ, ALEXANDER ZVEREV",
-              "modelo": "grupos",
-              "organizador": "Administração (Gestor)",
-              "posicaoP1": "2",
-              "posicaoP2": "1",
-              "status": "confirmada",
-              "statusPlacar": "consolidado",
-              "tagFaseRanking": "Grupos - Grande Final",
-              "temporadaId": "2026_T1795636216012",
-              "tipo": "ranking"
-            }
-          },
-          "Quadra - 5": {
-            "4_17": {
-              "borda": "1h",
-              "categoria": "A_MASCULINO",
-              "confirmacoes": {
-                "Alcaraz": true,
-                "Shelton": true
-              },
-              "dadosPlacar": {
-                "autorSumula": "Gestor",
-                "categoria": "A_MASCULINO",
-                "dataHoraLancamento": 1795726415326,
-                "desistenteCodigo": "",
-                "expiraValidacaoAt": 1795899215326,
-                "isRET": false,
-                "isWO": false,
-                "motivoRET": "",
-                "motivoWO": "",
-                "parciais": {
-                  "set1": {
-                    "j1": 3,
-                    "j2": 6
-                  },
-                  "set2": {
-                    "j1": 6,
-                    "j2": 3
-                  },
-                  "set3": {
-                    "j1": 7,
-                    "j2": 6,
-                    "tbJ1": 7,
-                    "tbJ2": 1
-                  }
-                },
-                "placarFormatado": "3/6 6/3 7/6(1)",
-                "posicaoP1": "2",
-                "posicaoP2": "3",
-                "prazoAutoHoras": 48,
-                "statusPlacar": "consolidado",
-                "vencedor": "Carlos Alcaraz",
-                "vencedorCodigo": "J1"
-              },
-              "dataCompleta": "2026-11-26",
-              "dia": 4,
-              "duracao": 1,
-              "hora": 17,
-              "isRanking": true,
-              "jogadores": "Alcaraz, Shelton",
-              "jogadores_completo": "CARLOS ALCARAZ, BEN SHELTON",
-              "modelo": "grupos",
-              "organizador": "Administração (Gestor)",
-              "posicaoP1": "2",
-              "posicaoP2": "3",
-              "status": "confirmada",
-              "statusPlacar": "consolidado",
-              "tagFaseRanking": "Grupos - Semi-Finais",
-              "temporadaId": "2026_T1795636216012",
-              "tipo": "ranking"
-            }
+          }
+        },
+        "usuariosOnline": {
+          "GESTOR": {
+            "isGestor": true,
+            "lastSeen": 1796050243209,
+            "usuario": "Gestor Mestre"
           }
         }
       }
@@ -10851,9 +10431,6 @@
             "ativo": true,
             "classe": "A",
             "email": "ar@ar",
-            "fcmTokens": {
-              "elos0X2aPudqFe2O5mtJAl:APA91bGl6htdVG9ervqZ5t9RW0AAGVZFKGRgO__b1yOR_OSOvloJL-BPF_7uhNBgz6o13qQtCcix5BlNw-7nrN9Bk6jALuUtZG-HhgcBC7l4-rQ5oKJjQ3I": true
-            },
             "genero": "MASCULINO",
             "niver": "26/05/1973",
             "nomeCompleto": "RONALDO TABORDA",
@@ -11833,156 +11410,23 @@
               "usuarioId": "-OwsQrDpFbGx4981OGtl",
               "vinculo": "titular"
             }
+          },
+          "2026-11-29": {
+            "-P7cxT5ewQ6QB1vsImwW": {
+              "entrada": 1795983532731,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1795983544421,
+              "status": "offline",
+              "ultimaAtividade": 1795983535815,
+              "usuario": "RONALDO TABORDA",
+              "usuarioId": "-OwsQvRC5SUsj7fZ-cLY",
+              "vinculo": "titular"
+            }
           }
         },
         "reservas": {
           "Rafael Martins": {
-            "3_13": {
-              "borda": "1h",
-              "confirmacoes": {
-                "Alex": true
-              },
-              "dataCompleta": "2026-11-25",
-              "dia": 3,
-              "duracao": 1,
-              "hora": 13,
-              "isRanking": false,
-              "jogadores": "Alex",
-              "jogadores_completo": "ALEX SOUZA",
-              "organizador": "ALEX SOUZA",
-              "status": "confirmada",
-              "tipo": "comum"
-            },
-            "3_14": {
-              "borda": "1h",
-              "confirmacoes": {
-                "Alex": true
-              },
-              "dataCompleta": "2026-11-25",
-              "dia": 3,
-              "duracao": 1,
-              "hora": 14,
-              "isRanking": false,
-              "jogadores": "Alex",
-              "jogadores_completo": "ALEX SOUZA",
-              "organizador": "ALEX SOUZA",
-              "status": "confirmada",
-              "tipo": "comum"
-            },
-            "3_15": {
-              "borda": "1h",
-              "confirmacoes": {
-                "Alex": true
-              },
-              "dataCompleta": "2026-11-25",
-              "dia": 3,
-              "duracao": 1,
-              "hora": 15,
-              "isRanking": false,
-              "jogadores": "Alex",
-              "jogadores_completo": "ALEX SOUZA",
-              "organizador": "ALEX SOUZA",
-              "status": "confirmada",
-              "tipo": "comum"
-            },
-            "3_8": {
-              "borda": "2h",
-              "confirmacoes": {
-                "Rafa": true,
-                "Taborda": true
-              },
-              "dataCompleta": "2026-11-25",
-              "dia": 3,
-              "duracao": 2,
-              "hora": 8,
-              "isRanking": false,
-              "jogadores": "Taborda, Rafa",
-              "jogadores_completo": "RONALDO TABORDA, RAFAEL MARTINS",
-              "organizador": "RONALDO TABORDA",
-              "status": "confirmada",
-              "tipo": "comum"
-            },
-            "3_9": {
-              "confirmacoes": {
-                "Rafa": true,
-                "Taborda": true
-              },
-              "dataCompleta": "2026-11-25",
-              "dia": 3,
-              "duracao": 2,
-              "hora": 9,
-              "isRanking": false,
-              "jogadores": "Taborda, Rafa",
-              "jogadores_completo": "RONALDO TABORDA, RAFAEL MARTINS",
-              "organizador": "RONALDO TABORDA",
-              "status": "confirmada",
-              "tipo": "comum"
-            },
-            "4_6": {
-              "borda": "1h",
-              "confirmacoes": {
-                "Alice Pereira": true
-              },
-              "dataCompleta": "2026-11-26",
-              "dia": 4,
-              "duracao": 1,
-              "hora": 6,
-              "isRanking": false,
-              "jogadores": "Alice Pereira",
-              "jogadores_completo": "ALICE ALMEIDA PEREIRA",
-              "organizador": "ALICE ALMEIDA PEREIRA",
-              "status": "confirmada",
-              "tipo": "comum"
-            },
-            "4_7": {
-              "borda": "1h",
-              "confirmacoes": {
-                "Alice Pereira": true
-              },
-              "dataCompleta": "2026-11-26",
-              "dia": 4,
-              "duracao": 1,
-              "hora": 7,
-              "isRanking": false,
-              "jogadores": "Alice Pereira",
-              "jogadores_completo": "ALICE ALMEIDA PEREIRA",
-              "organizador": "ALICE ALMEIDA PEREIRA",
-              "status": "confirmada",
-              "tipo": "comum"
-            },
-            "4_8": {
-              "borda": "1h",
-              "confirmacoes": {
-                "Alice Pereira": true
-              },
-              "dataCompleta": "2026-11-26",
-              "dia": 4,
-              "duracao": 1,
-              "hora": 8,
-              "isRanking": false,
-              "jogadores": "Alice Pereira",
-              "jogadores_completo": "ALICE ALMEIDA PEREIRA",
-              "organizador": "ALICE ALMEIDA PEREIRA",
-              "status": "confirmada",
-              "tipo": "comum"
-            },
-            "5_12": {
-              "borda": "1h",
-              "confirmacoes": {
-                "Alessandro Xavier": true,
-                "Alex": true
-              },
-              "dataCompleta": "2026-11-27",
-              "dia": 5,
-              "duracao": 1,
-              "hora": 12,
-              "isRanking": false,
-              "jogadores": "Alessandro Xavier, Alex",
-              "jogadores_completo": "ALESSANDRO ROMERO XAVIER, ALEX SOUZA",
-              "organizador": "ALESSANDRO ROMERO XAVIER",
-              "status": "confirmada",
-              "tipo": "comum"
-            },
             "6_6": {
               "borda": "1h",
               "confirmacoes": {
