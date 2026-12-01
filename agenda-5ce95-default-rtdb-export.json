@@ -104,6 +104,7 @@
       "sistemas": {
         "config": {
           "Abrir": true,
+          "DiasLimpezaDatasEspeciais": 7,
           "DiasLimpezaLogs": 7,
           "DiasParaExibir": 3,
           "DiasParaLimpar": 3,
@@ -170,6 +171,14 @@
               "Quadra2": {
                 "Ativo": true,
                 "ChavePix": "chave pix quadra 2",
+                "Grade": {
+                  "2_14": true,
+                  "2_15": true,
+                  "2_16": true,
+                  "4_14": true,
+                  "4_15": true,
+                  "4_16": true
+                },
                 "Recebedor": "Arena quadra 2",
                 "Taxa": "22,22",
                 "Whatsapp": "(22) 22222-2222"
@@ -243,6 +252,158 @@
                 }
               }
             },
+            "Especiais": {
+              "especial_1796153070273": {
+                "ativo": true,
+                "atualizadoEm": 1796162464740,
+                "dias": {
+                  "2026-12-03": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-04": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-05": {
+                    "abertura": "06:00",
+                    "fechamento": "20:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-06": {
+                    "abertura": "06:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  }
+                },
+                "fim": "2026-12-06",
+                "inicio": "2026-12-03",
+                "titulo": "Feriadão de Dezembro"
+              },
+              "especial_1796156732380": {
+                "ativo": true,
+                "atualizadoEm": 1796162548742,
+                "dias": {
+                  "2026-12-21": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-22": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-23": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "intervalos": [
+                      {
+                        "fim": "16:00",
+                        "inicio": "14:00",
+                        "motivo": "Final do Finals 2026"
+                      }
+                    ],
+                    "status": "aberto"
+                  },
+                  "2026-12-24": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-25": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "fechado"
+                  },
+                  "2026-12-26": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-27": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-28": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-29": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-30": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-31": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2027-01-01": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2027-01-02": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2027-01-03": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2027-01-04": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2027-01-05": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2027-01-06": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2027-01-07": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2027-01-08": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2027-01-09": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2027-01-10": {
+                    "abertura": "08:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  }
+                },
+                "fim": "2027-01-10",
+                "inicio": "2026-12-21",
+                "titulo": "Recesso de fim de ano"
+              }
+            },
             "Padrao": [
               null,
               {
@@ -272,12 +433,12 @@
               },
               {
                 "abertura": "07:00",
-                "fechamento": "23:00",
+                "fechamento": "20:00",
                 "status": "aberto"
               },
               {
                 "abertura": "06:00",
-                "fechamento": "23:00",
+                "fechamento": "17:00",
                 "status": "aberto"
               }
             ],
@@ -296,8 +457,17 @@
                   "2_20": true,
                   "4_19": true,
                   "4_20": true,
+                  "6_10": true,
                   "6_19": true,
-                  "6_20": true
+                  "6_20": true,
+                  "6_7": true,
+                  "6_8": true,
+                  "6_9": true,
+                  "7_10": true,
+                  "7_6": true,
+                  "7_7": true,
+                  "7_8": true,
+                  "7_9": true
                 }
               }
             }
@@ -5986,6 +6156,10 @@
             "ativo": true,
             "classe": "A",
             "email": "a@a",
+            "fcmToken": "fjicZVWf6Q6rvQz4PQzPNT:APA91bEXevZL3U0YyE3pSerRrGOvtNlyv0p6SVKahUnshkb_INb1rWcnf1pzErS651O1GDAOO5CX41oWUhM7bUUUmSdkoql6qBaOL28aDQhiHbJgLLF3kYA",
+            "fcmTokens": {
+              "fjicZVWf6Q6rvQz4PQzPNT:APA91bEXevZL3U0YyE3pSerRrGOvtNlyv0p6SVKahUnshkb_INb1rWcnf1pzErS651O1GDAOO5CX41oWUhM7bUUUmSdkoql6qBaOL28aDQhiHbJgLLF3kYA": true
+            },
             "genero": "MASCULINO",
             "isPro": false,
             "niver": "01/01/2001",
@@ -6371,217 +6545,6 @@
           }
         },
         "logs_acesso": {
-          "2026-11-23": {
-            "-P76h4_64yFzKGQ09No0": {
-              "entrada": 1795425589753,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Web PC",
-              "saida": 1795447061249,
-              "status": "offline",
-              "ultimaAtividade": 1795425589753,
-              "usuario": "ALEXANDRE CAMARGO",
-              "usuarioId": "-OwsQrNLH_WQE5_SCVCl",
-              "vinculo": "titular"
-            },
-            "-P76norTRU9LjW83aDpX": {
-              "entrada": 1795427356304,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795427678503,
-              "status": "offline",
-              "ultimaAtividade": 1795427356304,
-              "usuario": "ALEXANDRE CAMARGO",
-              "usuarioId": "-OwsQrNLH_WQE5_SCVCl",
-              "vinculo": "titular"
-            },
-            "-P77IRiGQlDiaJKOQ_Bs": {
-              "entrada": 1795435646019,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795435946936,
-              "status": "offline",
-              "ultimaAtividade": 1795435646019,
-              "usuario": "ALEXANDRE CAMARGO",
-              "usuarioId": "-OwsQrNLH_WQE5_SCVCl",
-              "vinculo": "titular"
-            },
-            "-P77vK6k8W5UCjNpQiWb": {
-              "entrada": 1795446100641,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795446478106,
-              "status": "offline",
-              "ultimaAtividade": 1795446175799,
-              "usuario": "ALEXANDRE CAMARGO",
-              "usuarioId": "-OwsQrNLH_WQE5_SCVCl",
-              "vinculo": "titular"
-            },
-            "-P77waZu-ZKNzdkfECgJ": {
-              "entrada": 1795446434170,
-              "motivoSaida": "Saída manual",
-              "plataforma": "iPhone PWA",
-              "saida": 1795446438459,
-              "status": "offline",
-              "ultimaAtividade": 1795446434596,
-              "usuario": "ALEX DE SOUZA",
-              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
-              "vinculo": "titular"
-            },
-            "-P77xrDvTq_pM7ERZJkL": {
-              "entrada": 1795446764653,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795447060616,
-              "status": "offline",
-              "ultimaAtividade": 1795447054968,
-              "usuario": "ALEXANDRE CAMARGO",
-              "usuarioId": "-OwsQrNLH_WQE5_SCVCl",
-              "vinculo": "titular"
-            },
-            "-P77z0MbhcYKjUuV5Vcn": {
-              "entrada": 1795447068265,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795447463287,
-              "status": "offline",
-              "ultimaAtividade": 1795447372492,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P78-jKR-klNKnv0rBtB": {
-              "entrada": 1795447518686,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795447820531,
-              "status": "offline",
-              "ultimaAtividade": 1795447518686,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P78LinEy9jSZa478tQU": {
-              "entrada": 1795453283664,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Web PC",
-              "saida": 1795453851774,
-              "status": "offline",
-              "ultimaAtividade": 1795453443228,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P78NtA5zHWNrAADsV-N": {
-              "entrada": 1795453850440,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795453886622,
-              "status": "offline",
-              "ultimaAtividade": 1795453880070,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P78O36MJVm8xfGzQQWg": {
-              "entrada": 1795453895258,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795454206028,
-              "status": "offline",
-              "ultimaAtividade": 1795454004191,
-              "usuario": "ALEX DE SOUZA",
-              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
-              "vinculo": "titular"
-            },
-            "-P78PUpdc0mz5Ehlj0Jl": {
-              "entrada": 1795454270955,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795454572556,
-              "status": "offline",
-              "ultimaAtividade": 1795454270955,
-              "usuario": "ALEX DE SOUZA",
-              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
-              "vinculo": "titular"
-            },
-            "-P78SMIcnCpC327WNnAN": {
-              "entrada": 1795455022443,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795455300894,
-              "status": "offline",
-              "ultimaAtividade": 1795455296076,
-              "usuario": "ALEX DE SOUZA",
-              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
-              "vinculo": "titular"
-            },
-            "-P78TVT7Nv792CfPg_BT": {
-              "entrada": 1795455322134,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795455801599,
-              "status": "offline",
-              "ultimaAtividade": 1795455501186,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P78WP-NRdjRPkNKfpc0": {
-              "entrada": 1795456082086,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Web PC",
-              "saida": 1795542344954,
-              "status": "offline",
-              "ultimaAtividade": 1795456318672,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P78yCZWtvxiDga831iA": {
-              "entrada": 1795463633326,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795463943029,
-              "status": "offline",
-              "ultimaAtividade": 1795463633326,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P79-O71dwmYVfOSdyaq": {
-              "entrada": 1795464204942,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795464512606,
-              "status": "offline",
-              "ultimaAtividade": 1795464212464,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P79NQVfwCPkyVGJZOO2": {
-              "entrada": 1795470506168,
-              "motivoSaida": "App fechado / Desconexão",
-              "plataforma": "Web PC",
-              "saida": 1795542344954,
-              "status": "offline",
-              "ultimaAtividade": 1795470794679,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P79ZfFcDVoSEVepPC3F": {
-              "entrada": 1795473716406,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795474018809,
-              "status": "offline",
-              "ultimaAtividade": 1795473718668,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            }
-          },
           "2026-11-24": {
             "-P7DOYUa3PpqPZrty5bV": {
               "entrada": 1795537909875,
@@ -7391,6 +7354,50 @@
               "ultimaAtividade": 1796038268733,
               "usuario": "ADRIANO GOMES FEITOSA",
               "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P7hT5a32zHlDp1YRsae": {
+              "entrada": 1796059195919,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1796059526948,
+              "status": "offline",
+              "ultimaAtividade": 1796059226179,
+              "usuario": "ALEXANDER ZVEREV",
+              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
+              "vinculo": "titular"
+            },
+            "-P7iLntUgCk2Hli_FKd2": {
+              "entrada": 1796074061545,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1796074361788,
+              "status": "offline",
+              "ultimaAtividade": 1796074061545,
+              "usuario": "ALEXANDER ZVEREV",
+              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
+              "vinculo": "titular"
+            },
+            "-P7iNx3GzNHaQZH0VWJS": {
+              "entrada": 1796074623388,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1796074707193,
+              "status": "offline",
+              "ultimaAtividade": 1796074698655,
+              "usuario": "ALEXANDER ZVEREV",
+              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
+              "vinculo": "titular"
+            }
+          },
+          "2026-12-01": {
+            "-P7ndE7Esv6kp59s5iwM": {
+              "entrada": 1796162777697,
+              "plataforma": "Web PC",
+              "status": "online",
+              "ultimaAtividade": 1796163040788,
+              "usuario": "ALEXANDER ZVEREV",
+              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
               "vinculo": "titular"
             }
           }
@@ -8240,14 +8247,41 @@
               "organizador": "ADRIANO GOMES FEITOSA",
               "status": "confirmada",
               "tipo": "comum"
+            },
+            "4_10": {
+              "borda": "1h",
+              "confirmacoes": {
+                "Rildo": true
+              },
+              "dataCompleta": "2026-12-03",
+              "dia": 4,
+              "duracao": 1,
+              "hora": 10,
+              "isRanking": false,
+              "jogadores": "Aula",
+              "jogadores_completo": "Aula",
+              "motivo": "",
+              "organizador": "Rildo",
+              "status": "confirmada",
+              "tipo": "aula"
+            },
+            "4_9": {
+              "borda": "1h",
+              "confirmacoes": {
+                "Rildo": true
+              },
+              "dataCompleta": "2026-12-03",
+              "dia": 4,
+              "duracao": 1,
+              "hora": 9,
+              "isRanking": false,
+              "jogadores": "Aula",
+              "jogadores_completo": "Aula",
+              "motivo": "",
+              "organizador": "Rildo",
+              "status": "confirmada",
+              "tipo": "aula"
             }
-          }
-        },
-        "usuariosOnline": {
-          "GESTOR": {
-            "isGestor": true,
-            "lastSeen": 1796050243209,
-            "usuario": "Gestor Mestre"
           }
         }
       }
