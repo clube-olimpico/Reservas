@@ -98,6 +98,8 @@
         "nome": "Clube Olimpico",
         "plano_b2b": "starter",
         "status_pagamento": "isento",
+        "trial_b2b_ate": 1796851893800,
+        "trial_b2b_cooldown_ate": 1798839093800,
         "valor_mensal": 0,
         "whatsapp": "41999176972"
       },
@@ -121,12 +123,15 @@
               "Quadra1": {
                 "Ativo": true,
                 "Grade": {
-                  "1_19": "Rildo",
-                  "1_20": "Rildo",
+                  "1_12": "Vania",
+                  "1_13": "Vania",
+                  "1_14": "Vania",
+                  "1_15": "Vania",
+                  "1_16": "Rildo",
+                  "1_17": "Rildo",
+                  "1_18": "Rildo",
                   "1_21": "Rildo",
                   "1_22": "Rildo",
-                  "3_19": "Rildo",
-                  "3_20": "Rildo",
                   "3_21": "Rildo",
                   "3_22": "Rildo",
                   "5_19": "Rildo",
@@ -151,6 +156,9 @@
               },
               "Quadra3": {
                 "Ativo": true
+              },
+              "Quadra4": {
+                "Ativo": false
               }
             },
             "Convidados": {
@@ -158,15 +166,19 @@
               "Quadra1": {
                 "Ativo": true,
                 "ChavePix": "chave pix quadra 1",
+                "Grade": {
+                  "6_7": true,
+                  "6_8": true
+                },
                 "Recebedor": "Arena quadra 1",
                 "Taxa": "11,00",
                 "Whatsapp": "(11) 11111-1111"
               },
               "Quadra10": {
-                "Ativo": false,
-                "ChavePix": "chave pix quadra 8",
-                "Taxa": "13,00",
-                "Whatsapp": "(41) 99999-9999"
+                "Ativo": true,
+                "ChavePix": "chave pix quadra 10",
+                "Taxa": "0,10",
+                "Whatsapp": "(10) 00000-0000"
               },
               "Quadra2": {
                 "Ativo": true,
@@ -227,8 +239,10 @@
                 "Grade": {
                   "2_6": true,
                   "2_7": true,
+                  "2_8": true,
                   "4_6": true,
-                  "4_7": true
+                  "4_7": true,
+                  "4_8": true
                 }
               },
               "Quadra2": {
@@ -236,6 +250,8 @@
                 "Grade": {
                   "1_17": true,
                   "1_18": true,
+                  "1_19": true,
+                  "1_20": true,
                   "3_17": true,
                   "3_18": true,
                   "5_17": true,
@@ -253,161 +269,201 @@
               }
             },
             "Especiais": {
-              "especial_1796153070273": {
+              "especial_1796156732380": {
                 "ativo": true,
-                "atualizadoEm": 1796162464740,
+                "atualizadoEm": 1796261644582,
                 "dias": {
-                  "2026-12-03": {
-                    "abertura": "06:00",
-                    "fechamento": "23:00",
-                    "status": "aberto"
-                  },
                   "2026-12-04": {
                     "abertura": "06:00",
-                    "fechamento": "23:00",
+                    "fechamento": "17:00",
                     "status": "aberto"
                   },
                   "2026-12-05": {
-                    "abertura": "06:00",
+                    "abertura": "07:00",
                     "fechamento": "20:00",
-                    "status": "aberto"
+                    "status": "fechado"
                   },
                   "2026-12-06": {
                     "abertura": "06:00",
                     "fechamento": "17:00",
                     "status": "aberto"
-                  }
-                },
-                "fim": "2026-12-06",
-                "inicio": "2026-12-03",
-                "titulo": "Feriadão de Dezembro"
-              },
-              "especial_1796156732380": {
-                "ativo": true,
-                "atualizadoEm": 1796162548742,
-                "dias": {
-                  "2026-12-21": {
-                    "abertura": "08:00",
+                  },
+                  "2026-12-07": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-08": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-09": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-10": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-11": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-12": {
+                    "abertura": "07:00",
+                    "fechamento": "20:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-13": {
+                    "abertura": "06:00",
                     "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-14": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-15": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-16": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-17": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-18": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-19": {
+                    "abertura": "07:00",
+                    "fechamento": "20:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-20": {
+                    "abertura": "06:00",
+                    "fechamento": "17:00",
+                    "status": "aberto"
+                  },
+                  "2026-12-21": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
                     "status": "aberto"
                   },
                   "2026-12-22": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
                     "status": "aberto"
                   },
                   "2026-12-23": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
-                    "intervalos": [
-                      {
-                        "fim": "16:00",
-                        "inicio": "14:00",
-                        "motivo": "Final do Finals 2026"
-                      }
-                    ],
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
                     "status": "aberto"
                   },
                   "2026-12-24": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
                     "status": "aberto"
                   },
                   "2026-12-25": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
-                    "status": "fechado"
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
                   },
                   "2026-12-26": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
+                    "abertura": "07:00",
+                    "fechamento": "20:00",
                     "status": "aberto"
                   },
                   "2026-12-27": {
-                    "abertura": "08:00",
+                    "abertura": "06:00",
                     "fechamento": "17:00",
                     "status": "aberto"
                   },
                   "2026-12-28": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
                     "status": "aberto"
                   },
                   "2026-12-29": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
                     "status": "aberto"
                   },
                   "2026-12-30": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
                     "status": "aberto"
                   },
                   "2026-12-31": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
                     "status": "aberto"
                   },
                   "2027-01-01": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
                     "status": "aberto"
                   },
                   "2027-01-02": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
+                    "abertura": "07:00",
+                    "fechamento": "20:00",
                     "status": "aberto"
                   },
                   "2027-01-03": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
-                    "status": "aberto"
-                  },
-                  "2027-01-04": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
-                    "status": "aberto"
-                  },
-                  "2027-01-05": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
-                    "status": "aberto"
-                  },
-                  "2027-01-06": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
-                    "status": "aberto"
-                  },
-                  "2027-01-07": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
-                    "status": "aberto"
-                  },
-                  "2027-01-08": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
-                    "status": "aberto"
-                  },
-                  "2027-01-09": {
-                    "abertura": "08:00",
-                    "fechamento": "17:00",
-                    "status": "aberto"
-                  },
-                  "2027-01-10": {
-                    "abertura": "08:00",
+                    "abertura": "06:00",
                     "fechamento": "17:00",
                     "status": "aberto"
                   }
                 },
                 "fim": "2027-01-10",
-                "inicio": "2026-12-21",
+                "inicio": "2026-12-04",
                 "titulo": "Recesso de fim de ano"
+              },
+              "especial_1796232013910": {
+                "ativo": true,
+                "atualizadoEm": 1796232377335,
+                "dias": {
+                  "2026-12-02": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "intervalos": [
+                      {
+                        "fim": "16:00",
+                        "inicio": "14:00",
+                        "motivo": "reuniao do clube"
+                      }
+                    ],
+                    "status": "aberto"
+                  },
+                  "2026-12-03": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "aberto"
+                  }
+                },
+                "fim": "2026-12-03",
+                "inicio": "2026-12-02",
+                "titulo": "Feriadao"
               }
             },
             "Padrao": [
               null,
               {
-                "abertura": "06:00",
+                "abertura": "12:00",
                 "fechamento": "23:00",
                 "status": "aberto"
               },
@@ -437,7 +493,7 @@
                 "status": "aberto"
               },
               {
-                "abertura": "06:00",
+                "abertura": "08:00",
                 "fechamento": "17:00",
                 "status": "aberto"
               }
@@ -446,6 +502,14 @@
               "Quadra1": {
                 "Ativo": true,
                 "Grade": {
+                  "5_10": true,
+                  "5_11": true,
+                  "5_12": true,
+                  "5_13": true,
+                  "5_6": true,
+                  "5_7": true,
+                  "5_8": true,
+                  "5_9": true,
                   "7_10": true,
                   "7_11": true
                 }
@@ -6156,14 +6220,17 @@
             "ativo": true,
             "classe": "A",
             "email": "a@a",
-            "fcmToken": "fjicZVWf6Q6rvQz4PQzPNT:APA91bEXevZL3U0YyE3pSerRrGOvtNlyv0p6SVKahUnshkb_INb1rWcnf1pzErS651O1GDAOO5CX41oWUhM7bUUUmSdkoql6qBaOL28aDQhiHbJgLLF3kYA",
-            "fcmTokens": {
-              "fjicZVWf6Q6rvQz4PQzPNT:APA91bEXevZL3U0YyE3pSerRrGOvtNlyv0p6SVKahUnshkb_INb1rWcnf1pzErS651O1GDAOO5CX41oWUhM7bUUUmSdkoql6qBaOL28aDQhiHbJgLLF3kYA": true
-            },
             "genero": "MASCULINO",
             "isPro": false,
             "niver": "01/01/2001",
             "nomeCompleto": "ALEXANDER ZVEREV",
+            "notificacoes": {
+              "-P7tUvKnVZyfomW2YBkH": {
+                "categoria": "partida_confirmada",
+                "detalhe": "Sexta-feira, das 07:00 às 09:00 hs, na quadra 2 - aberta",
+                "timestamp": 1796261000643
+              }
+            },
             "participaRanking": true,
             "proAssinaturaInfo": {
               "atualizadoEm": 1795735747958,
@@ -6507,26 +6574,13 @@
             "ativo": true,
             "classe": "B",
             "email": "a@a",
+            "fcmToken": "cd9wMpSYQ_ysW-GFxiyqXx:APA91bFhIFblM_swHul5Yc-8YODoSs7Z3JXXHgquWw-mcn_ptffcei0Seba-HPyoGjjHjiK7RNyajKRImxu2adz4zCfgWG9N9mqStQ-WjP-JMZjDXHJvB1I",
+            "fcmTokens": {
+              "cd9wMpSYQ_ysW-GFxiyqXx:APA91bFhIFblM_swHul5Yc-8YODoSs7Z3JXXHgquWw-mcn_ptffcei0Seba-HPyoGjjHjiK7RNyajKRImxu2adz4zCfgWG9N9mqStQ-WjP-JMZjDXHJvB1I": true
+            },
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALEX DE SOUZA",
-            "notificacoes": {
-              "-P7dDXCyn0AtM0fYP4hf": {
-                "categoria": "remocao_jogador",
-                "detalhe": "A partida do dia 30/11/2026, das 15:00 às 16:00 na quadra 1 - coberta, foi cancelada pelo organizador.",
-                "timestamp": 1795988005881
-              },
-              "-P7dDlPuHPDD4VVE9_Uo": {
-                "categoria": "remocao_jogador",
-                "detalhe": "A partida do dia 30/11/2026, das 15:00 às 16:00 na quadra 1 - coberta, foi cancelada pelo organizador.",
-                "timestamp": 1795988068149
-              },
-              "-P7dEpNX9jTj6DkFdeEZ": {
-                "categoria": "remocao_jogador",
-                "detalhe": "A partida do dia 30/11/2026, das 15:00 às 16:00 na quadra 1 - coberta, foi cancelada pelo organizador.",
-                "timestamp": 1795988346524
-              }
-            },
             "participaRanking": true,
             "socio": "titular",
             "whatsapp": "(99) 99999-9999"
@@ -6545,228 +6599,6 @@
           }
         },
         "logs_acesso": {
-          "2026-11-24": {
-            "-P7DOYUa3PpqPZrty5bV": {
-              "entrada": 1795537909875,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795538212389,
-              "status": "offline",
-              "ultimaAtividade": 1795537909875,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P7DR6B1_Gq1DPkxBHVw": {
-              "entrada": 1795538580368,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795538903869,
-              "status": "offline",
-              "ultimaAtividade": 1795538596296,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P7DeSLUFiUifg6eBNgO": {
-              "entrada": 1795542341164,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795543622991,
-              "status": "offline",
-              "ultimaAtividade": 1795543319715,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P7DvcNjt0EeC06VQBPz": {
-              "entrada": 1795546842782,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795547212194,
-              "status": "offline",
-              "ultimaAtividade": 1795546910201,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P7Dz20Q4VW0MRr2Zjky": {
-              "entrada": 1795547738315,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795548572196,
-              "status": "offline",
-              "ultimaAtividade": 1795548270719,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P7E1KJPjKwL_lB8yVRv": {
-              "entrada": 1795548599688,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795548936197,
-              "status": "offline",
-              "ultimaAtividade": 1795548605352,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P7E2jJrpWAh-_DGUJ6u": {
-              "entrada": 1795548968357,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795549006232,
-              "status": "offline",
-              "ultimaAtividade": 1795549002048,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P7E2uYoz3aI_RQmrZ4z": {
-              "entrada": 1795549014450,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795549368198,
-              "status": "offline",
-              "ultimaAtividade": 1795549067638,
-              "usuario": "ALESSANDRO ROMERO XAVIER",
-              "usuarioId": "-OwsQrGGmuPBaD-rCgIg",
-              "vinculo": "titular"
-            },
-            "-P7E4l2o_SqWl-wdaJkn": {
-              "entrada": 1795549499826,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795549606359,
-              "status": "offline",
-              "ultimaAtividade": 1795549567888,
-              "usuario": "ALESSANDRO ROMERO XAVIER",
-              "usuarioId": "-OwsQrGGmuPBaD-rCgIg",
-              "vinculo": "titular"
-            },
-            "-P7E5D2KnfTd6OO7fNc7": {
-              "entrada": 1795549618504,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795549700077,
-              "status": "offline",
-              "ultimaAtividade": 1795549697055,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P7E5ZmM9ydx0Ru1X29y": {
-              "entrada": 1795549711736,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795550021190,
-              "status": "offline",
-              "ultimaAtividade": 1795549720784,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P7E7_aiByVjM6v8WTCY": {
-              "entrada": 1795550239375,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795550301452,
-              "status": "offline",
-              "ultimaAtividade": 1795550295747,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P7E84jokTrCMJCkYeXf": {
-              "entrada": 1795550371049,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795550379957,
-              "status": "offline",
-              "ultimaAtividade": 1795550376002,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            },
-            "-P7EA1udxatcX39spJLg": {
-              "entrada": 1795550883758,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795551006371,
-              "status": "offline",
-              "ultimaAtividade": 1795550992638,
-              "usuario": "ALEXANDER ZVEREV",
-              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
-              "vinculo": "titular"
-            },
-            "-P7EAY--Djz-99oeeU4i": {
-              "entrada": 1795551015093,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795551334435,
-              "status": "offline",
-              "ultimaAtividade": 1795551330180,
-              "usuario": "ALEX DE SOUZA",
-              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
-              "vinculo": "titular"
-            },
-            "-P7EBmpmsZCeg6o6ojiD": {
-              "entrada": 1795551342157,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795551765710,
-              "status": "offline",
-              "ultimaAtividade": 1795551461300,
-              "usuario": "ALEXANDRE VOJCIECHOVSKI",
-              "usuarioId": "-OwsQrPgZKMJLDccbVRB",
-              "vinculo": "dependente"
-            },
-            "-P7EJOyulWyrOPAKBmJd": {
-              "entrada": 1795553337350,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795554017557,
-              "status": "offline",
-              "ultimaAtividade": 1795554011412,
-              "usuario": "ALEXANDRE VOJCIECHOVSKI",
-              "usuarioId": "-OwsQrPgZKMJLDccbVRB",
-              "vinculo": "dependente"
-            },
-            "-P7EM0yfuUS59r-a8gDI": {
-              "entrada": 1795554025472,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795554288629,
-              "status": "offline",
-              "ultimaAtividade": 1795554256231,
-              "usuario": "ALICE ALMEIDA PEREIRA",
-              "usuarioId": "-OwsQrS3a_T8Pf8JQxLY",
-              "vinculo": "titular"
-            },
-            "-P7EN3SdVHpMAgCHmIPZ": {
-              "entrada": 1795554297920,
-              "motivoSaida": "Inatividade",
-              "plataforma": "Web PC",
-              "saida": 1795554641756,
-              "status": "offline",
-              "ultimaAtividade": 1795554339508,
-              "usuario": "ANA JULIA MARTINS",
-              "usuarioId": "-OwsQrjn7GfNwbVpBEIx",
-              "vinculo": "titular"
-            },
-            "-P7ER55VWIiiCfYsF0cB": {
-              "entrada": 1795555353150,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1795555373057,
-              "status": "offline",
-              "ultimaAtividade": 1795555358275,
-              "usuario": "ANA JULIA MARTINS",
-              "usuarioId": "-OwsQrjn7GfNwbVpBEIx",
-              "vinculo": "titular"
-            }
-          },
           "2026-11-25": {
             "-P7JDvurYpeFKO6G3Ab8": {
               "entrada": 1795635789540,
@@ -7393,11 +7225,59 @@
           "2026-12-01": {
             "-P7ndE7Esv6kp59s5iwM": {
               "entrada": 1796162777697,
+              "motivoSaida": "Inatividade",
               "plataforma": "Web PC",
-              "status": "online",
+              "saida": 1796163357962,
+              "status": "offline",
               "ultimaAtividade": 1796163040788,
               "usuario": "ALEXANDER ZVEREV",
               "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
+              "vinculo": "titular"
+            },
+            "-P7nsGXBUuiYF6ygSA0C": {
+              "entrada": 1796166719708,
+              "motivoSaida": "App fechado / Desconexão",
+              "plataforma": "Web PC",
+              "saida": 1796196012942,
+              "status": "offline",
+              "ultimaAtividade": 1796166719708,
+              "usuario": "ALEXANDER ZVEREV",
+              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
+              "vinculo": "titular"
+            }
+          },
+          "2026-12-02": {
+            "-P7rVal5mOR5kEF1Sdj7": {
+              "entrada": 1796227624117,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1796227919676,
+              "status": "offline",
+              "ultimaAtividade": 1796227915310,
+              "usuario": "ALEXANDER ZVEREV",
+              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
+              "vinculo": "titular"
+            },
+            "-P7tTcEwfoFgoWXq6IoA": {
+              "entrada": 1796260660326,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Android App",
+              "saida": 1796260987258,
+              "status": "offline",
+              "ultimaAtividade": 1796260881440,
+              "usuario": "ALEXANDER ZVEREV",
+              "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
+              "vinculo": "titular"
+            },
+            "-P7tUuebZyAOFM5bySEm": {
+              "entrada": 1796260997878,
+              "motivoSaida": "App fechado / Desconexão",
+              "plataforma": "Android App",
+              "saida": 1796261055645,
+              "status": "offline",
+              "ultimaAtividade": 1796260997878,
+              "usuario": "ALEX DE SOUZA",
+              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
               "vinculo": "titular"
             }
           }
@@ -8281,6 +8161,57 @@
               "organizador": "Rildo",
               "status": "confirmada",
               "tipo": "aula"
+            }
+          },
+          "Quadra - 2": {
+            "5_6": {
+              "borda": "1h",
+              "confirmacoes": {
+                "Zverev": true
+              },
+              "dataCompleta": "2026-12-04",
+              "dia": 5,
+              "duracao": 1,
+              "hora": 6,
+              "isRanking": false,
+              "jogadores": "Zverev",
+              "jogadores_completo": "ALEXANDER ZVEREV",
+              "organizador": "ALEXANDER ZVEREV",
+              "status": "confirmada",
+              "tipo": "comum"
+            },
+            "5_7": {
+              "borda": "2h",
+              "confirmacoes": {
+                "Alex": true,
+                "Zverev": true
+              },
+              "dataCompleta": "2026-12-04",
+              "dia": 5,
+              "duracao": 2,
+              "hora": 7,
+              "isRanking": false,
+              "jogadores": "Zverev, Alex",
+              "jogadores_completo": "ALEXANDER ZVEREV, ALEX DE SOUZA",
+              "organizador": "ALEXANDER ZVEREV",
+              "status": "confirmada",
+              "tipo": "comum"
+            },
+            "5_8": {
+              "confirmacoes": {
+                "Alex": true,
+                "Zverev": true
+              },
+              "dataCompleta": "2026-12-04",
+              "dia": 5,
+              "duracao": 2,
+              "hora": 8,
+              "isRanking": false,
+              "jogadores": "Zverev, Alex",
+              "jogadores_completo": "ALEXANDER ZVEREV, ALEX DE SOUZA",
+              "organizador": "ALEXANDER ZVEREV",
+              "status": "confirmada",
+              "tipo": "comum"
             }
           }
         }
@@ -11515,7 +11446,7 @@
       "fase_beta": true,
       "forcar_atualizacao": false,
       "url_apk": "https://setpoint-gestor.github.io/app/app-debug.apk",
-      "versao_web": "2.1.6"
+      "versao_web": "2.1.7"
     },
     "TESTE-BETA": {
       "info_clube": {
@@ -11534,6 +11465,13 @@
       "sistemas": {
         "config": {
           "Abrir": true,
+          "Horarios": {
+            "Aulas": {
+              "Quadra1": {
+                "Ativo": false
+              }
+            }
+          },
           "Quadras": {
             "nomes": [
               null,
@@ -11544,6 +11482,137 @@
             "quantidade": 3
           },
           "limiteIaDiario": 5
+        }
+      }
+    },
+    "TESTE10": {
+      "info_clube": {
+        "ativo": true,
+        "dia_vencimento": 10,
+        "email_contato": "admin@teste.com",
+        "exibir_anuncios": true,
+        "gestor_uid": "1k4DTUEpfddOU7uNOq2Xpvu2dHp1",
+        "nome": "Arena Teste",
+        "plano_b2b": "starter",
+        "status_pagamento": "isento",
+        "valor_mensal": 0,
+        "whatsapp": "(11) 98765-4321"
+      },
+      "sistemas": {
+        "config": {
+          "Abrir": true,
+          "Horarios": {
+            "Aulas": {
+              "Quadra1": {
+                "Ativo": true
+              }
+            },
+            "Convidados": {
+              "Quadra1": {
+                "Ativo": true,
+                "ChavePix": "pix@teste.com",
+                "Taxa": "0,50",
+                "Whatsapp": "(11) 98765-4321"
+              },
+              "Recebedor": "Arena"
+            },
+            "Duplas": {
+              "Quadra1": {
+                "Ativo": true
+              }
+            },
+            "Especiais": {
+              "especial_1796262849962": {
+                "ativo": true,
+                "atualizadoEm": 1796262898035,
+                "dias": {
+                  "2026-12-02": {
+                    "abertura": "06:00",
+                    "fechamento": "23:00",
+                    "status": "fechado"
+                  }
+                },
+                "fim": "2026-12-02",
+                "inicio": "2026-12-02",
+                "titulo": "Feriado"
+              }
+            },
+            "Torneios": {
+              "Quadra1": {
+                "Ativo": true
+              }
+            }
+          },
+          "Quadras": {
+            "nomes": [
+              null,
+              {
+                "arquibancada": false,
+                "capacidade": "",
+                "iluminacao": true,
+                "nome": "Quadra 1",
+                "piso": "Saibro",
+                "vip": false
+              }
+            ],
+            "quantidade": 1
+          },
+          "limiteIaDiario": 5,
+          "ranking": {
+            "ativo": true,
+            "barragem": {
+              "pontosDerrota": 1,
+              "pontosVitoria": 3,
+              "pontosWO": 0
+            },
+            "confirmacaoObrigatoria": false,
+            "divisaoGenero": "separado",
+            "duracaoPartida": 2,
+            "financeiro": {
+              "chavePix": "",
+              "cobrarTaxa": false,
+              "recebedorPix": "",
+              "valorTaxa": ""
+            },
+            "grupos": {
+              "classificadosGrupo": "2",
+              "criterioDesempateObjeto": {
+                "Confronto": 2,
+                "Games": 1,
+                "Sets": 0,
+                "Sorteio": 3
+              },
+              "estouroPrazo": "sorteio",
+              "faseInicial": "grupos",
+              "prazoRodada": 7,
+              "tamanhoGrupo": 4
+            },
+            "horasParaExpirar": 2,
+            "maxJogosSemana": 2,
+            "permiteArbitrar": {
+              "Admin": false,
+              "Arbitro": true,
+              "Dev": false,
+              "Gestor": false,
+              "Professor": false
+            },
+            "piramide": {
+              "aceiteMinimo": 2,
+              "alcanceTipo": "linha",
+              "entradaInscritos": "fim",
+              "limiteMensal": 4,
+              "limitePosicoes": 3,
+              "mecanicaTroca": "direta"
+            },
+            "prazoInatividadeDias": 15,
+            "sumula": {
+              "decisaoTerceiroSet": "super_tiebreak",
+              "formatoPartida": "set_unico_6",
+              "prazoAutoconf": 24,
+              "toleranciaWO": 15,
+              "vantagemGames": "com_vantagem"
+            }
+          }
         }
       }
     },
