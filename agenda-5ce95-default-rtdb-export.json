@@ -5,15 +5,15 @@
         "ativo": true,
         "dia_vencimento": 10,
         "email_contato": "ronaldo.taborda@gmail.com",
-        "exibir_anuncios": true,
+        "exibir_anuncios": false,
         "gestor_uid": "ivXNVOYbYsPOzm2K8QIJpjW3mJ03",
-        "limite_quadras": 1,
+        "limite_quadras": 999,
         "nome": "Clube Olimpico",
-        "plano_b2b": "starter",
-        "status_pagamento": "isento",
+        "plano_b2b": "pro",
+        "status_pagamento": "pago",
         "trial_b2b_ate": 1796851893800,
         "trial_b2b_cooldown_ate": 1798839093800,
-        "valor_mensal": 0,
+        "valor_mensal": 89.9,
         "whatsapp": "41999176972"
       },
       "sistemas": {
@@ -649,7 +649,7 @@
             "confirmacaoObrigatoria": true,
             "divisaoGenero": "separado",
             "duracaoPartida": 1,
-            "faseAtual": 2,
+            "faseAtual": 3,
             "financeiro": {
               "chavePix": "",
               "cobrarTaxa": false,
@@ -670,6 +670,18 @@
               "tamanhoGrupo": 4
             },
             "horasParaExpirar": 2,
+            "inscritosConfirmados": {
+              "-OwsQrDpFbGx4981OGtl": {
+                "dataAceite": 1797107120225,
+                "nome": "ADRIANO GOMES FEITOSA",
+                "pixPago": true
+              },
+              "-P6kMsBfbuEFl8n0Mdx3": {
+                "dataAceite": 1797107139140,
+                "nome": "ALEX DE SOUZA",
+                "pixPago": true
+              }
+            },
             "maxJogosSemana": 2,
             "parametrosGeral": {
               "dataAtualizacao": 1793239662535,
@@ -737,6 +749,12 @@
             "despachado": true,
             "timestamp": 1794563280119
           }
+        },
+        "convites_ranking": {
+          "dataAbertura": 1797107073493,
+          "status": "fechado",
+          "temporadaId": "2026_T1797107073493",
+          "tipoOrdenacao": "livre"
         },
         "hall_de_campeoes": {
           "2026_ATP_Finals_2009": {
@@ -6459,9 +6477,37 @@
             "ativo": true,
             "classe": "B",
             "email": "a@a",
+            "fcmToken": "elos0X2aPudqFe2O5mtJAl:APA91bGl6htdVG9ervqZ5t9RW0AAGVZFKGRgO__b1yOR_OSOvloJL-BPF_7uhNBgz6o13qQtCcix5BlNw-7nrN9Bk6jALuUtZG-HhgcBC7l4-rQ5oKJjQ3I",
+            "fcmTokens": {
+              "elos0X2aPudqFe2O5mtJAl:APA91bGl6htdVG9ervqZ5t9RW0AAGVZFKGRgO__b1yOR_OSOvloJL-BPF_7uhNBgz6o13qQtCcix5BlNw-7nrN9Bk6jALuUtZG-HhgcBC7l4-rQ5oKJjQ3I": true
+            },
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALEX DE SOUZA",
+            "notificacoes": {
+              "-P8fwvxGsQMYl6UkMRAt": {
+                "categoria": "inicio_temporada",
+                "detalhe": "Tabelas do teste liberadas.\nAgende sua partida no app.",
+                "timestamp": 1797107463549,
+                "titulo": "A temporada começou!"
+              },
+              "-P8g0HBRzbQm1JG86BKQ": {
+                "adversario": "O Gestor",
+                "categoria": "lancado_direto",
+                "detalhe": "6/1 6/1",
+                "ehVitoria": true,
+                "nomeAdversarioPartida": "Adriano Feitosa",
+                "timestamp": 1797108603209
+              },
+              "-P8gI0rz04i7hQkBsl2R": {
+                "adversario": "O Gestor",
+                "categoria": "lancado_direto",
+                "detalhe": "6/0 (RET)",
+                "ehVitoria": false,
+                "nomeAdversarioPartida": "Adriano Feitosa",
+                "timestamp": 1797113254948
+              }
+            },
             "participaRanking": true,
             "socio": "titular",
             "whatsapp": "(99) 99999-9999"
@@ -6480,19 +6526,6 @@
           }
         },
         "logs_acesso": {
-          "2026-12-05": {
-            "-P86H83QFCuTL2aZkJTL": {
-              "entrada": 1796492267997,
-              "motivoSaida": "Saída manual",
-              "plataforma": "Web PC",
-              "saida": 1796492277560,
-              "status": "offline",
-              "ultimaAtividade": 1796492268367,
-              "usuario": "ADRIANO GOMES FEITOSA",
-              "usuarioId": "-OwsQrDpFbGx4981OGtl",
-              "vinculo": "titular"
-            }
-          },
           "2026-12-09": {
             "-P8RYuDBsczBLYHqr9zB": {
               "entrada": 1796849247209,
@@ -6629,10 +6662,158 @@
               "usuario": "ALEXANDER ZVEREV",
               "usuarioId": "-P6PpUgpEBiSCzRYAdQE",
               "vinculo": "titular"
+            },
+            "-P8fvb7HIicwQI9bm-j5": {
+              "entrada": 1797107116097,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1797107126202,
+              "status": "offline",
+              "ultimaAtividade": 1797107120227,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P8fvg2q1J8X2odEnLTi": {
+              "entrada": 1797107136295,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1797107440014,
+              "status": "offline",
+              "ultimaAtividade": 1797107139144,
+              "usuario": "ALEX DE SOUZA",
+              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
+              "vinculo": "titular"
+            },
+            "-P8fww-4f_AfDcnbw8-h": {
+              "entrada": 1797107463734,
+              "motivoSaida": "App fechado / Desconexão",
+              "plataforma": "Web PC",
+              "saida": 1797127563672,
+              "status": "offline",
+              "ultimaAtividade": 1797107463734,
+              "usuario": "ALEX DE SOUZA",
+              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
+              "vinculo": "titular"
+            },
+            "-P8fyhz6x_yBKewGwN4G": {
+              "entrada": 1797107930748,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1797108060091,
+              "status": "offline",
+              "ultimaAtividade": 1797108018541,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P8h8_yVr8-KnBZttEsf": {
+              "entrada": 1797127558608,
+              "motivoSaida": "App fechado / Desconexão",
+              "plataforma": "Web PC",
+              "saida": 1797127563672,
+              "status": "offline",
+              "ultimaAtividade": 1797127558608,
+              "usuario": "ALEX DE SOUZA",
+              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
+              "vinculo": "titular"
+            }
+          },
+          "2026-12-13": {
+            "-P8kM9r5y9P2qj2zVDCh": {
+              "entrada": 1797181447932,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1797182117763,
+              "status": "offline",
+              "ultimaAtividade": 1797182106600,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
             }
           }
         },
         "ranking": {
+          "partidas": {
+            "partida_B_MASCULINO_Quadra1_6_17_-P6kMsBfbuEFl8n0Mdx3_-OwsQrDpFbGx4981OGtl": {
+              "categoria": "B_MASCULINO",
+              "dadosPlacar": {
+                "autorSumula": "Gestor",
+                "categoria": "B_MASCULINO",
+                "dataHoraLancamento": 1797108603052,
+                "desistenteCodigo": "",
+                "expiraValidacaoAt": 1797281403052,
+                "isRET": false,
+                "isWO": false,
+                "motivoRET": "",
+                "motivoWO": "",
+                "parciais": {
+                  "set1": {
+                    "j1": 6,
+                    "j2": 1
+                  },
+                  "set2": {
+                    "j1": 6,
+                    "j2": 1
+                  }
+                },
+                "placarFormatado": "6/1 6/1",
+                "posicaoP1": "2º",
+                "posicaoP2": "1º",
+                "prazoAutoHoras": 48,
+                "statusPlacar": "consolidado",
+                "vencedor": "Alex De Souza",
+                "vencedorCodigo": "J1"
+              },
+              "dataHora": 1797108603052,
+              "gamesP1": 12,
+              "gamesP2": 2,
+              "jogador1Id": "-P6kMsBfbuEFl8n0Mdx3",
+              "jogador2Id": "-OwsQrDpFbGx4981OGtl",
+              "posicaoP1": "2º",
+              "posicaoP2": "1º",
+              "quadra": "Quadra 1 - Coberta 1",
+              "status": "finalizada",
+              "vencedorId": "-P6kMsBfbuEFl8n0Mdx3"
+            },
+            "partida_B_MASCULINO_Quadra1_6_18_-OwsQrDpFbGx4981OGtl_-P6kMsBfbuEFl8n0Mdx3": {
+              "categoria": "B_MASCULINO",
+              "dadosPlacar": {
+                "autorSumula": "Gestor",
+                "categoria": "B_MASCULINO",
+                "dataHoraLancamento": 1797113254783,
+                "desistenteCodigo": "J2",
+                "expiraValidacaoAt": 1797286054783,
+                "isRET": true,
+                "isWO": false,
+                "motivoRET": "Lesão / Contusão muscular",
+                "motivoWO": "",
+                "parciais": {
+                  "set1": {
+                    "j1": 6,
+                    "j2": 0
+                  }
+                },
+                "placarFormatado": "6/0 (RET)",
+                "posicaoP1": "2º",
+                "posicaoP2": "1º",
+                "prazoAutoHoras": 48,
+                "statusPlacar": "consolidado",
+                "vencedor": "Adriano Gomes Feitosa",
+                "vencedorCodigo": "J1"
+              },
+              "dataHora": 1797113254783,
+              "gamesP1": 6,
+              "gamesP2": 0,
+              "jogador1Id": "-OwsQrDpFbGx4981OGtl",
+              "jogador2Id": "-P6kMsBfbuEFl8n0Mdx3",
+              "posicaoP1": "2º",
+              "posicaoP2": "1º",
+              "quadra": "Quadra 1 - Coberta 1",
+              "status": "finalizada",
+              "vencedorId": "-OwsQrDpFbGx4981OGtl"
+            }
+          },
           "pontos_geral": {
             "A_FEMININO": {
               "-OwsQrhU1OU0PeArJpdX": 140,
@@ -6774,6 +6955,138 @@
               "-P6PqN87CooWp-xKKQkb",
               "-P6PpuLxBDYghZjjYutd"
             ]
+          },
+          "tabelas": {
+            "B_MASCULINO": [
+              "-OwsQrDpFbGx4981OGtl",
+              "-P6kMsBfbuEFl8n0Mdx3"
+            ]
+          }
+        },
+        "reservas": {
+          "Quadra - 1": {
+            "6_17": {
+              "borda": "1h",
+              "categoria": "B_MASCULINO",
+              "confirmacoes": {
+                "Adriano Feitosa": true,
+                "Alex": true
+              },
+              "dadosPlacar": {
+                "autorSumula": "Gestor",
+                "categoria": "B_MASCULINO",
+                "dataHoraLancamento": 1797108603052,
+                "desistenteCodigo": "",
+                "expiraValidacaoAt": 1797281403052,
+                "isRET": false,
+                "isWO": false,
+                "motivoRET": "",
+                "motivoWO": "",
+                "parciais": {
+                  "set1": {
+                    "j1": 6,
+                    "j2": 1
+                  },
+                  "set2": {
+                    "j1": 6,
+                    "j2": 1
+                  }
+                },
+                "placarFormatado": "6/1 6/1",
+                "posicaoP1": "2º",
+                "posicaoP2": "1º",
+                "prazoAutoHoras": 48,
+                "statusPlacar": "consolidado",
+                "vencedor": "Alex De Souza",
+                "vencedorCodigo": "J1"
+              },
+              "dataCompleta": "2026-12-12",
+              "dia": 6,
+              "duracao": 1,
+              "hora": 17,
+              "isRanking": true,
+              "jogadores": "Alex, Adriano Feitosa",
+              "jogadores_completo": "ALEX DE SOUZA, ADRIANO GOMES FEITOSA",
+              "modelo": "piramide",
+              "organizador": "Administração (Gestor)",
+              "posicaoP1": "2º",
+              "posicaoP2": "1º",
+              "status": "confirmada",
+              "statusPlacar": "consolidado",
+              "temporadaId": "2026_T1797107073493",
+              "tipo": "ranking"
+            },
+            "6_18": {
+              "borda": "1h",
+              "categoria": "B_MASCULINO",
+              "confirmacoes": {
+                "Adriano Feitosa": true,
+                "Alex": true
+              },
+              "dadosPlacar": {
+                "autorSumula": "Gestor",
+                "categoria": "B_MASCULINO",
+                "dataHoraLancamento": 1797113254783,
+                "desistenteCodigo": "J2",
+                "expiraValidacaoAt": 1797286054783,
+                "isRET": true,
+                "isWO": false,
+                "motivoRET": "Lesão / Contusão muscular",
+                "motivoWO": "",
+                "parciais": {
+                  "set1": {
+                    "j1": 6,
+                    "j2": 0
+                  }
+                },
+                "placarFormatado": "6/0 (RET)",
+                "posicaoP1": "2º",
+                "posicaoP2": "1º",
+                "prazoAutoHoras": 48,
+                "statusPlacar": "consolidado",
+                "vencedor": "Adriano Gomes Feitosa",
+                "vencedorCodigo": "J1"
+              },
+              "dataCompleta": "2026-12-12",
+              "dia": 6,
+              "duracao": 1,
+              "hora": 18,
+              "isRanking": true,
+              "jogadores": "Adriano Feitosa, Alex",
+              "jogadores_completo": "ADRIANO GOMES FEITOSA, ALEX DE SOUZA",
+              "modelo": "piramide",
+              "organizador": "Administração (Gestor)",
+              "posicaoP1": "2º",
+              "posicaoP2": "1º",
+              "status": "confirmada",
+              "statusPlacar": "consolidado",
+              "temporadaId": "2026_T1797107073493",
+              "tipo": "ranking"
+            }
+          },
+          "Quadra - 3": {
+            "6_19": {
+              "borda": "1h",
+              "categoria": "B_MASCULINO",
+              "confirmacoes": {
+                "Adriano Feitosa": true,
+                "Alex": true
+              },
+              "dataCompleta": "2026-12-12",
+              "dia": 6,
+              "duracao": 1,
+              "hora": 19,
+              "isRanking": true,
+              "jogadores": "Alex, Adriano Feitosa",
+              "jogadores_completo": "ALEX DE SOUZA, ADRIANO GOMES FEITOSA",
+              "modelo": "piramide",
+              "organizador": "Administração (Gestor)",
+              "posicaoP1": "2º",
+              "posicaoP2": "1º",
+              "status": "confirmada",
+              "temporadaId": "2026_T1797107073493",
+              "tipo": "ranking"
+            }
           }
         }
       }
@@ -10351,7 +10664,6 @@
             "classe": "B",
             "email": "",
             "fcmTokens": {
-              "elos0X2aPudqFe2O5mtJAl:APA91bGl6htdVG9ervqZ5t9RW0AAGVZFKGRgO__b1yOR_OSOvloJL-BPF_7uhNBgz6o13qQtCcix5BlNw-7nrN9Bk6jALuUtZG-HhgcBC7l4-rQ5oKJjQ3I": true,
               "fBAkvh5WScuBeOs6c6ABsd:APA91bEtcvcrvA7R7InfkJe8fc-9ve6U5FoGPKZU7uHpwgnL0ACbTB06w39c-wnzVVMJm6S6mTWszjHWjcl-IXl2B8eWZaIhw4gxakhhV7sipkraeDQnsro": true,
               "fwNRElYa4VL5d_lS9vL-Zr:APA91bEZPjQR9Egb9XeWvtxzSRnQ7K_IAS_zRpg5qLt3leiX2WeM_j93H_NW3QcUigbx_zgdaMwV4TuyLDMfuSKHCbQKM8WSSO9onp2rpOVsnxKMhNdcR8A": true
             },
@@ -11375,6 +11687,19 @@
               "usuarioId": "-P7xQSO1ekteNQdpy3so",
               "vinculo": "titular"
             }
+          },
+          "2026-12-12": {
+            "-P8fvVAUe2aqovKdVrUH": {
+              "entrada": 1797107087836,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1797107096520,
+              "status": "offline",
+              "ultimaAtividade": 1797107088233,
+              "usuario": "CARLOS TITULAR",
+              "usuarioId": "-P7xQSO1ekteNQdpy3so",
+              "vinculo": "titular"
+            }
           }
         },
         "ranking": {
@@ -11528,7 +11853,8 @@
           "pontos_geral": {
             "B_MASCULINO": {
               "-P7xQe505e0UijuJmsf3": 250,
-              "-P7xQsDGaMaZ1yrd99Es": 180
+              "-P7xQsDGaMaZ1yrd99Es": 180,
+              "sim_invasor": 99999
             }
           },
           "ranking_geral": {
