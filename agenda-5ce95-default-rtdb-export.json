@@ -17,6 +17,28 @@
         "whatsapp": "41999176972"
       },
       "sistemas": {
+        "cadastros_pendentes": {
+          "NWhvWvdBf7TeqWUxIOrT0UH9TWh2": {
+            "apelido": "Rone-teste",
+            "authUid": "NWhvWvdBf7TeqWUxIOrT0UH9TWh2",
+            "classe": "A",
+            "email": "ronaldo.taborda+teste@gmail.com",
+            "niver": "26/05/1973",
+            "nomeCompleto": "RONALDO TESTE DA SILVA",
+            "solicitadoEm": 1797700378550,
+            "whatsapp": "(41) 99917-6972"
+          },
+          "YwjLRpxgAydAm48DR9YkoKvs7332": {
+            "apelido": "Rone-teste",
+            "authUid": "YwjLRpxgAydAm48DR9YkoKvs7332",
+            "classe": "A",
+            "email": "ronaldo.taborda+teste@gmail.com",
+            "niver": "26/05/1973",
+            "nomeCompleto": "RONALDO TESTE DA SILVA",
+            "solicitadoEm": 1797701344413,
+            "whatsapp": "(55) 41991-7697"
+          }
+        },
         "config": {
           "Abrir": true,
           "DiasLimpezaDatasEspeciais": 7,
@@ -430,19 +452,6 @@
                 "super_admin": false
               }
             },
-            "Zeladoria": {
-              "abreviacao": "Zelador",
-              "cor": "#343a40",
-              "descricao": "Criado via Configurações",
-              "permissoes": {
-                "controle_quadras": true,
-                "gerir_reservas": false,
-                "gestao_jogadores": false,
-                "gestor_aulas": false,
-                "gestor_torneios": false,
-                "super_admin": false
-              }
-            },
             "Árbitro": {
               "abreviacao": "Juiz",
               "cor": "#6f42c1",
@@ -646,6 +655,12 @@
               "toleranciaWO": 10,
               "vantagemGames": "com_vantagem"
             }
+          }
+        },
+        "controle_push": {
+          "expira_Quadra1Coberta1_7_12_20261220": {
+            "despachado": true,
+            "timestamp": 1797697039316
           }
         },
         "hall_de_campeoes": {
@@ -4507,12 +4522,19 @@
           "-OwsQrDpFbGx4981OGtl": {
             "apelido": "Adriano Feitosa",
             "ativo": true,
-            "classe": "B",
-            "email": "jog@gamail.com",
+            "classe": "A",
+            "email": "adriano@gmail.com",
             "genero": "MASCULINO",
             "isPro": true,
             "niver": "01/01/2001",
             "nomeCompleto": "ADRIANO GOMES FEITOSA",
+            "notificacoes": {
+              "reserva_expirada_7_12": {
+                "categoria": "reserva_expirada",
+                "detalhe": "Domingo, das 12:00 às 14:00 hs, na quadra 1 - coberta 1",
+                "timestamp": 1797697039151
+              }
+            },
             "participaRanking": true,
             "proAssinaturaInfo": {
               "atualizadoEm": 1796924092868,
@@ -4528,7 +4550,7 @@
             "apelido": "Alessandro Xavier",
             "ativo": true,
             "classe": "B",
-            "email": "ert@err",
+            "email": "alessandro@gmail.com",
             "genero": "MASCULINO",
             "niver": "04/04/1975",
             "nomeCompleto": "ALESSANDRO ROMERO XAVIER",
@@ -4540,7 +4562,7 @@
             "apelido": "Alexa",
             "ativo": false,
             "classe": "C",
-            "email": "",
+            "email": "alexandra@gmail.com",
             "niver": "11/03/1975",
             "nomeCompleto": "ALEXANDRA AVILA",
             "perfis": {
@@ -4553,7 +4575,7 @@
             "apelido": "Avila",
             "ativo": false,
             "classe": "C",
-            "email": "",
+            "email": "alexandre@gmail.com",
             "niver": "21/09/1974",
             "nomeCompleto": "ALEXANDRE AVILA",
             "socio": "titular",
@@ -4563,7 +4585,7 @@
             "apelido": "Alexandre Camargo",
             "ativo": true,
             "classe": "B",
-            "email": "ale@le",
+            "email": "alexandre.camargo@gmail.com",
             "genero": "MASCULINO",
             "niver": "21/03/1995",
             "nomeCompleto": "ALEXANDRE CAMARGO",
@@ -4575,7 +4597,7 @@
             "apelido": "Alexandre Voj",
             "ativo": true,
             "classe": "B",
-            "email": "a@a",
+            "email": "alexandre.vojciechovski@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALEXANDRE VOJCIECHOVSKI",
@@ -4587,7 +4609,7 @@
             "apelido": "Alice Pereira",
             "ativo": true,
             "classe": "B",
-            "email": "a@a",
+            "email": "alice@gmail.com",
             "genero": "FEMININO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALICE ALMEIDA PEREIRA",
@@ -4600,7 +4622,7 @@
             "apelido": "Alice Duck",
             "ativo": true,
             "classe": "B",
-            "email": "a@a",
+            "email": "alice.duck@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALICE DUCK",
@@ -4612,7 +4634,7 @@
             "apelido": "Aline Garcia",
             "ativo": true,
             "classe": "B",
-            "email": "a²a",
+            "email": "aline@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALINE MULLER GARCIA",
@@ -4624,7 +4646,7 @@
             "apelido": "Aline Sato",
             "ativo": true,
             "classe": "B",
-            "email": "a@a",
+            "email": "aline.sato@gmail.com",
             "genero": "FEMININO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALINE SATO",
@@ -4636,7 +4658,7 @@
             "apelido": "Aline Mazzant",
             "ativo": true,
             "classe": "B",
-            "email": "a@a",
+            "email": "aline.mazzant@gmail.com",
             "fcmToken": "eoai9zBB3kFfDumKlhfY6o:APA91bFjas8cI0SkCAnx4nLMShekU7UMJfX07eVAp_Oh0CN-D7qqEnrprvscAKaEA4Xhcl_N_JSxhRpp-gwISQjlwFEmmijraL3zPBIBy7PIPTWfxvufzc0",
             "fcmTokens": {
               "eoai9zBB3kFfDumKlhfY6o:APA91bFjas8cI0SkCAnx4nLMShekU7UMJfX07eVAp_Oh0CN-D7qqEnrprvscAKaEA4Xhcl_N_JSxhRpp-gwISQjlwFEmmijraL3zPBIBy7PIPTWfxvufzc0": true
@@ -4652,7 +4674,7 @@
             "apelido": "Allana Barbosa",
             "ativo": true,
             "classe": "B",
-            "email": "a@a",
+            "email": "allana@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALLANA BARBOSA",
@@ -4664,7 +4686,7 @@
             "apelido": "Almir",
             "ativo": true,
             "classe": "B",
-            "email": "allir@al",
+            "email": "almir@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALMIR ALVES DA CRUZ",
@@ -4676,7 +4698,7 @@
             "apelido": "Ana Francisca",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "ana@gmail.com",
             "genero": "FEMININO",
             "niver": "01/01/2001",
             "nomeCompleto": "ANA FRANCISCA SANTOS",
@@ -4688,7 +4710,7 @@
             "apelido": "Ana Julia",
             "ativo": true,
             "classe": "A",
-            "email": "ana@ana.com",
+            "email": "ana.martins@gmail.com",
             "fcmToken": "ehHBZF5wRfOgF78_OpZzTG:APA91bHnBWC6SElICsAwZhonzEa9W9l3gAdMumHjxlbwJnld1z5ddEaszT5CxZzuv0Hk_4O7qj9npZvI5oWaMgB3HRi-z43wFIe9WKfSRsZJym1EEkl2EJ4",
             "fcmTokens": {
               "ehHBZF5wRfOgF78_OpZzTG:APA91bHnBWC6SElICsAwZhonzEa9W9l3gAdMumHjxlbwJnld1z5ddEaszT5CxZzuv0Hk_4O7qj9npZvI5oWaMgB3HRi-z43wFIe9WKfSRsZJym1EEkl2EJ4": true
@@ -4704,7 +4726,7 @@
             "apelido": "An Alice",
             "ativo": true,
             "classe": "B",
-            "email": "ana@ana.com",
+            "email": "ana.dourado@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ANA LICE DOURADO",
@@ -4716,7 +4738,7 @@
             "apelido": "Ana Maria Marinho",
             "ativo": true,
             "classe": "A",
-            "email": "we@sd",
+            "email": "ana.gomes@gmail.com",
             "genero": "FEMININO",
             "niver": "01/01/2001",
             "nomeCompleto": "ANA MARIA MARINHO GOMES",
@@ -4728,7 +4750,7 @@
             "apelido": "Ana Paula Pereira",
             "ativo": true,
             "classe": "C",
-            "email": "a@a",
+            "email": "ana.pereira@gmail.com",
             "genero": "FEMININO",
             "niver": "07/06/2000",
             "nomeCompleto": "ANA PAULA KESSLER PEREIRA",
@@ -4740,7 +4762,7 @@
             "apelido": "Andre Guzik",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "andre@gmail.com",
             "niver": "27/03/1997",
             "nomeCompleto": "ANDRE GUZIK",
             "socio": "titular",
@@ -4750,7 +4772,7 @@
             "apelido": "Andreia Almeida",
             "ativo": true,
             "classe": "C",
-            "email": "a@a",
+            "email": "andreia@gmail.com",
             "genero": "FEMININO",
             "niver": "14/02/1996",
             "nomeCompleto": "ANDREIA ANSELMO DE ALMEIDA",
@@ -4762,7 +4784,7 @@
             "apelido": "Xara",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "arnold@gmail.com",
             "niver": "01/01/1963",
             "nomeCompleto": "ARNOLD DUCK",
             "socio": "titular",
@@ -4772,7 +4794,7 @@
             "apelido": "Arnold",
             "ativo": true,
             "classe": "C",
-            "email": "a@a",
+            "email": "arnold.winter@gmail.com",
             "genero": "FEMININO",
             "niver": "31/03/1970",
             "nomeCompleto": "ARNOLD WINTER",
@@ -4784,7 +4806,7 @@
             "apelido": "Arthur Amorim",
             "ativo": true,
             "classe": "A",
-            "email": "ar@arthur",
+            "email": "arthur@gmail.com",
             "genero": "MASCULINO",
             "niver": "10/03/1995",
             "nomeCompleto": "ARTHUR AMORIM MODESTO",
@@ -4796,7 +4818,7 @@
             "apelido": "Arthur Warkentin",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "arthur.warkentin@gmail.com",
             "niver": "21/07/2008",
             "nomeCompleto": "ARTHUR WARKENTIN",
             "socio": "dependente",
@@ -4806,7 +4828,7 @@
             "apelido": "Ben August",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "ben@gmail.com",
             "niver": "01/06/2011",
             "nomeCompleto": "BEN LUCCA AUGUST",
             "socio": "dependente",
@@ -4816,7 +4838,7 @@
             "apelido": "Bernardo",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "bernardo@gmail.com",
             "niver": "29/09/2008",
             "nomeCompleto": "BERNARDO CARRARA",
             "socio": "dependente",
@@ -4826,7 +4848,7 @@
             "apelido": "Bianca",
             "ativo": true,
             "classe": "C",
-            "email": "a@a",
+            "email": "bianca@gmail.com",
             "genero": "FEMININO",
             "niver": "17/05/2002",
             "nomeCompleto": "BIANCA KROKER",
@@ -4838,7 +4860,7 @@
             "apelido": "Caina Balboa",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "caina@gmail.com",
             "niver": "03/09/2003",
             "nomeCompleto": "CAINA BALBOA",
             "socio": "dependente",
@@ -4848,7 +4870,7 @@
             "apelido": "Caroline Charnei",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "caroline@gmail.com",
             "niver": "16/07/1998",
             "nomeCompleto": "CAROLINE CHARNEI",
             "socio": "dependente",
@@ -4858,7 +4880,7 @@
             "apelido": "Claudio Warkentin",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "claudio@gmail.com",
             "niver": "11/06/1980",
             "nomeCompleto": "CLAUDIO WARKENTIN",
             "socio": "titular",
@@ -4868,7 +4890,7 @@
             "apelido": "Clodoaldo",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "clodoaldo@gmail.com",
             "niver": "27/12/1970",
             "nomeCompleto": "CLODOALDO MOREIRA",
             "socio": "titular",
@@ -4878,7 +4900,7 @@
             "apelido": "Cristina Pirachovski",
             "ativo": true,
             "classe": "C",
-            "email": "a@a",
+            "email": "cristina@gmail.com",
             "genero": "FEMININO",
             "niver": "24/01/1987",
             "nomeCompleto": "CRISTINA PIRACHOVSKI",
@@ -4890,7 +4912,7 @@
             "apelido": "Danielle Pereira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "danielle@gmail.com",
             "niver": "30/07/1979",
             "nomeCompleto": "DANIELLE ISAAK PEREIRA",
             "socio": "dependente",
@@ -4900,7 +4922,7 @@
             "apelido": "Davi Voj",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "davi@gmail.com",
             "niver": "26/10/2013",
             "nomeCompleto": "DAVI VOJCIECHOVSKI",
             "socio": "dependente",
@@ -4910,7 +4932,7 @@
             "apelido": "Diego Paraiso",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "diego@gmail.com",
             "niver": "13/11/1988",
             "nomeCompleto": "DIEGO MATIAS PARAISO",
             "socio": "titular",
@@ -4920,7 +4942,7 @@
             "apelido": "Diosnei",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "diosnei@gmail.com",
             "niver": "21/09/1990",
             "nomeCompleto": "DIOSNEI KOMAN",
             "socio": "titular",
@@ -4930,7 +4952,7 @@
             "apelido": "Doug",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "douglas@gmail.com",
             "niver": "03/08/1984",
             "nomeCompleto": "DOUGLAS S MARTINS",
             "socio": "titular",
@@ -4940,7 +4962,7 @@
             "apelido": "Edemar",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "edemar@gmail.com",
             "niver": "07/10/1957",
             "nomeCompleto": "EDEMAR TITSCHKOWSKI",
             "socio": "titular",
@@ -4950,7 +4972,7 @@
             "apelido": "Edna Bittencourt",
             "ativo": true,
             "classe": "C",
-            "email": "a@a",
+            "email": "edna@gmail.com",
             "genero": "FEMININO",
             "niver": "11/06/1997",
             "nomeCompleto": "EDNA BITTENCOURT",
@@ -4962,7 +4984,7 @@
             "apelido": "Amora",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "ednilson@gmail.com",
             "niver": "01/01/2001",
             "nomeCompleto": "EDNILSON RIBEIRO",
             "socio": "titular",
@@ -4972,7 +4994,7 @@
             "apelido": "Dudu",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "eduardo@gmail.com",
             "niver": "30/07/1999",
             "nomeCompleto": "EDUARDO BERGMAN",
             "socio": "titular",
@@ -4982,7 +5004,7 @@
             "apelido": "Elenilson",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "elenilson@gmail.com",
             "niver": "01/01/2001",
             "nomeCompleto": "ELENILSON CARVALHO",
             "socio": "titular",
@@ -4992,7 +5014,7 @@
             "apelido": "Elisa Voj",
             "ativo": true,
             "classe": "C",
-            "email": "a@a",
+            "email": "elisa@gmail.com",
             "genero": "FEMININO",
             "niver": "27/10/2016",
             "nomeCompleto": "ELISA BULLA VOJCIECHOVSKI",
@@ -5004,7 +5026,7 @@
             "apelido": "Erick",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "erick@gmail.com",
             "niver": "01/01/2001",
             "nomeCompleto": "ERICK CLUBE",
             "perfis": {
@@ -5017,7 +5039,7 @@
             "apelido": "Fabiana",
             "ativo": true,
             "classe": "C",
-            "email": "a@a",
+            "email": "fabiana@gmail.com",
             "genero": "FEMININO",
             "niver": "10/12/1985",
             "nomeCompleto": "FABIANA VILLATORRE",
@@ -5029,7 +5051,7 @@
             "apelido": "Fabio Batista",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "fabio@gmail.com",
             "niver": "07/05/1980",
             "nomeCompleto": "FABIO BATISTA",
             "socio": "titular",
@@ -5039,7 +5061,7 @@
             "apelido": "Felipe Parente",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "felipe@gmail.com",
             "niver": "21/05/1979",
             "nomeCompleto": "FELIPE ANDRADE PARENTE",
             "socio": "titular",
@@ -5049,7 +5071,7 @@
             "apelido": "Felipe Mikuska",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "felipe.mikuska@gmail.com",
             "niver": "25/09/1991",
             "nomeCompleto": "FELIPE MIKUSKA",
             "socio": "titular",
@@ -5059,7 +5081,7 @@
             "apelido": "Felipe Muraski",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "felipe.muraski@gmail.com",
             "niver": "14/04/1983",
             "nomeCompleto": "FELIPE PRETTO MURASKI",
             "socio": "titular",
@@ -5069,7 +5091,7 @@
             "apelido": "Fernando Cavalheiro",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "fernando@gmail.com",
             "niver": "14/04/2000",
             "nomeCompleto": "FERNANDO LEONARDO CAVALHEIRO",
             "socio": "titular",
@@ -5079,7 +5101,7 @@
             "apelido": "Flavia Titon",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "flavia@gmail.com",
             "niver": "07/10/1996",
             "nomeCompleto": "FLAVIA AVILA TITON",
             "socio": "dependente",
@@ -5089,7 +5111,7 @@
             "apelido": "Flavio Ferraz",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "flavio@gmail.com",
             "niver": "27/03/1972",
             "nomeCompleto": "FLAVIO FERRAZ",
             "socio": "titular",
@@ -5099,7 +5121,7 @@
             "apelido": "Frank Fast",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "frank@gmail.com",
             "niver": "01/01/2001",
             "nomeCompleto": "FRANK FAST",
             "socio": "titular",
@@ -5109,7 +5131,7 @@
             "apelido": "Frank Heinrichs",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "frank.heinrichs@gmail.com",
             "niver": "27/06/1980",
             "nomeCompleto": "FRANK HEINRICHS",
             "socio": "titular",
@@ -5119,7 +5141,7 @@
             "apelido": "Gabriel Martins",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "gabriel@gmail.com",
             "niver": "06/06/1995",
             "nomeCompleto": "GABRIEL MARTINS LACHOWSKI",
             "socio": "dependente",
@@ -5129,7 +5151,7 @@
             "apelido": "Geraldo Junior",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "geraldo@gmail.com",
             "niver": "02/05/1998",
             "nomeCompleto": "GERALDO SOARES JUNIOR",
             "socio": "titular",
@@ -5139,7 +5161,7 @@
             "apelido": "Gilson Oliveira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "gilson@gmail.com",
             "niver": "11/07/1967",
             "nomeCompleto": "GILSON OLIVEIRA",
             "socio": "titular",
@@ -5149,7 +5171,7 @@
             "apelido": "Giovani Lima",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "giovani@gmail.com",
             "niver": "23/07/1991",
             "nomeCompleto": "GIOVANI SOARES DE LIMA",
             "socio": "titular",
@@ -5159,7 +5181,7 @@
             "apelido": "Gustavo Carvalho",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "gustavo@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "GUSTAVO CARVALHO",
@@ -5171,7 +5193,7 @@
             "apelido": "Gustavo Ferraz",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "gustavo.ferraz@gmail.com",
             "niver": "16/06/1977",
             "nomeCompleto": "GUSTAVO FERRAZ",
             "socio": "titular",
@@ -5181,7 +5203,7 @@
             "apelido": "Helio Oliveira",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "helio@gmail.com",
             "niver": "24/10/1984",
             "nomeCompleto": "HELIO LEANDRO DE OLIVEIRA",
             "socio": "titular",
@@ -5191,7 +5213,7 @@
             "apelido": "Heloisa Silva",
             "ativo": true,
             "classe": "C",
-            "email": "a@a",
+            "email": "heloisa@gmail.com",
             "genero": "FEMININO",
             "niver": "18/10/2008",
             "nomeCompleto": "HELOISA VIEIRA DA SILVA",
@@ -5203,7 +5225,7 @@
             "apelido": "Henrique Santos",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "henrique@gmail.com",
             "niver": "11/12/2011",
             "nomeCompleto": "HENRIQUE SANTOS",
             "socio": "dependente",
@@ -5213,7 +5235,7 @@
             "apelido": "Isa",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "isabela@gmail.com",
             "niver": "02/06/1995",
             "nomeCompleto": "ISABELA REICHARDT",
             "socio": "dependente",
@@ -5223,7 +5245,7 @@
             "apelido": "Isabelle Balboa",
             "ativo": true,
             "classe": "C",
-            "email": "a@a",
+            "email": "isabelle@gmail.com",
             "genero": "FEMININO",
             "niver": "06/09/2006",
             "nomeCompleto": "ISABELLE BALBOA",
@@ -5235,7 +5257,7 @@
             "apelido": "Ivan Balboa",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "ivan@gmail.com",
             "niver": "07/09/1981",
             "nomeCompleto": "IVAN BALBOA",
             "socio": "titular",
@@ -5245,7 +5267,7 @@
             "apelido": "Jaison",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "jaison@gmail.com",
             "niver": "08/01/1981",
             "nomeCompleto": "JAISON URLIAN KLUG",
             "socio": "titular",
@@ -5255,7 +5277,7 @@
             "apelido": "Jean Souza",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "jean@gmail.com",
             "niver": "25/06/1982",
             "nomeCompleto": "JEAN CARLO DE SOUZA",
             "socio": "titular",
@@ -5265,7 +5287,7 @@
             "apelido": "Joao Bento",
             "ativo": true,
             "classe": "B",
-            "email": "j@j",
+            "email": "joao@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "JOAO BENTO PEREIRA",
@@ -5277,7 +5299,7 @@
             "apelido": "Joca",
             "ativo": true,
             "classe": "B",
-            "email": "joao@joao",
+            "email": "joao.diniz@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "JOAO DARIO DINIZ",
@@ -5289,7 +5311,7 @@
             "apelido": "Joao Francisco",
             "ativo": true,
             "classe": "B",
-            "email": "joao@jpoao",
+            "email": "joao.silva@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "JOAO FRANCISCO DA SILVA",
@@ -5301,7 +5323,7 @@
             "apelido": "Joao Maria",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "joao.sobrinho@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "JOAO MARIA SOBRINHO",
@@ -5313,7 +5335,7 @@
             "apelido": "Bigode",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "joao.vieira@gmail.com",
             "niver": "12/06/1994",
             "nomeCompleto": "JOAO PAULO DA SILVA VIEIRA",
             "socio": "titular",
@@ -5323,7 +5345,7 @@
             "apelido": "Kaiser",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "joao.kaiser@gmail.com",
             "niver": "19/07/1994",
             "nomeCompleto": "JOAO PAULO KAISER",
             "socio": "titular",
@@ -5333,7 +5355,7 @@
             "apelido": "Josiane Kamiya",
             "ativo": true,
             "classe": "C",
-            "email": "a@a",
+            "email": "josiane@gmail.com",
             "genero": "FEMININO",
             "niver": "19/09/1975",
             "nomeCompleto": "JOSIANE TEREZINHA KAMIYA",
@@ -5348,7 +5370,7 @@
             "apelido": "Julia Voj",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "julia@gmail.com",
             "niver": "05/05/2008",
             "nomeCompleto": "JULIA BULLA VOJCIECHOVSKI",
             "socio": "dependente",
@@ -5358,7 +5380,7 @@
             "apelido": "Kauan",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "kauan@gmail.com",
             "niver": "07/03/1990",
             "nomeCompleto": "KAUAN",
             "socio": "titular",
@@ -5366,22 +5388,25 @@
           },
           "-OwsQu8C80s-HjctaxJQ": {
             "apelido": "Leo Carrara",
-            "ativo": false,
+            "ativo": true,
+            "authUid": "oEsjPddBfKQjgtXqs8xgCd5VLEg2",
             "classe": "A",
-            "email": "",
+            "email": "leonardo@gmail.com",
+            "genero": "NAO_INFORMAR",
             "niver": "13/04/1975",
             "nomeCompleto": "LEONARDO CARRARA",
+            "participaRanking": true,
             "perfis": {
               "Árbitro": true
             },
             "socio": "titular",
-            "whatsapp": ""
+            "whatsapp": "(11) 11111-1111"
           },
           "-OwsQuAYh061hRIvdl1e": {
             "apelido": "Leonardo Zamprogna",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "leonardo.zamprogna@gmail.com",
             "niver": "12/12/1998",
             "nomeCompleto": "LEONARDO ZAMPROGNA",
             "socio": "titular",
@@ -5391,7 +5416,7 @@
             "apelido": "Luciane Vieira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "luciane@gmail.com",
             "niver": "29/10/1976",
             "nomeCompleto": "LUCIANE VIEIRA",
             "socio": "dependente",
@@ -5401,7 +5426,7 @@
             "apelido": "Luciano Cavalheiro",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "luciano@gmail.com",
             "niver": "04/11/1995",
             "nomeCompleto": "LUCIANO CAVALHEIRO",
             "socio": "titular",
@@ -5411,7 +5436,7 @@
             "apelido": "Luis Warkentin",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "luis@gmail.com",
             "niver": "06/09/1978",
             "nomeCompleto": "LUIS CARLOS WARKENTIN",
             "socio": "titular",
@@ -5421,7 +5446,7 @@
             "apelido": "Luiz Carlos",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "luiz@gmail.com",
             "niver": "01/01/2001",
             "nomeCompleto": "LUIZ CARLOS DE NOBREGA XAVIER",
             "socio": "titular",
@@ -5431,7 +5456,7 @@
             "apelido": "Luiza Martins",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "luiza@gmail.com",
             "niver": "17/04/1985",
             "nomeCompleto": "LUIZA M S MARTINS",
             "socio": "dependente",
@@ -5441,7 +5466,7 @@
             "apelido": "Maico",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "maico@gmail.com",
             "niver": "31/08/1981",
             "nomeCompleto": "MAICO ALI ZEIN",
             "socio": "titular",
@@ -5451,7 +5476,7 @@
             "apelido": "Manu",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "manuela@gmail.com",
             "niver": "28/06/2000",
             "nomeCompleto": "MANUELA KROKER",
             "socio": "dependente",
@@ -5461,7 +5486,7 @@
             "apelido": "Marcelo Silva",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "marcelo@gmail.com",
             "genero": "NAO_INFORMAR",
             "niver": "22/11/1972",
             "nomeCompleto": "MARCELO DA SILVA",
@@ -5473,7 +5498,7 @@
             "apelido": "Makoto",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "marcelo.makoto@gmail.com",
             "niver": "07/02/1975",
             "nomeCompleto": "MARCELO MAKOTO",
             "socio": "titular",
@@ -5483,7 +5508,7 @@
             "apelido": "Zoti",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "marcelo.zoti@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "MARCELO ZOTI",
@@ -5495,7 +5520,7 @@
             "apelido": "Marco Ribeiro",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "marco@gmail.com",
             "niver": "18/01/1978",
             "nomeCompleto": "MARCO RIBEIRO",
             "socio": "titular",
@@ -5505,7 +5530,7 @@
             "apelido": "Marcos Colombo",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "marcos@gmail.com",
             "niver": "01/09/1969",
             "nomeCompleto": "MARCOS FERNANDO COLOMBO",
             "socio": "titular",
@@ -5515,7 +5540,7 @@
             "apelido": "Marcus Scauri",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "marcus@gmail.com",
             "niver": "09/08/1986",
             "nomeCompleto": "MARCUS SCAURI",
             "socio": "titular",
@@ -5525,7 +5550,7 @@
             "apelido": "Michele Moraes",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "michele@gmail.com",
             "niver": "02/09/1998",
             "nomeCompleto": "MICHELE MORAES",
             "socio": "dependente",
@@ -5535,7 +5560,7 @@
             "apelido": "Natan",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "natan@gmail.com",
             "niver": "23/12/1998",
             "nomeCompleto": "NATAN ARAUJO",
             "socio": "titular",
@@ -5545,7 +5570,7 @@
             "apelido": "Nivaldo",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "nivaldo@gmail.com",
             "niver": "27/10/1970",
             "nomeCompleto": "NIVALDO PEREIRA",
             "socio": "titular",
@@ -5555,7 +5580,7 @@
             "apelido": "Pamela Balboa",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "pamela@gmail.com",
             "niver": "20/04/1984",
             "nomeCompleto": "PAMELA BALBOA",
             "socio": "dependente",
@@ -5565,7 +5590,7 @@
             "apelido": "Paulinho",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "paulo@gmail.com",
             "niver": "29/06/1986",
             "nomeCompleto": "PAULO CARLOS DA CRUZ",
             "socio": "titular",
@@ -5575,7 +5600,7 @@
             "apelido": "Pedro Azevedo",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "pedro@gmail.com",
             "niver": "13/04/2000",
             "nomeCompleto": "PEDRO ALCATRAO DE AZEVEDO",
             "socio": "titular",
@@ -5585,7 +5610,7 @@
             "apelido": "Pedro Lachowski",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "pedro.lachowski@gmail.com",
             "niver": "08/06/1997",
             "nomeCompleto": "PEDRO MARTINS LACHOWSKI",
             "socio": "titular",
@@ -5595,7 +5620,7 @@
             "apelido": "Rafael Gregorio",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "rafael@gmail.com",
             "niver": "19/03/1991",
             "nomeCompleto": "RAFAEL GREGORIO",
             "socio": "titular",
@@ -5605,7 +5630,7 @@
             "apelido": "Raianne Kamiya",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "raianne@gmail.com",
             "niver": "31/07/2006",
             "nomeCompleto": "RAIANNE KAMIYA",
             "socio": "dependente",
@@ -5615,7 +5640,7 @@
             "apelido": "Ricardo Lima",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "ricardo@gmail.com",
             "niver": "09/12/1996",
             "nomeCompleto": "RICARDO ALVES DE LIMA",
             "socio": "titular",
@@ -5625,7 +5650,7 @@
             "apelido": "Rildo",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "rildo@gmail.com",
             "niver": "08/07/1969",
             "nomeCompleto": "RILDO SANTOS",
             "perfis": {
@@ -5638,7 +5663,7 @@
             "apelido": "Robert Menendez",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "robert@gmail.com",
             "niver": "08/01/1990",
             "nomeCompleto": "ROBERT MENENDEZ",
             "socio": "titular",
@@ -5648,7 +5673,7 @@
             "apelido": "Robson Schneider",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "robson@gmail.com",
             "niver": "02/04/1982",
             "nomeCompleto": "ROBSON SCHNEIDER DA NATIVIDADE",
             "socio": "titular",
@@ -5658,7 +5683,7 @@
             "apelido": "Rodrigo Pereira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "rodrigo@gmail.com",
             "niver": "27/11/1998",
             "nomeCompleto": "RODRIGO ISAAK PEREIRA",
             "socio": "titular",
@@ -5668,7 +5693,7 @@
             "apelido": "Rodrigo Voj",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "rodrigo.vojciechovski@gmail.com",
             "niver": "23/03/1989",
             "nomeCompleto": "RODRIGO VOJCIECHOVSKI",
             "socio": "titular",
@@ -5678,7 +5703,7 @@
             "apelido": "Rodrigo Weich",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "rodrigo.weich@gmail.com",
             "niver": "20/03/1986",
             "nomeCompleto": "RODRIGO WEICH",
             "socio": "titular",
@@ -5688,7 +5713,7 @@
             "apelido": "Ronaldo Bitencourt",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "ronaldo@gmail.com",
             "niver": "02/03/1987",
             "nomeCompleto": "RONALDO BITENCOURT",
             "socio": "titular",
@@ -5698,7 +5723,7 @@
             "apelido": "Taborda",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "ronaldo.taborda@gmail.com",
             "niver": "26/05/1973",
             "nomeCompleto": "RONALDO TABORDA",
             "perfis": {
@@ -5711,7 +5736,7 @@
             "apelido": "Rony Duck",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "rony@gmail.com",
             "niver": "14/04/1970",
             "nomeCompleto": "RONY WILMAR DUCK",
             "socio": "titular",
@@ -5721,7 +5746,7 @@
             "apelido": "Silvane",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "silvane@gmail.com",
             "niver": "25/02/1973",
             "nomeCompleto": "SILVANE CORREA",
             "socio": "dependente",
@@ -5731,7 +5756,7 @@
             "apelido": "Silvanio Pereira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "silvanio@gmail.com",
             "niver": "20/03/1971",
             "nomeCompleto": "SILVANIO PEREIRA FILHO",
             "socio": "titular",
@@ -5741,7 +5766,7 @@
             "apelido": "Stefany Ferreira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "stefany@gmail.com",
             "niver": "07/05/1996",
             "nomeCompleto": "STEFANY RIBEIRO FERREIRA",
             "socio": "dependente",
@@ -5751,7 +5776,7 @@
             "apelido": "Susan",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "susan@gmail.com",
             "niver": "30/10/1981",
             "nomeCompleto": "SUSAN AUGUST",
             "socio": "dependente",
@@ -5761,7 +5786,7 @@
             "apelido": "Santos",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "teste@gmail.com",
             "niver": "01/01/2001",
             "nomeCompleto": "TESTE DA SILVA SANTOS",
             "socio": "visitante",
@@ -5771,7 +5796,7 @@
             "apelido": "Thais Freitas",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "thais@gmail.com",
             "niver": "27/04/1995",
             "nomeCompleto": "THAIS FREITAS",
             "socio": "dependente",
@@ -5781,7 +5806,7 @@
             "apelido": "Thomas August",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "thomas@gmail.com",
             "niver": "15/05/1981",
             "nomeCompleto": "THOMAS AUGUST",
             "socio": "titular",
@@ -5791,7 +5816,7 @@
             "apelido": "Thomas Warkentin",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "thomas.warkentin@gmail.com",
             "niver": "21/07/2008",
             "nomeCompleto": "THOMAS WARKENTIN",
             "socio": "dependente",
@@ -5801,7 +5826,7 @@
             "apelido": "Timo",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "timo@gmail.com",
             "niver": "25/08/2008",
             "nomeCompleto": "TIMO AUGUST",
             "socio": "dependente",
@@ -5811,7 +5836,7 @@
             "apelido": "Toni Olimpico",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "toni@gmail.com",
             "niver": "30/07/1978",
             "nomeCompleto": "TONI OLIMPICO",
             "socio": "titular",
@@ -5821,7 +5846,7 @@
             "apelido": "Buiu",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "valteir@gmail.com",
             "niver": "25/01/1977",
             "nomeCompleto": "VALTEIR ZACARIAS DE SOUZA",
             "socio": "titular",
@@ -5831,7 +5856,7 @@
             "apelido": "Vania",
             "ativo": true,
             "classe": "C",
-            "email": "vania@teste",
+            "email": "vania@gmail.com",
             "fcmTokens": {
               "cgmmSFuGwSrBLrNyU-W6pa:APA91bEyaq3_QDlxLThsmWGFrWVewjn6pvsWQx4fXX9ZdZ-TgpEnTnMl0ybHRXA8Ik60QrqcJGNPTSm5G-pJemAiDmew47hHlH5A3uuVWhLm7ZnuqGpKci8": true
             },
@@ -5850,7 +5875,7 @@
             "apelido": "Veridiane Voj",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "veridiane@gmail.com",
             "niver": "08/04/1990",
             "nomeCompleto": "VERIDIANE BULLA VOJCIECHOVSKI",
             "socio": "dependente",
@@ -5860,7 +5885,7 @@
             "apelido": "Victoria Zeni",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "victoria@gmail.com",
             "niver": "20/11/1998",
             "nomeCompleto": "VICTORIA ZENI LEONOR",
             "socio": "dependente",
@@ -5870,7 +5895,7 @@
             "apelido": "Vitor Zamprogna",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "vitor@gmail.com",
             "niver": "19/03/1996",
             "nomeCompleto": "VITOR ZAMPROGNA",
             "socio": "titular",
@@ -5880,7 +5905,7 @@
             "apelido": "Vivianne Laverde",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "vivianne@gmail.com",
             "niver": "26/03/1990",
             "nomeCompleto": "VIVIANNE LAVERDE",
             "socio": "dependente",
@@ -5890,7 +5915,7 @@
             "apelido": "Wilmar",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "wilmar@gmail.com",
             "niver": "28/06/1971",
             "nomeCompleto": "WILMAR KROKER",
             "socio": "titular",
@@ -5900,7 +5925,7 @@
             "apelido": "Yuri",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "yuri@gmail.com",
             "niver": "13/09/1999",
             "nomeCompleto": "YURI HARDER",
             "socio": "titular",
@@ -5910,7 +5935,7 @@
             "apelido": "Teste",
             "ativo": true,
             "classe": "",
-            "email": "teste@teste",
+            "email": "teste.silva@gmail.com",
             "genero": "NAO_INFORMAR",
             "niver": "01/01/2001",
             "nomeCompleto": "TESTE DA SILVA",
@@ -5922,7 +5947,7 @@
             "apelido": "Federer",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "roger@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ROGER FEDERER",
@@ -5934,7 +5959,7 @@
             "apelido": "Murray",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "andy@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ANDY MURRAY",
@@ -5946,7 +5971,7 @@
             "apelido": "Del Potro",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "juan@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "JUAN MARTIN DEL POTRO",
@@ -5958,7 +5983,7 @@
             "apelido": "Verdasco",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "fernando.verdasco@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "FERNANDO VERDASCO",
@@ -5970,7 +5995,7 @@
             "apelido": "Nadal",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "rafael.nadal@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "RAFAEL NADAL",
@@ -5982,7 +6007,7 @@
             "apelido": "Djokovic",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "novak@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "NOVAK DJOKOVIC",
@@ -5994,7 +6019,7 @@
             "apelido": "Davydenko",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "nicolay@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "NICOLAY DAVYDENKO",
@@ -6006,7 +6031,7 @@
             "apelido": "Soderling",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "robin@gmail.com",
             "fcmToken": "c8JjONGo66i-WNQ40PwLC7:APA91bHgBEqxuP0VLZFYVdNEp7r0j36UN-L3Id2NdmLr49uNpk7XcR0H6zbsIYJIAN5DBVFA5FswATIT_6pyCTUrgXqUooF2MfwSDb9T0KBMKzLCtbYDIqs",
             "fcmTokens": {
               "c8JjONGo66i-WNQ40PwLC7:APA91bHgBEqxuP0VLZFYVdNEp7r0j36UN-L3Id2NdmLr49uNpk7XcR0H6zbsIYJIAN5DBVFA5FswATIT_6pyCTUrgXqUooF2MfwSDb9T0KBMKzLCtbYDIqs": true
@@ -6022,7 +6047,7 @@
             "apelido": "Zverev",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "alexander@gmail.com",
             "fcmTokens": {
               "cPxwrjyAxZ12OP1LcSvbpu:APA91bGHGGjyRUbPccuknljG-1Mi5cXaVaxGbLMQVvRX7Y1rJGhlSqT_txKj7TCgnrB0u-dIvXhQReiSJqPylw8OVOGclnUzdm740fgMqAWrj5hh8axtvDc": true
             },
@@ -6044,7 +6069,7 @@
             "apelido": "Shelton",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "ben.shelton@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "BEN SHELTON",
@@ -6056,7 +6081,7 @@
             "apelido": "Fils",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "arthur.fils@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ARTHUR FILS",
@@ -6068,7 +6093,7 @@
             "apelido": "Jodar",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "rafael.jodar@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "RAFAEL JODAR",
@@ -6080,7 +6105,7 @@
             "apelido": "Alcaraz",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "carlos@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "CARLOS ALCARAZ",
@@ -6092,7 +6117,7 @@
             "apelido": "Medvedev",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "daniil@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "DANIIL MEDVEDEV",
@@ -6104,7 +6129,7 @@
             "apelido": "Cobolli",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "flavio.cobolli@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "FLAVIO COBOLLI",
@@ -6116,7 +6141,7 @@
             "apelido": "Tiafoe",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "frances@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "FRANCES TIAFOE",
@@ -6128,7 +6153,7 @@
             "apelido": "De Minaur",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "alex@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALEX DE MINAUR",
@@ -6140,7 +6165,7 @@
             "apelido": "Fritz",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "taylor@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "TAYLOR FRITZ",
@@ -6152,7 +6177,7 @@
             "apelido": "Alex",
             "ativo": true,
             "classe": "B",
-            "email": "a@a",
+            "email": "alex.souza@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALEX DE SOUZA",
@@ -6167,7 +6192,7 @@
             "apelido": "Tete",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "tete@gmail.com",
             "genero": "NAO_INFORMAR",
             "niver": "01/01/2001",
             "nomeCompleto": "TETE",
@@ -6522,6 +6547,136 @@
               "usuarioId": "-OwsQrjn7GfNwbVpBEIx",
               "vinculo": "titular"
             }
+          },
+          "2026-12-19": {
+            "-P9DP6pHhAjEHJE4cghT": {
+              "entrada": 1797685542046,
+              "motivoSaida": "Inatividade",
+              "plataforma": "Web PC",
+              "saida": 1797685893819,
+              "status": "offline",
+              "ultimaAtividade": 1797685544510,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P9DRpUWcfavm7xN8_0w": {
+              "entrada": 1797686253358,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1797686662444,
+              "status": "offline",
+              "ultimaAtividade": 1797686655359,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P9DTSB-EVqYXgey4boN": {
+              "entrada": 1797686678133,
+              "motivoSaida": "App fechado / Desconexão",
+              "perfis": {
+                "Professor": true
+              },
+              "plataforma": "Web PC",
+              "saida": 1797687983973,
+              "status": "offline",
+              "ultimaAtividade": 1797687973289,
+              "usuario": "ALEX DE SOUZA",
+              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
+              "vinculo": "titular"
+            },
+            "-P9DYToY8Go-1DUrYKIP": {
+              "entrada": 1797687995444,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1797688004825,
+              "status": "offline",
+              "ultimaAtividade": 1797687995696,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P9DZrmVWrAru0L2eNd6": {
+              "entrada": 1797688359969,
+              "motivoSaida": "Saída manual",
+              "perfis": {
+                "Professor": true
+              },
+              "plataforma": "Web PC",
+              "saida": 1797688623508,
+              "status": "offline",
+              "ultimaAtividade": 1797688617205,
+              "usuario": "ALEX DE SOUZA",
+              "usuarioId": "-P6kMsBfbuEFl8n0Mdx3",
+              "vinculo": "titular"
+            },
+            "-P9DgsVyFhSEYjSbx7Ju": {
+              "entrada": 1797690459947,
+              "motivoSaida": "Inatividade",
+              "perfis": {
+                "Árbitro": true
+              },
+              "plataforma": "Web PC",
+              "saida": 1797690960715,
+              "status": "offline",
+              "ultimaAtividade": 1797690648057,
+              "usuario": "LEONARDO CARRARA",
+              "usuarioId": "-OwsQu8C80s-HjctaxJQ",
+              "vinculo": "titular"
+            },
+            "-P9Dh2nDq-1d_snZxoaK": {
+              "entrada": 1797690506300,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Web PC",
+              "saida": 1797690537748,
+              "status": "offline",
+              "ultimaAtividade": 1797690506510,
+              "usuario": "ADRIANO GOMES FEITOSA",
+              "usuarioId": "-OwsQrDpFbGx4981OGtl",
+              "vinculo": "titular"
+            },
+            "-P9Dj9sn2Enc3JDS-gKx": {
+              "entrada": 1797691059486,
+              "motivoSaida": "Saída manual",
+              "perfis": {
+                "Árbitro": true
+              },
+              "plataforma": "Web PC",
+              "saida": 1797691787586,
+              "status": "offline",
+              "ultimaAtividade": 1797691778929,
+              "usuario": "LEONARDO CARRARA",
+              "usuarioId": "-OwsQu8C80s-HjctaxJQ",
+              "vinculo": "titular"
+            },
+            "-P9E6Jnxp65o2_GCuvQ4": {
+              "entrada": 1797697391614,
+              "motivoSaida": "Inatividade",
+              "perfis": {
+                "Árbitro": true
+              },
+              "plataforma": "Web PC",
+              "saida": 1797698316645,
+              "status": "offline",
+              "ultimaAtividade": 1797698009425,
+              "usuario": "LEONARDO CARRARA",
+              "usuarioId": "-OwsQu8C80s-HjctaxJQ",
+              "vinculo": "titular"
+            },
+            "-P9EA01AdY48w2vBgsJn": {
+              "entrada": 1797698359094,
+              "motivoSaida": "Saída manual",
+              "perfis": {
+                "Árbitro": true
+              },
+              "plataforma": "Web PC",
+              "saida": 1797698522275,
+              "status": "offline",
+              "ultimaAtividade": 1797698515617,
+              "usuario": "LEONARDO CARRARA",
+              "usuarioId": "-OwsQu8C80s-HjctaxJQ",
+              "vinculo": "titular"
+            }
           }
         },
         "ranking": {
@@ -6654,6 +6809,33 @@
               "-OwsQsOyElCs3tU9DKnc",
               "-OwsQtVYgRUuhkdbD5Cd"
             ]
+          }
+        },
+        "reservas": {
+          "Quadra - 1": {
+            "7_13": {
+              "borda": "1h",
+              "confirmacoes": {
+                "Administração (Gestor)": true
+              },
+              "dataCompleta": "2026-12-20",
+              "dia": 7,
+              "duracao": 1,
+              "hora": 13,
+              "isRanking": false,
+              "jogadores": "Administração (Gestor)",
+              "jogadores_completo": "Administração (Gestor)",
+              "organizador": "Administração (Gestor)",
+              "status": "confirmada",
+              "tipo": "comum"
+            }
+          }
+        },
+        "usuariosOnline": {
+          "GESTOR": {
+            "isGestor": true,
+            "lastSeen": 1797758889936,
+            "usuario": "Gestor Mestre"
           }
         }
       }
@@ -6854,7 +7036,7 @@
             "apelido": "Taborda",
             "ativo": true,
             "classe": "B",
-            "email": "ronaldo.taborda@gmaol.com",
+            "email": "ronaldo@gmail.com",
             "genero": "MASCULINO",
             "isPro": true,
             "niver": "26/05/1973",
@@ -6874,7 +7056,7 @@
             "apelido": "Gustavo",
             "ativo": true,
             "classe": "B",
-            "email": "gugcarvalho.84@gmail.com",
+            "email": "gustavo@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "GUSTAVO",
@@ -7417,7 +7599,7 @@
             "apelido": "Adriano Feitosa",
             "ativo": true,
             "classe": "B",
-            "email": "jog@gamail.com",
+            "email": "adriano@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ADRIANO GOMES FEITOSA",
@@ -7432,7 +7614,7 @@
             "apelido": "Alessandro Xavier",
             "ativo": true,
             "classe": "B",
-            "email": "ert@err",
+            "email": "alessandro@gmail.com",
             "genero": "MASCULINO",
             "niver": "04/04/1975",
             "nomeCompleto": "ALESSANDRO ROMERO XAVIER",
@@ -7444,7 +7626,7 @@
             "apelido": "Alexa",
             "ativo": false,
             "classe": "C",
-            "email": "",
+            "email": "alexandra@gmail.com",
             "genero": "MASCULINO",
             "niver": "11/03/1975",
             "nomeCompleto": "ALEXANDRA AVILA",
@@ -7459,7 +7641,7 @@
             "apelido": "Avila",
             "ativo": false,
             "classe": "C",
-            "email": "",
+            "email": "alexandre@gmail.com",
             "genero": "MASCULINO",
             "niver": "21/09/1974",
             "nomeCompleto": "ALEXANDRE AVILA",
@@ -7471,7 +7653,7 @@
             "apelido": "Alexandre Camargo",
             "ativo": true,
             "classe": "B",
-            "email": "ale@le",
+            "email": "alexandre.camargo@gmail.com",
             "genero": "MASCULINO",
             "niver": "21/03/1995",
             "nomeCompleto": "ALEXANDRE CAMARGO",
@@ -7483,7 +7665,7 @@
             "apelido": "Alexandre Voj",
             "ativo": true,
             "classe": "B",
-            "email": "a@a",
+            "email": "alexandre.vojciechovski@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALEXANDRE VOJCIECHOVSKI",
@@ -7495,7 +7677,7 @@
             "apelido": "Alice Pereira",
             "ativo": true,
             "classe": "B",
-            "email": "a@a",
+            "email": "alice@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALICE ALMEIDA PEREIRA",
@@ -7507,7 +7689,7 @@
             "apelido": "Alice Duck",
             "ativo": true,
             "classe": "B",
-            "email": "a@a",
+            "email": "alice.duck@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALICE DUCK",
@@ -7519,7 +7701,7 @@
             "apelido": "Aline Garcia",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "aline@gmail.com",
             "genero": "MASCULINO",
             "niver": "27/02/1990",
             "nomeCompleto": "ALINE MULLER GARCIA",
@@ -7531,7 +7713,7 @@
             "apelido": "Aline Sato",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "aline.sato@gmail.com",
             "genero": "MASCULINO",
             "niver": "09/03/1990",
             "nomeCompleto": "ALINE SATO",
@@ -7543,7 +7725,7 @@
             "apelido": "Aline Mazzant",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "aline.mazzant@gmail.com",
             "genero": "MASCULINO",
             "niver": "21/06/1990",
             "nomeCompleto": "ALINE SILVA MAZZANT",
@@ -7555,7 +7737,7 @@
             "apelido": "Allana Barbosa",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "allana@gmail.com",
             "genero": "MASCULINO",
             "niver": "13/04/1996",
             "nomeCompleto": "ALLANA BARBOSA",
@@ -7567,7 +7749,7 @@
             "apelido": "Almir",
             "ativo": true,
             "classe": "B",
-            "email": "allir@al",
+            "email": "almir@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALMIR ALVES DA CRUZ",
@@ -7579,7 +7761,7 @@
             "apelido": "Ana Francisca",
             "ativo": true,
             "classe": "B",
-            "email": "a@a",
+            "email": "ana@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ANA FRANCISCA SANTOS",
@@ -7591,7 +7773,7 @@
             "apelido": "Ana Julia",
             "ativo": true,
             "classe": "B",
-            "email": "ana@ana.com",
+            "email": "ana.martins@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ANA JULIA MARTINS",
@@ -7603,7 +7785,7 @@
             "apelido": "An Alice",
             "ativo": true,
             "classe": "B",
-            "email": "ana@ana.com",
+            "email": "ana.dourado@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ANA LICE DOURADO",
@@ -7615,7 +7797,7 @@
             "apelido": "Ana Maria Marinho",
             "ativo": true,
             "classe": "B",
-            "email": "we@sd",
+            "email": "ana.gomes@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ANA MARIA MARINHO GOMES",
@@ -7627,7 +7809,7 @@
             "apelido": "Ana Paula Pereira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "ana.pereira@gmail.com",
             "genero": "MASCULINO",
             "niver": "07/06/2000",
             "nomeCompleto": "ANA PAULA KESSLER PEREIRA",
@@ -7639,7 +7821,7 @@
             "apelido": "Andre Guzik",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "andre@gmail.com",
             "genero": "MASCULINO",
             "niver": "27/03/1997",
             "nomeCompleto": "ANDRE GUZIK",
@@ -7651,7 +7833,7 @@
             "apelido": "Andreia Almeida",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "andreia@gmail.com",
             "genero": "MASCULINO",
             "niver": "14/02/1996",
             "nomeCompleto": "ANDREIA ANSELMO DE ALMEIDA",
@@ -7663,7 +7845,7 @@
             "apelido": "Xara",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "arnold@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/1963",
             "nomeCompleto": "ARNOLD DUCK",
@@ -7675,7 +7857,7 @@
             "apelido": "Arnold",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "arnold.winter@gmail.com",
             "genero": "MASCULINO",
             "niver": "31/03/1970",
             "nomeCompleto": "ARNOLD WINTER",
@@ -7687,7 +7869,7 @@
             "apelido": "Arthur Amorim",
             "ativo": true,
             "classe": "A",
-            "email": "ar@arthur",
+            "email": "arthur@gmail.com",
             "genero": "MASCULINO",
             "niver": "10/03/1995",
             "nomeCompleto": "ARTHUR AMORIM MODESTO",
@@ -7699,7 +7881,7 @@
             "apelido": "Arthur Warkentin",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "arthur.warkentin@gmail.com",
             "genero": "MASCULINO",
             "niver": "21/07/2008",
             "nomeCompleto": "ARTHUR WARKENTIN",
@@ -7711,7 +7893,7 @@
             "apelido": "Ben August",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "ben@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/06/2011",
             "nomeCompleto": "BEN LUCCA AUGUST",
@@ -7723,7 +7905,7 @@
             "apelido": "Bernardo",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "bernardo@gmail.com",
             "genero": "MASCULINO",
             "niver": "29/09/2008",
             "nomeCompleto": "BERNARDO CARRARA",
@@ -7735,7 +7917,7 @@
             "apelido": "Bianca",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "bianca@gmail.com",
             "genero": "MASCULINO",
             "niver": "17/05/2002",
             "nomeCompleto": "BIANCA KROKER",
@@ -7747,7 +7929,7 @@
             "apelido": "Caina Balboa",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "caina@gmail.com",
             "genero": "MASCULINO",
             "niver": "03/09/2003",
             "nomeCompleto": "CAINA BALBOA",
@@ -7759,7 +7941,7 @@
             "apelido": "Caroline Charnei",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "caroline@gmail.com",
             "genero": "MASCULINO",
             "niver": "16/07/1998",
             "nomeCompleto": "CAROLINE CHARNEI",
@@ -7771,7 +7953,7 @@
             "apelido": "Claudio Warkentin",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "claudio@gmail.com",
             "genero": "MASCULINO",
             "niver": "11/06/1980",
             "nomeCompleto": "CLAUDIO WARKENTIN",
@@ -7783,7 +7965,7 @@
             "apelido": "Clodoaldo",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "clodoaldo@gmail.com",
             "genero": "MASCULINO",
             "niver": "27/12/1970",
             "nomeCompleto": "CLODOALDO MOREIRA",
@@ -7795,7 +7977,7 @@
             "apelido": "Convidado",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "convidado@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "CONVIDADO",
@@ -7807,7 +7989,7 @@
             "apelido": "Cristina Pirachovski",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "cristina@gmail.com",
             "genero": "MASCULINO",
             "niver": "24/01/1987",
             "nomeCompleto": "CRISTINA PIRACHOVSKI",
@@ -7819,7 +8001,7 @@
             "apelido": "Danielle Pereira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "danielle@gmail.com",
             "genero": "MASCULINO",
             "niver": "30/07/1979",
             "nomeCompleto": "DANIELLE ISAAK PEREIRA",
@@ -7831,7 +8013,7 @@
             "apelido": "Davi Voj",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "davi@gmail.com",
             "genero": "MASCULINO",
             "niver": "26/10/2013",
             "nomeCompleto": "DAVI VOJCIECHOVSKI",
@@ -7843,7 +8025,7 @@
             "apelido": "Diego Paraiso",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "diego@gmail.com",
             "genero": "MASCULINO",
             "niver": "13/11/1988",
             "nomeCompleto": "DIEGO MATIAS PARAISO",
@@ -7855,7 +8037,7 @@
             "apelido": "Diosnei",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "diosnei@gmail.com",
             "genero": "MASCULINO",
             "niver": "21/09/1990",
             "nomeCompleto": "DIOSNEI KOMAN",
@@ -7867,7 +8049,7 @@
             "apelido": "Doug",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "douglas@gmail.com",
             "genero": "MASCULINO",
             "niver": "03/08/1984",
             "nomeCompleto": "DOUGLAS S MARTINS",
@@ -7879,7 +8061,7 @@
             "apelido": "Edemar",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "edemar@gmail.com",
             "genero": "MASCULINO",
             "niver": "07/10/1957",
             "nomeCompleto": "EDEMAR TITSCHKOWSKI",
@@ -7891,7 +8073,7 @@
             "apelido": "Edna Bittencourt",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "edna@gmail.com",
             "genero": "MASCULINO",
             "niver": "11/06/1997",
             "nomeCompleto": "EDNA BITTENCOURT",
@@ -7903,7 +8085,7 @@
             "apelido": "Amora",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "ednilson@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "EDNILSON RIBEIRO",
@@ -7915,7 +8097,7 @@
             "apelido": "Dudu",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "eduardo@gmail.com",
             "genero": "MASCULINO",
             "niver": "30/07/1999",
             "nomeCompleto": "EDUARDO BERGMAN",
@@ -7927,7 +8109,7 @@
             "apelido": "Elenilson",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "elenilson@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ELENILSON CARVALHO",
@@ -7939,7 +8121,7 @@
             "apelido": "Elisa Voj",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "elisa@gmail.com",
             "genero": "MASCULINO",
             "niver": "27/10/2016",
             "nomeCompleto": "ELISA BULLA VOJCIECHOVSKI",
@@ -7951,7 +8133,7 @@
             "apelido": "Erick",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "erick@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ERICK CLUBE",
@@ -7966,7 +8148,7 @@
             "apelido": "Fabiana",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "fabiana@gmail.com",
             "genero": "MASCULINO",
             "niver": "10/12/1985",
             "nomeCompleto": "FABIANA VILLATORRE",
@@ -7978,7 +8160,7 @@
             "apelido": "Fabio Batista",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "fabio@gmail.com",
             "genero": "MASCULINO",
             "niver": "07/05/1980",
             "nomeCompleto": "FABIO BATISTA",
@@ -7990,7 +8172,7 @@
             "apelido": "Felipe Parente",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "felipe@gmail.com",
             "genero": "MASCULINO",
             "niver": "21/05/1979",
             "nomeCompleto": "FELIPE ANDRADE PARENTE",
@@ -8002,7 +8184,7 @@
             "apelido": "Felipe Mikuska",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "felipe.mikuska@gmail.com",
             "genero": "MASCULINO",
             "niver": "25/09/1991",
             "nomeCompleto": "FELIPE MIKUSKA",
@@ -8014,7 +8196,7 @@
             "apelido": "Felipe Muraski",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "felipe.muraski@gmail.com",
             "genero": "MASCULINO",
             "niver": "14/04/1983",
             "nomeCompleto": "FELIPE PRETTO MURASKI",
@@ -8026,7 +8208,7 @@
             "apelido": "Fernando Cavalheiro",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "fernando@gmail.com",
             "genero": "MASCULINO",
             "niver": "14/04/2000",
             "nomeCompleto": "FERNANDO LEONARDO CAVALHEIRO",
@@ -8038,7 +8220,7 @@
             "apelido": "Flavia Titon",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "flavia@gmail.com",
             "genero": "MASCULINO",
             "niver": "07/10/1996",
             "nomeCompleto": "FLAVIA AVILA TITON",
@@ -8050,7 +8232,7 @@
             "apelido": "Flavio Ferraz",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "flavio@gmail.com",
             "genero": "MASCULINO",
             "niver": "27/03/1972",
             "nomeCompleto": "FLAVIO FERRAZ",
@@ -8062,7 +8244,7 @@
             "apelido": "Frank Fast",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "frank@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "FRANK FAST",
@@ -8074,7 +8256,7 @@
             "apelido": "Frank Heinrichs",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "frank.heinrichs@gmail.com",
             "genero": "MASCULINO",
             "niver": "27/06/1980",
             "nomeCompleto": "FRANK HEINRICHS",
@@ -8086,7 +8268,7 @@
             "apelido": "Gabriel Martins",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "gabriel@gmail.com",
             "genero": "MASCULINO",
             "niver": "06/06/1995",
             "nomeCompleto": "GABRIEL MARTINS LACHOWSKI",
@@ -8098,7 +8280,7 @@
             "apelido": "Geraldo Junior",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "geraldo@gmail.com",
             "genero": "MASCULINO",
             "niver": "02/05/1998",
             "nomeCompleto": "GERALDO SOARES JUNIOR",
@@ -8110,7 +8292,7 @@
             "apelido": "Gilson Oliveira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "gilson@gmail.com",
             "genero": "MASCULINO",
             "niver": "11/07/1967",
             "nomeCompleto": "GILSON OLIVEIRA",
@@ -8122,7 +8304,7 @@
             "apelido": "Giovani Lima",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "giovani@gmail.com",
             "genero": "MASCULINO",
             "niver": "23/07/1991",
             "nomeCompleto": "GIOVANI SOARES DE LIMA",
@@ -8134,7 +8316,7 @@
             "apelido": "Gustavo Carvalho",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "gustavo@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "GUSTAVO CARVALHO",
@@ -8146,7 +8328,7 @@
             "apelido": "Gustavo Ferraz",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "gustavo.ferraz@gmail.com",
             "genero": "MASCULINO",
             "niver": "16/06/1977",
             "nomeCompleto": "GUSTAVO FERRAZ",
@@ -8158,7 +8340,7 @@
             "apelido": "Helio Oliveira",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "helio@gmail.com",
             "genero": "MASCULINO",
             "niver": "24/10/1984",
             "nomeCompleto": "HELIO LEANDRO DE OLIVEIRA",
@@ -8170,7 +8352,7 @@
             "apelido": "Heloisa Silva",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "heloisa@gmail.com",
             "genero": "MASCULINO",
             "niver": "18/10/2008",
             "nomeCompleto": "HELOISA VIEIRA DA SILVA",
@@ -8182,7 +8364,7 @@
             "apelido": "Henrique Santos",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "henrique@gmail.com",
             "genero": "MASCULINO",
             "niver": "11/12/2011",
             "nomeCompleto": "HENRIQUE SANTOS",
@@ -8194,7 +8376,7 @@
             "apelido": "Isa",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "isabela@gmail.com",
             "genero": "MASCULINO",
             "niver": "02/06/1995",
             "nomeCompleto": "ISABELA REICHARDT",
@@ -8206,7 +8388,7 @@
             "apelido": "Isabelle Balboa",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "isabelle@gmail.com",
             "genero": "MASCULINO",
             "niver": "06/09/2006",
             "nomeCompleto": "ISABELLE BALBOA",
@@ -8218,7 +8400,7 @@
             "apelido": "Ivan Balboa",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "ivan@gmail.com",
             "genero": "MASCULINO",
             "niver": "07/09/1981",
             "nomeCompleto": "IVAN BALBOA",
@@ -8230,7 +8412,7 @@
             "apelido": "Jaison",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "jaison@gmail.com",
             "genero": "MASCULINO",
             "niver": "08/01/1981",
             "nomeCompleto": "JAISON URLIAN KLUG",
@@ -8242,7 +8424,7 @@
             "apelido": "Jean Souza",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "jean@gmail.com",
             "genero": "MASCULINO",
             "niver": "25/06/1982",
             "nomeCompleto": "JEAN CARLO DE SOUZA",
@@ -8254,7 +8436,7 @@
             "apelido": "Joao Bento",
             "ativo": true,
             "classe": "B",
-            "email": "j@j",
+            "email": "joao@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "JOAO BENTO PEREIRA",
@@ -8266,7 +8448,7 @@
             "apelido": "Joca",
             "ativo": true,
             "classe": "B",
-            "email": "joao@joao",
+            "email": "joao.diniz@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "JOAO DARIO DINIZ",
@@ -8278,7 +8460,7 @@
             "apelido": "Joao Francisco",
             "ativo": true,
             "classe": "B",
-            "email": "joao@jpoao",
+            "email": "joao.silva@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "JOAO FRANCISCO DA SILVA",
@@ -8290,7 +8472,7 @@
             "apelido": "Joao Maria",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "joao.sobrinho@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "JOAO MARIA SOBRINHO",
@@ -8302,7 +8484,7 @@
             "apelido": "Bigode",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "joao.vieira@gmail.com",
             "genero": "MASCULINO",
             "niver": "12/06/1994",
             "nomeCompleto": "JOAO PAULO DA SILVA VIEIRA",
@@ -8314,7 +8496,7 @@
             "apelido": "Kaiser",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "joao.kaiser@gmail.com",
             "genero": "MASCULINO",
             "niver": "19/07/1994",
             "nomeCompleto": "JOAO PAULO KAISER",
@@ -8326,7 +8508,7 @@
             "apelido": "Josiane Kamiya",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "josiane@gmail.com",
             "genero": "MASCULINO",
             "niver": "19/09/1975",
             "nomeCompleto": "JOSIANE TEREZINHA KAMIYA",
@@ -8338,7 +8520,7 @@
             "apelido": "Julia Voj",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "julia@gmail.com",
             "genero": "MASCULINO",
             "niver": "05/05/2008",
             "nomeCompleto": "JULIA BULLA VOJCIECHOVSKI",
@@ -8350,7 +8532,7 @@
             "apelido": "Kauan",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "kauan@gmail.com",
             "genero": "MASCULINO",
             "niver": "07/03/1990",
             "nomeCompleto": "KAUAN",
@@ -8362,7 +8544,7 @@
             "apelido": "Leo Carrara",
             "ativo": false,
             "classe": "A",
-            "email": "",
+            "email": "leonardo@gmail.com",
             "genero": "MASCULINO",
             "niver": "13/04/1975",
             "nomeCompleto": "LEONARDO CARRARA",
@@ -8377,7 +8559,7 @@
             "apelido": "Leonardo Zamprogna",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "leonardo.zamprogna@gmail.com",
             "genero": "MASCULINO",
             "niver": "12/12/1998",
             "nomeCompleto": "LEONARDO ZAMPROGNA",
@@ -8389,7 +8571,7 @@
             "apelido": "Luciane Vieira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "luciane@gmail.com",
             "genero": "MASCULINO",
             "niver": "29/10/1976",
             "nomeCompleto": "LUCIANE VIEIRA",
@@ -8401,7 +8583,7 @@
             "apelido": "Luciano Cavalheiro",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "luciano@gmail.com",
             "genero": "MASCULINO",
             "niver": "04/11/1995",
             "nomeCompleto": "LUCIANO CAVALHEIRO",
@@ -8413,7 +8595,7 @@
             "apelido": "Luis Warkentin",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "luis@gmail.com",
             "genero": "MASCULINO",
             "niver": "06/09/1978",
             "nomeCompleto": "LUIS CARLOS WARKENTIN",
@@ -8425,7 +8607,7 @@
             "apelido": "Luiz Carlos",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "luiz@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "LUIZ CARLOS DE NOBREGA XAVIER",
@@ -8437,7 +8619,7 @@
             "apelido": "Luiza Martins",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "luiza@gmail.com",
             "genero": "MASCULINO",
             "niver": "17/04/1985",
             "nomeCompleto": "LUIZA M S MARTINS",
@@ -8449,7 +8631,7 @@
             "apelido": "Maico",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "maico@gmail.com",
             "genero": "MASCULINO",
             "niver": "31/08/1981",
             "nomeCompleto": "MAICO ALI ZEIN",
@@ -8461,7 +8643,7 @@
             "apelido": "Manu",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "manuela@gmail.com",
             "genero": "MASCULINO",
             "niver": "28/06/2000",
             "nomeCompleto": "MANUELA KROKER",
@@ -8473,7 +8655,7 @@
             "apelido": "Marcelo Silva",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "marcelo@gmail.com",
             "genero": "MASCULINO",
             "niver": "28/11/1975",
             "nomeCompleto": "MARCELO DA SILVA",
@@ -8485,7 +8667,7 @@
             "apelido": "Makoto",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "marcelo.makoto@gmail.com",
             "genero": "MASCULINO",
             "niver": "07/02/1975",
             "nomeCompleto": "MARCELO MAKOTO",
@@ -8497,7 +8679,7 @@
             "apelido": "Zoti",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "marcelo.zoti@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "MARCELO ZOTI",
@@ -8509,7 +8691,7 @@
             "apelido": "Marco Ribeiro",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "marco@gmail.com",
             "genero": "MASCULINO",
             "niver": "18/01/1978",
             "nomeCompleto": "MARCO RIBEIRO",
@@ -8521,7 +8703,7 @@
             "apelido": "Marcos Colombo",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "marcos@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/09/1969",
             "nomeCompleto": "MARCOS FERNANDO COLOMBO",
@@ -8533,7 +8715,7 @@
             "apelido": "Marcus Scauri",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "marcus@gmail.com",
             "genero": "MASCULINO",
             "niver": "09/08/1986",
             "nomeCompleto": "MARCUS SCAURI",
@@ -8545,7 +8727,7 @@
             "apelido": "Michele Moraes",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "michele@gmail.com",
             "genero": "MASCULINO",
             "niver": "02/09/1998",
             "nomeCompleto": "MICHELE MORAES",
@@ -8557,7 +8739,7 @@
             "apelido": "Natan",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "natan@gmail.com",
             "genero": "MASCULINO",
             "niver": "23/12/1998",
             "nomeCompleto": "NATAN ARAUJO",
@@ -8569,7 +8751,7 @@
             "apelido": "Nivaldo",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "nivaldo@gmail.com",
             "genero": "MASCULINO",
             "niver": "27/10/1970",
             "nomeCompleto": "NIVALDO PEREIRA",
@@ -8581,7 +8763,7 @@
             "apelido": "Pamela Balboa",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "pamela@gmail.com",
             "genero": "MASCULINO",
             "niver": "20/04/1984",
             "nomeCompleto": "PAMELA BALBOA",
@@ -8593,7 +8775,7 @@
             "apelido": "Paulinho",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "paulo@gmail.com",
             "genero": "MASCULINO",
             "niver": "29/06/1986",
             "nomeCompleto": "PAULO CARLOS DA CRUZ",
@@ -8605,7 +8787,7 @@
             "apelido": "Pedro Azevedo",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "pedro@gmail.com",
             "genero": "MASCULINO",
             "niver": "13/04/2000",
             "nomeCompleto": "PEDRO ALCATRAO DE AZEVEDO",
@@ -8617,7 +8799,7 @@
             "apelido": "Pedro Lachowski",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "pedro.lachowski@gmail.com",
             "genero": "MASCULINO",
             "niver": "08/06/1997",
             "nomeCompleto": "PEDRO MARTINS LACHOWSKI",
@@ -8629,7 +8811,7 @@
             "apelido": "Rafael Gregorio",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "rafael@gmail.com",
             "genero": "MASCULINO",
             "niver": "19/03/1991",
             "nomeCompleto": "RAFAEL GREGORIO",
@@ -8641,7 +8823,7 @@
             "apelido": "Raianne Kamiya",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "raianne@gmail.com",
             "genero": "MASCULINO",
             "niver": "31/07/2006",
             "nomeCompleto": "RAIANNE KAMIYA",
@@ -8653,7 +8835,7 @@
             "apelido": "Ricardo Lima",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "ricardo@gmail.com",
             "genero": "MASCULINO",
             "niver": "09/12/1996",
             "nomeCompleto": "RICARDO ALVES DE LIMA",
@@ -8665,7 +8847,7 @@
             "apelido": "Rildo",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "rildo@gmail.com",
             "genero": "MASCULINO",
             "niver": "08/07/1969",
             "nomeCompleto": "RILDO SANTOS",
@@ -8680,7 +8862,7 @@
             "apelido": "Robert Menendez",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "robert@gmail.com",
             "genero": "MASCULINO",
             "niver": "08/01/1990",
             "nomeCompleto": "ROBERT MENENDEZ",
@@ -8692,7 +8874,7 @@
             "apelido": "Robson Schneider",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "robson@gmail.com",
             "genero": "MASCULINO",
             "niver": "02/04/1982",
             "nomeCompleto": "ROBSON SCHNEIDER DA NATIVIDADE",
@@ -8704,7 +8886,7 @@
             "apelido": "Rodrigo Pereira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "rodrigo@gmail.com",
             "genero": "MASCULINO",
             "niver": "27/11/1998",
             "nomeCompleto": "RODRIGO ISAAK PEREIRA",
@@ -8716,7 +8898,7 @@
             "apelido": "Rodrigo Voj",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "rodrigo.vojciechovski@gmail.com",
             "genero": "MASCULINO",
             "niver": "23/03/1989",
             "nomeCompleto": "RODRIGO VOJCIECHOVSKI",
@@ -8728,7 +8910,7 @@
             "apelido": "Rodrigo Weich",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "rodrigo.weich@gmail.com",
             "genero": "MASCULINO",
             "niver": "20/03/1986",
             "nomeCompleto": "RODRIGO WEICH",
@@ -8740,7 +8922,7 @@
             "apelido": "Ronaldo Bitencourt",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "ronaldo@gmail.com",
             "genero": "MASCULINO",
             "niver": "02/03/1987",
             "nomeCompleto": "RONALDO BITENCOURT",
@@ -8752,7 +8934,7 @@
             "apelido": "Taborda",
             "ativo": true,
             "classe": "A",
-            "email": "ar@ar",
+            "email": "ronaldo.taborda@gmail.com",
             "genero": "MASCULINO",
             "niver": "26/05/1973",
             "nomeCompleto": "RONALDO TABORDA",
@@ -8764,7 +8946,7 @@
             "apelido": "Rony Duck",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "rony@gmail.com",
             "genero": "MASCULINO",
             "niver": "14/04/1970",
             "nomeCompleto": "RONY WILMAR DUCK",
@@ -8776,7 +8958,7 @@
             "apelido": "Silvane",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "silvane@gmail.com",
             "genero": "MASCULINO",
             "niver": "25/02/1973",
             "nomeCompleto": "SILVANE CORREA",
@@ -8788,7 +8970,7 @@
             "apelido": "Silvanio Pereira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "silvanio@gmail.com",
             "genero": "MASCULINO",
             "niver": "20/03/1971",
             "nomeCompleto": "SILVANIO PEREIRA FILHO",
@@ -8800,7 +8982,7 @@
             "apelido": "Stefany Ferreira",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "stefany@gmail.com",
             "genero": "MASCULINO",
             "niver": "07/05/1996",
             "nomeCompleto": "STEFANY RIBEIRO FERREIRA",
@@ -8812,7 +8994,7 @@
             "apelido": "Susan",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "susan@gmail.com",
             "genero": "MASCULINO",
             "niver": "30/10/1981",
             "nomeCompleto": "SUSAN AUGUST",
@@ -8824,7 +9006,7 @@
             "apelido": "Santos",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "teste@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "TESTE DA SILVA SANTOS",
@@ -8836,7 +9018,7 @@
             "apelido": "Thais Freitas",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "thais@gmail.com",
             "genero": "MASCULINO",
             "niver": "27/04/1995",
             "nomeCompleto": "THAIS FREITAS",
@@ -8848,7 +9030,7 @@
             "apelido": "Thomas August",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "thomas@gmail.com",
             "genero": "MASCULINO",
             "niver": "15/05/1981",
             "nomeCompleto": "THOMAS AUGUST",
@@ -8860,7 +9042,7 @@
             "apelido": "Thomas Warkentin",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "thomas.warkentin@gmail.com",
             "genero": "MASCULINO",
             "niver": "21/07/2008",
             "nomeCompleto": "THOMAS WARKENTIN",
@@ -8872,7 +9054,7 @@
             "apelido": "Timo",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "timo@gmail.com",
             "genero": "MASCULINO",
             "niver": "25/08/2008",
             "nomeCompleto": "TIMO AUGUST",
@@ -8884,7 +9066,7 @@
             "apelido": "Toni Olimpico",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "toni@gmail.com",
             "genero": "MASCULINO",
             "niver": "30/07/1978",
             "nomeCompleto": "TONI OLIMPICO",
@@ -8896,7 +9078,7 @@
             "apelido": "Buiu",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "valteir@gmail.com",
             "genero": "MASCULINO",
             "niver": "25/01/1977",
             "nomeCompleto": "VALTEIR ZACARIAS DE SOUZA",
@@ -8908,7 +9090,7 @@
             "apelido": "Vania",
             "ativo": true,
             "classe": "C",
-            "email": "vania@teste",
+            "email": "vania@gmail.com",
             "genero": "FEMININO",
             "niver": "04/10/1979",
             "nomeCompleto": "VANIA TABORDA",
@@ -8920,7 +9102,7 @@
             "apelido": "Veridiane Voj",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "veridiane@gmail.com",
             "genero": "MASCULINO",
             "niver": "08/04/1990",
             "nomeCompleto": "VERIDIANE BULLA VOJCIECHOVSKI",
@@ -8932,7 +9114,7 @@
             "apelido": "Victoria Zeni",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "victoria@gmail.com",
             "genero": "MASCULINO",
             "niver": "20/11/1998",
             "nomeCompleto": "VICTORIA ZENI LEONOR",
@@ -8944,7 +9126,7 @@
             "apelido": "Vitor Zamprogna",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "vitor@gmail.com",
             "genero": "MASCULINO",
             "niver": "19/03/1996",
             "nomeCompleto": "VITOR ZAMPROGNA",
@@ -8956,7 +9138,7 @@
             "apelido": "Vivianne Laverde",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "vivianne@gmail.com",
             "genero": "MASCULINO",
             "niver": "26/03/1990",
             "nomeCompleto": "VIVIANNE LAVERDE",
@@ -8968,7 +9150,7 @@
             "apelido": "Wilmar",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "wilmar@gmail.com",
             "genero": "MASCULINO",
             "niver": "28/06/1971",
             "nomeCompleto": "WILMAR KROKER",
@@ -8980,7 +9162,7 @@
             "apelido": "Yuri",
             "ativo": true,
             "classe": "C",
-            "email": "",
+            "email": "yuri@gmail.com",
             "genero": "MASCULINO",
             "niver": "13/09/1999",
             "nomeCompleto": "YURI HARDER",
@@ -8992,7 +9174,7 @@
             "apelido": "Teste",
             "ativo": true,
             "classe": "",
-            "email": "teste@teste",
+            "email": "teste.silva@gmail.com",
             "genero": "NAO_INFORMAR",
             "niver": "01/01/2001",
             "nomeCompleto": "TESTE DA SILVA",
@@ -9004,7 +9186,7 @@
             "apelido": "Alex",
             "ativo": true,
             "classe": "B",
-            "email": "a@a",
+            "email": "alex@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ALEX SOUZA",
@@ -9016,7 +9198,7 @@
             "apelido": "Federer",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "roger@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ROGER FEDERER",
@@ -9028,7 +9210,7 @@
             "apelido": "Murray",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "andy@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ANDY MURRAY",
@@ -9040,7 +9222,7 @@
             "apelido": "Del Potro",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "juan@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "JUAN MARTIN DEL POTRO",
@@ -9052,7 +9234,7 @@
             "apelido": "Verdasco",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "fernando.verdasco@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "FERNANDO VERDASCO",
@@ -9065,7 +9247,7 @@
             "apelido": "Nadal",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "rafael.nadal@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "RAFAEL NADAL",
@@ -9077,7 +9259,7 @@
             "apelido": "Djokovic",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "novak@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "NOVAK DJOKOVIC",
@@ -9089,7 +9271,7 @@
             "apelido": "Davydenko",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "nicolay@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "NICOLAY DAVYDENKO",
@@ -9101,7 +9283,7 @@
             "apelido": "Soderling",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "robin@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ROBIN SODERLING",
@@ -9113,7 +9295,7 @@
             "apelido": "Rafa",
             "ativo": true,
             "classe": "A",
-            "email": "a@a",
+            "email": "rafael.martins@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2000",
             "nomeCompleto": "RAFAEL MARTINS",
@@ -9753,7 +9935,7 @@
             "apelido": "Teste1",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "jogador@gmail.com",
             "genero": "NAO_INFORMAR",
             "niver": "",
             "nomeCompleto": "JOGADOR TESTE",
@@ -10013,7 +10195,7 @@
             "apelido": "Jogador-Teste",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "jogador@gmail.com",
             "genero": "NAO_INFORMAR",
             "niver": "01/01/2001",
             "nomeCompleto": "JOGADOR TESTE",
@@ -10487,11 +10669,9 @@
             "apelido": "Carlos",
             "ativo": true,
             "classe": "B",
-            "email": "",
-            "fcmToken": "fO_yrHbCd_8T2t7WvP5wl2:APA91bG9z5mnQh7tdOW5Tb-BYnu5X0BFwu40z84p6HuLG2Qc2Vpx7IADiv9W1bVdKXxt0rwGyDBKi4d4yHNf647s9Wed8OhNAFtVd-w_DqiA80DZlZWjNQU",
+            "email": "carlos@gmail.com",
             "fcmTokens": {
               "elos0X2aPudqFe2O5mtJAl:APA91bGl6htdVG9ervqZ5t9RW0AAGVZFKGRgO__b1yOR_OSOvloJL-BPF_7uhNBgz6o13qQtCcix5BlNw-7nrN9Bk6jALuUtZG-HhgcBC7l4-rQ5oKJjQ3I": true,
-              "fBAkvh5WScuBeOs6c6ABsd:APA91bH5sJRh68iAzSVXS4a6pvI0xBEGrtnAUxGpOMUngdepIkMXXR4tPaKFoYOvBSO4gGI_p92_h5nUwyEjpQVUk8VILq8XnE6644RJgbdNZcxzMmywSeg": true,
               "fO_yrHbCd_8T2t7WvP5wl2:APA91bG9z5mnQh7tdOW5Tb-BYnu5X0BFwu40z84p6HuLG2Qc2Vpx7IADiv9W1bVdKXxt0rwGyDBKi4d4yHNf647s9Wed8OhNAFtVd-w_DqiA80DZlZWjNQU": true,
               "fjicZVWf6Q6rvQz4PQzPNT:APA91bH7mX9fcCuODnd87Cwt3OdNwTeLBiHNn88Hwl5ywz5FSaKY710IubGtG2WyR7-ffkOhMUIGk-e4CltLkuguMVDsIhS7JmFdvkOf0gzZBrD09flGE0U": true,
               "fwNRElYa4VL5d_lS9vL-Zr:APA91bEZPjQR9Egb9XeWvtxzSRnQ7K_IAS_zRpg5qLt3leiX2WeM_j93H_NW3QcUigbx_zgdaMwV4TuyLDMfuSKHCbQKM8WSSO9onp2rpOVsnxKMhNdcR8A": true
@@ -10515,7 +10695,7 @@
             "apelido": "Lucas",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "lucas@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "LUCAS DEPENDENTE",
@@ -10527,7 +10707,7 @@
             "apelido": "Rildo",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "rildo@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "RILDO PROFESSOR",
@@ -10542,7 +10722,7 @@
             "apelido": "Vania",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "vania@gmail.com",
             "genero": "FEMININO",
             "niver": "01/01/2001",
             "nomeCompleto": "VANIA ARBITRA",
@@ -10558,7 +10738,7 @@
             "apelido": "Erick",
             "ativo": true,
             "classe": "",
-            "email": "",
+            "email": "erick@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ERICK MANUTENCAO",
@@ -10573,7 +10753,7 @@
             "apelido": "Simulado1",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "atleta@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ATLETA SIMULADO 1",
@@ -10593,7 +10773,7 @@
             "apelido": "Simulado2",
             "ativo": true,
             "classe": "B",
-            "email": "",
+            "email": "atleta.simulado@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2001",
             "nomeCompleto": "ATLETA SIMULADO 2",
@@ -12254,6 +12434,19 @@
               "usuarioId": "-P7xQSO1ekteNQdpy3so",
               "vinculo": "titular"
             }
+          },
+          "2026-12-19": {
+            "-P9DP-6Hp6Srw6-0w0Go": {
+              "entrada": 1797685510589,
+              "motivoSaida": "Saída manual",
+              "plataforma": "Android App",
+              "saida": 1797685516617,
+              "status": "offline",
+              "ultimaAtividade": 1797685510889,
+              "usuario": "CARLOS TITULAR",
+              "usuarioId": "-P7xQSO1ekteNQdpy3so",
+              "vinculo": "titular"
+            }
           }
         },
         "ranking": {
@@ -12338,13 +12531,6 @@
               "sim_atleta_2"
             ]
           }
-        },
-        "usuariosOnline": {
-          "GESTOR": {
-            "isGestor": true,
-            "lastSeen": 1797673794220,
-            "usuario": "Gestor Mestre"
-          }
         }
       }
     },
@@ -12393,7 +12579,7 @@
             "apelido": "Tester",
             "ativo": true,
             "classe": "A",
-            "email": "",
+            "email": "jogador@gmail.com",
             "genero": "MASCULINO",
             "niver": "01/01/2000",
             "nomeCompleto": "JOGADOR TESTE",
@@ -12502,1665 +12688,5 @@
         }
       }
     }
-  },
-  "sistemas": {
-    "cadastro": {
-      "apelidos": {
-        "Adriano Feitosa": true,
-        "Alessandro Xavier": true,
-        "Alexa": true,
-        "Alexandre Camargo": true,
-        "Alexandre Voj": true,
-        "Alice Duck": true,
-        "Alice Pereira": true,
-        "Aline Garcia": true,
-        "Aline Mazzant": true,
-        "Aline Sato": true,
-        "Allana Barbosa": true,
-        "Almir": true,
-        "Amora": true,
-        "An Alice": true,
-        "Ana Francisca": true,
-        "Ana Julia": true,
-        "Ana Maria Marinho": true,
-        "Ana Paula Pereira": true,
-        "Andre Guzik": true,
-        "Andreia Almeida": true,
-        "Arnold": true,
-        "Arthur Amorim": true,
-        "Arthur Warkentin": true,
-        "Avila": true,
-        "Ben August": true,
-        "Bernardo": true,
-        "Bianca": true,
-        "Bigode": true,
-        "Buiu": true,
-        "Caina Balboa": true,
-        "Caroline Charnei": true,
-        "Claudio Warkentin": true,
-        "Clodoaldo": true,
-        "Convidado": true,
-        "Cristina Pirachovski": true,
-        "Danielle Pereira": true,
-        "Davi Voj": true,
-        "Diego Paraiso": true,
-        "Diosnei": true,
-        "Doug": true,
-        "Dudu": true,
-        "Edemar": true,
-        "Edna Bittencourt": true,
-        "Elenilson": true,
-        "Elisa Voj": true,
-        "Erick": true,
-        "Fabiana": true,
-        "Fabio Batista": true,
-        "Federer": true,
-        "Felipe Mikuska": true,
-        "Felipe Muraski": true,
-        "Felipe Parente": true,
-        "Fernando Cavalheiro": true,
-        "Flavia Titon": true,
-        "Flavio Ferraz": true,
-        "Frank Fast": true,
-        "Frank Heinrichs": true,
-        "Gabriel Martins": true,
-        "Geraldo Junior": true,
-        "Gilson Oliveira": true,
-        "Giovani Lima": true,
-        "Gustavo Carvalho": true,
-        "Gustavo Ferraz": true,
-        "Helio Oliveira": true,
-        "Heloisa Silva": true,
-        "Henrique Santos": true,
-        "Isa": true,
-        "Isabelle Balboa": true,
-        "Ivan Balboa": true,
-        "Jaison": true,
-        "Jean Souza": true,
-        "Joao Bento": true,
-        "Joao Dario": true,
-        "Joao Francisco": true,
-        "Joao Maria": true,
-        "Josiane Kamiya": true,
-        "Julia Voj": true,
-        "Kaiser": true,
-        "Kauan": true,
-        "Leo Carrara": true,
-        "Leonardo Zamprogna": true,
-        "Lucas Titon": true,
-        "Luciane Vieira": true,
-        "Luciano Cavalheiro": true,
-        "Luis Warkentin": true,
-        "Luiz Carlos": true,
-        "Luiza Martins": true,
-        "Maico": true,
-        "Makoto": true,
-        "Manu": true,
-        "Marcelo Silva": true,
-        "Marco Ribeiro": true,
-        "Marcos Colombo": true,
-        "Marcus Scauri": true,
-        "Michele Moraes": true,
-        "Nadal": true,
-        "Natan": true,
-        "Nivaldo": true,
-        "Pamela Balboa": true,
-        "Paulinho": true,
-        "Pedro Azevedo": true,
-        "Pedro Lachowski": true,
-        "Rafael Gregorio": true,
-        "Raianne Kamiya": true,
-        "Ricardo Lima": true,
-        "Rildo": true,
-        "Robert Menendez": true,
-        "Robson Schneider": true,
-        "Rodrigo Pereira": true,
-        "Rodrigo Voj": true,
-        "Rodrigo Weich": true,
-        "Ronaldo Bitencourt": true,
-        "Rony Duck": true,
-        "Santos": true,
-        "Sidnei Novack": true,
-        "Silvane": true,
-        "Silvanio Pereira": true,
-        "Stefany Ferreira": true,
-        "Susan": true,
-        "Taborda": true,
-        "Thais Freitas": true,
-        "Thomas August": true,
-        "Thomas Warkentin": true,
-        "Timo": true,
-        "Toni Olimpico": true,
-        "Vania": true,
-        "Veridiane Voj": true,
-        "Victoria Zeni": true,
-        "Vitor Zamprogna": true,
-        "Vivianne Laverde": true,
-        "Wilmar": true,
-        "Xara": true,
-        "Yuri": true,
-        "Zoti": true
-      },
-      "jogadores": {
-        "ADRIANO GOMES FEITOSA": {
-          "apelido": "Adriano Feitosa",
-          "ativo": true,
-          "classe": "B",
-          "funcoes": {
-            "admin": false,
-            "arbitro": false,
-            "operador": false,
-            "professor": false
-          },
-          "niver": "01/01/2001",
-          "perfis": {
-            "Admin": true,
-            "Financeiro": true,
-            "Professor": true
-          },
-          "piramide": "38",
-          "socio": "titular"
-        },
-        "ALESSANDRO ROMERO XAVIER": {
-          "apelido": "Alessandro Xavier",
-          "ativo": true,
-          "classe": "C",
-          "niver": "04/04/1975",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "ALEXANDRA AVILA": {
-          "apelido": "Alexa",
-          "ativo": true,
-          "classe": "C",
-          "niver": "11/03/1975",
-          "perfis": {
-            "Árbitro": true
-          },
-          "piramide": "63",
-          "socio": "dependente"
-        },
-        "ALEXANDRE AVILA": {
-          "apelido": "Avila",
-          "classe": "C",
-          "niver": "21/09/1974",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "ALEXANDRE CAMARGO": {
-          "apelido": "Alexandre Camargo",
-          "ativo": true,
-          "classe": "C",
-          "niver": "21/03/1995",
-          "perfis": {
-            "Árbitro": true
-          },
-          "piramide": "",
-          "socio": "titular"
-        },
-        "ALEXANDRE VOJCIECHOVSKI": {
-          "apelido": "Alexandre Voj",
-          "classe": "C",
-          "niver": "08/12/2007",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "ALICE ALMEIDA PEREIRA": {
-          "apelido": "Alice Pereira",
-          "classe": "C",
-          "niver": "04/11/2016",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "ALICE DUCK": {
-          "apelido": "Alice Duck",
-          "classe": "B",
-          "niver": "25/02/1996",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "ALINE MULLER GARCIA": {
-          "apelido": "Aline Garcia",
-          "classe": "C",
-          "niver": "27/02/1990",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "ALINE SATO": {
-          "apelido": "Aline Sato",
-          "classe": "C",
-          "niver": "09/03/1990",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "ALINE SILVA MAZZANT": {
-          "apelido": "Aline Mazzant",
-          "classe": "C",
-          "niver": "21/06/1990",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "ALLANA BARBOSA": {
-          "apelido": "Allana Barbosa",
-          "classe": "B",
-          "niver": "13/04/1996",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "ALMIR ALVES DA CRUZ": {
-          "apelido": "Almir",
-          "classe": "A",
-          "niver": "10/07/1964",
-          "piramide": "8",
-          "socio": "titular"
-        },
-        "ANA FRANCISCA SANTOS": {
-          "apelido": "Ana Francisca",
-          "classe": "",
-          "jogosDeDuplasJogados": 0,
-          "niver": "01/01/2001",
-          "piramide": "65",
-          "socio": "titular",
-          "vitoriasEmDuplas": 0
-        },
-        "ANA JULIA MARTINS": {
-          "apelido": "Ana Julia",
-          "ativo": true,
-          "classe": "",
-          "jogosDeDuplasJogados": 0,
-          "niver": "01/01/2001",
-          "piramide": "82",
-          "socio": "titular",
-          "vitoriasEmDuplas": 0
-        },
-        "ANA LICE DOURADO": {
-          "apelido": "An Alice",
-          "ativo": true,
-          "classe": "",
-          "jogosDeDuplasJogados": 0,
-          "niver": "01/01/2001",
-          "piramide": "69",
-          "socio": "titular",
-          "vitoriasEmDuplas": 0
-        },
-        "ANA MARIA MARINHO GOMES": {
-          "apelido": "Ana Maria Marinho",
-          "ativo": true,
-          "classe": "C",
-          "jogosDeDuplasJogados": 0,
-          "niver": "01/01/2001",
-          "perfis": {
-            "Financeiro": true
-          },
-          "piramide": "81",
-          "socio": "titular",
-          "vitoriasEmDuplas": 0
-        },
-        "ANA PAULA KESSLER PEREIRA": {
-          "apelido": "Ana Paula Pereira",
-          "classe": "C",
-          "niver": "07/06/2000",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "ANDRE GUZIK": {
-          "apelido": "Andre Guzik",
-          "classe": "C",
-          "niver": "27/03/1997",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "ANDREIA ANSELMO DE ALMEIDA": {
-          "apelido": "Andreia Almeida",
-          "classe": "C",
-          "niver": "14/02/1996",
-          "piramide": "68",
-          "socio": "dependente"
-        },
-        "ARNOLD DUCK": {
-          "apelido": "Xara",
-          "classe": "B",
-          "niver": "01/01/1963",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "ARNOLD WINTER": {
-          "apelido": "Arnold",
-          "classe": "C",
-          "niver": "31/03/1970",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "ARTHUR AMORIM MODESTO": {
-          "apelido": "Arthur Amorim",
-          "classe": "C",
-          "niver": "10/03/1995",
-          "piramide": "25",
-          "socio": "titular"
-        },
-        "ARTHUR WARKENTIN": {
-          "apelido": "Arthur Warkentin",
-          "classe": "B",
-          "niver": "21/07/2008",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "BEN LUCCA AUGUST": {
-          "apelido": "Ben August",
-          "classe": "C",
-          "niver": "01/06/2011",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "BERNARDO CARRARA": {
-          "apelido": "Bernardo",
-          "classe": "A",
-          "niver": "29/09/2008",
-          "piramide": "3",
-          "socio": "dependente"
-        },
-        "BIANCA KROKER": {
-          "apelido": "Bianca",
-          "classe": "C",
-          "niver": "17/05/2002",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "CAINA BALBOA": {
-          "apelido": "Caina Balboa",
-          "classe": "B",
-          "niver": "03/09/2003",
-          "notificacoes": {
-            "-OmfzVtKveW21Ek-aH2W": {
-              "mensagem": "<h4 style=\"text-align:center; margin: 0 0 5px 0;\">Arbitragem Finalizada</h4><hr style=\"border: none; border-top: 1px solid #ddd; margin: 8px 0;\"><b>Data:</b> 02/03/2026<br><b>Decisão do Árbitro:</b> Finalizado<hr style=\"border: none; border-top: 1px solid #ddd; margin: 8px 0;\"><div class=\"placar-container\" style=\"font-size: 1em; line-height: 1.5;\"><div class=\"placar-row\"><span class=\"placar-posicao\">39</span><span class=\"placar-nome match-winner\">Amora</span><span class=\"placar-sets\"><span class=\"set-score winner\">6</span><span class=\"set-score winner\">6</span></span></div><div class=\"placar-row\"><span class=\"placar-posicao\">32</span><span class=\"placar-nome \">Caina Balboa</span><span class=\"placar-sets\"><span class=\"set-score \">4</span><span class=\"set-score \">0</span></span></div></div><p style=\"text-align: center; font-size: 0.8em; color: #888; margin-top: 15px;\">Informado por :<span class=\"break-mobile\"></span> Amora em 01/03/2026, 21:41.</p><br>O ranking foi atualizado.",
-              "tipo": "success"
-            }
-          },
-          "piramide": "39",
-          "socio": "dependente"
-        },
-        "CAROLINE CHARNEI": {
-          "apelido": "Caroline Charnei",
-          "classe": "C",
-          "niver": "16/07/1998",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "CLAUDIO WARKENTIN": {
-          "apelido": "Claudio Warkentin",
-          "classe": "A",
-          "niver": "11/06/1980",
-          "piramide": "6",
-          "socio": "titular"
-        },
-        "CLODOALDO MOREIRA": {
-          "apelido": "Clodoaldo",
-          "classe": "B",
-          "niver": "27/12/1970",
-          "piramide": "30",
-          "socio": "titular"
-        },
-        "CONVIDADO": {
-          "apelido": "Convidado",
-          "classe": "",
-          "niver": "01/01/2001",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "CRISTINA PIRACHOVSKI": {
-          "apelido": "Cristina Pirachovski",
-          "classe": "C",
-          "niver": "24/01/1987",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "DANIELLE ISAAK PEREIRA": {
-          "apelido": "Danielle Pereira",
-          "classe": "C",
-          "niver": "30/07/1979",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "DAVI VOJCIECHOVSKI": {
-          "apelido": "Davi Voj",
-          "classe": "C",
-          "niver": "26/10/2013",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "DIEGO MATIAS PARAISO": {
-          "apelido": "Diego Paraiso",
-          "classe": "A",
-          "niver": "13/11/1988",
-          "piramide": "10",
-          "socio": "titular"
-        },
-        "DIOSNEI KOMAN": {
-          "apelido": "Diosnei",
-          "classe": "C",
-          "niver": "21/09/1990",
-          "piramide": "27",
-          "socio": "titular"
-        },
-        "DOUGLAS S MARTINS": {
-          "apelido": "Doug",
-          "classe": "B",
-          "niver": "03/08/1984",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "EDEMAR TITSCHKOWSKI": {
-          "apelido": "Edemar",
-          "classe": "A",
-          "niver": "07/10/1957",
-          "piramide": "7",
-          "socio": "titular"
-        },
-        "EDNA BITTENCOURT": {
-          "apelido": "Edna Bittencourt",
-          "classe": "C",
-          "niver": "11/06/1997",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "EDNILSON RIBEIRO": {
-          "apelido": "Amora",
-          "ativo": true,
-          "classe": "A",
-          "funcoes": {
-            "admin": false,
-            "arbitro": false,
-            "operador": false,
-            "professor": false
-          },
-          "niver": "01/01/2001",
-          "piramide": "32",
-          "socio": "titular"
-        },
-        "EDUARDO BERGMAN": {
-          "apelido": "Dudu",
-          "classe": "C",
-          "niver": "30/07/1999",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "ELENILSON CARVALHO": {
-          "apelido": "Elenilson",
-          "classe": "",
-          "niver": "01/01/2001",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "ELISA BULLA VOJCIECHOVSKI": {
-          "apelido": "Elisa Voj",
-          "classe": "C",
-          "niver": "27/10/2016",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "ERICK CLUBE": {
-          "apelido": "Erick",
-          "ativo": true,
-          "classe": "",
-          "niver": "01/01/2001",
-          "perfis": {
-            "Manutenção": true
-          },
-          "piramide": "",
-          "socio": "visitante"
-        },
-        "FABIANA VILLATORRE": {
-          "apelido": "Fabiana",
-          "classe": "C",
-          "niver": "10/12/1985",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "FABIO BATISTA": {
-          "apelido": "Fabio Batista",
-          "classe": "C",
-          "niver": "07/05/1980",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "FELIPE ANDRADE PARENTE": {
-          "apelido": "Felipe Parente",
-          "classe": "B",
-          "niver": "21/05/1979",
-          "piramide": "20",
-          "socio": "titular"
-        },
-        "FELIPE MIKUSKA": {
-          "apelido": "Felipe Mikuska",
-          "classe": "B",
-          "niver": "25/09/1991",
-          "piramide": "24",
-          "socio": "titular"
-        },
-        "FELIPE PRETTO MURASKI": {
-          "apelido": "Felipe Muraski",
-          "classe": "C",
-          "niver": "14/04/1983",
-          "piramide": "16",
-          "socio": "titular"
-        },
-        "FERNANDO LEONARDO CAVALHEIRO": {
-          "apelido": "Fernando Cavalheiro",
-          "classe": "C",
-          "niver": "14/04/2000",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "FLAVIA AVILA TITON": {
-          "apelido": "Flavia Titon",
-          "classe": "C",
-          "niver": "07/10/1996",
-          "piramide": "61",
-          "socio": "dependente"
-        },
-        "FLAVIO FERRAZ": {
-          "apelido": "Flavio Ferraz",
-          "classe": "A",
-          "jogosDeDuplasJogados": 0,
-          "niver": "27/03/1972",
-          "piramide": "",
-          "socio": "titular",
-          "vitoriasEmDuplas": 0
-        },
-        "FRANK FAST": {
-          "apelido": "Frank Fast",
-          "classe": "A",
-          "jogosDeDuplasJogados": 0,
-          "niver": "01/01/2001",
-          "piramide": "",
-          "socio": "titular",
-          "vitoriasEmDuplas": 0
-        },
-        "FRANK HEINRICHS": {
-          "apelido": "Frank Heinrichs",
-          "classe": "C",
-          "niver": "27/06/1980",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "GABRIEL MARTINS LACHOWSKI": {
-          "apelido": "Gabriel Martins",
-          "classe": "B",
-          "niver": "06/06/1995",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "GERALDO SOARES JUNIOR": {
-          "apelido": "Geraldo Junior",
-          "classe": "C",
-          "niver": "02/05/1998",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "GILSON OLIVEIRA": {
-          "apelido": "Gilson Oliveira",
-          "classe": "C",
-          "niver": "11/07/1967",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "GIOVANI SOARES DE LIMA": {
-          "apelido": "Giovani Lima",
-          "classe": "B",
-          "niver": "23/07/1991",
-          "piramide": "33",
-          "socio": "titular"
-        },
-        "GUSTAVO CARVALHO": {
-          "apelido": "Gustavo Carvalho",
-          "ativo": true,
-          "classe": "A",
-          "niver": "01/01/2001",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "GUSTAVO FERRAZ": {
-          "apelido": "Gustavo Ferraz",
-          "classe": "A",
-          "niver": "16/06/1977",
-          "piramide": "4",
-          "socio": "titular"
-        },
-        "HELIO LEANDRO DE OLIVEIRA": {
-          "apelido": "Helio Oliveira",
-          "classe": "B",
-          "niver": "24/10/1984",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "HELOISA VIEIRA DA SILVA": {
-          "apelido": "Heloisa Silva",
-          "classe": "C",
-          "niver": "18/10/2008",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "HENRIQUE SANTOS": {
-          "apelido": "Henrique Santos",
-          "classe": "C",
-          "niver": "11/12/2011",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "ISABELA REICHARDT": {
-          "apelido": "Isa",
-          "classe": "C",
-          "niver": "02/06/1995",
-          "piramide": "66",
-          "socio": "dependente"
-        },
-        "ISABELLE BALBOA": {
-          "apelido": "Isabelle Balboa",
-          "classe": "C",
-          "niver": "06/09/2006",
-          "piramide": "62",
-          "socio": "dependente"
-        },
-        "IVAN BALBOA": {
-          "apelido": "Ivan Balboa",
-          "classe": "A",
-          "niver": "07/09/1981",
-          "piramide": "19",
-          "socio": "titular"
-        },
-        "JAISON URLIAN KLUG": {
-          "apelido": "Jaison",
-          "classe": "B",
-          "niver": "08/01/1981",
-          "piramide": "26",
-          "socio": "titular"
-        },
-        "JEAN CARLO DE SOUZA": {
-          "apelido": "Jean Souza",
-          "classe": "A",
-          "niver": "25/06/1982",
-          "piramide": "11",
-          "socio": "titular"
-        },
-        "JOAO BENTO PEREIRA": {
-          "apelido": "Joao Bento",
-          "classe": "",
-          "niver": "01/01/2001",
-          "piramide": "93",
-          "socio": "titular"
-        },
-        "JOAO DARIO DINIZ": {
-          "apelido": "Joao Dario",
-          "classe": "",
-          "niver": "01/01/2001",
-          "piramide": "94",
-          "socio": "titular"
-        },
-        "JOAO FRANCISCO DA SILVA": {
-          "apelido": "Joao Francisco",
-          "classe": "",
-          "niver": "01/01/2001",
-          "piramide": "92",
-          "socio": "titular"
-        },
-        "JOAO MARIA SOBRINHO": {
-          "apelido": "Joao Maria",
-          "classe": "",
-          "niver": "01/01/2001",
-          "piramide": "95",
-          "socio": "titular"
-        },
-        "JOAO PAULO DA SILVA VIEIRA": {
-          "apelido": "Bigode",
-          "classe": "B",
-          "niver": "12/06/1994",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "JOAO PAULO KAISER": {
-          "apelido": "Kaiser",
-          "classe": "C",
-          "niver": "19/07/1994",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "JOSIANE TEREZINHA KAMIYA": {
-          "apelido": "Josiane Kamiya",
-          "classe": "C",
-          "niver": "19/09/1975",
-          "piramide": "70",
-          "socio": "dependente"
-        },
-        "JULIA BULLA VOJCIECHOVSKI": {
-          "apelido": "Julia Voj",
-          "classe": "C",
-          "niver": "05/05/2008",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "KAUAN": {
-          "apelido": "Kauan",
-          "ativo": true,
-          "classe": "C",
-          "niver": "07/03/1990",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "LEONARDO CARRARA": {
-          "apelido": "Leo Carrara",
-          "ativo": false,
-          "classe": "A",
-          "jogosDeDuplasJogados": 0,
-          "niver": "13/04/1975",
-          "perfis": {
-            "Árbitro": true
-          },
-          "piramide": "14",
-          "socio": "titular",
-          "vitoriasEmDuplas": 0
-        },
-        "LEONARDO ZAMPROGNA": {
-          "apelido": "Leonardo Zamprogna",
-          "classe": "B",
-          "niver": "12/12/1998",
-          "piramide": "31",
-          "socio": "titular"
-        },
-        "LUCAS SETIM TITON": {
-          "apelido": "Lucas Titon",
-          "classe": "B",
-          "jogosDeDuplasJogados": 0,
-          "niver": "07/07/1996",
-          "piramide": "29",
-          "socio": "titular",
-          "vitoriasEmDuplas": 0
-        },
-        "LUCIANE VIEIRA": {
-          "apelido": "Luciane Vieira",
-          "classe": "C",
-          "niver": "29/10/1976",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "LUCIANO CAVALHEIRO": {
-          "apelido": "Luciano Cavalheiro",
-          "classe": "C",
-          "niver": "04/11/1995",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "LUIS CARLOS WARKENTIN": {
-          "apelido": "Luis Warkentin",
-          "classe": "A",
-          "niver": "06/09/1978",
-          "piramide": "9",
-          "socio": "titular"
-        },
-        "LUIZ CARLOS DE NOBREGA XAVIER": {
-          "apelido": "Luiz Carlos",
-          "classe": "A",
-          "niver": "01/01/2001",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "LUIZA M S MARTINS": {
-          "apelido": "Luiza Martins",
-          "classe": "C",
-          "niver": "17/04/1985",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "MAICO ALI ZEIN": {
-          "apelido": "Maico",
-          "classe": "C",
-          "niver": "31/08/1981",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "MANUELA KROKER": {
-          "apelido": "Manu",
-          "classe": "C",
-          "niver": "28/06/2000",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "MARCELO DA SILVA": {
-          "apelido": "Marcelo Silva",
-          "classe": "B",
-          "niver": "28/11/1975",
-          "piramide": "23",
-          "socio": "titular"
-        },
-        "MARCELO MAKOTO": {
-          "apelido": "Makoto",
-          "classe": "A",
-          "niver": "07/02/1975",
-          "piramide": "2",
-          "socio": "titular"
-        },
-        "MARCELO ZOTI": {
-          "apelido": "Zoti",
-          "ativo": true,
-          "classe": "",
-          "niver": "01/01/2001",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "MARCO RIBEIRO": {
-          "apelido": "Marco Ribeiro",
-          "classe": "A",
-          "jogosDeDuplasJogados": 0,
-          "niver": "18/01/1978",
-          "piramide": "13",
-          "socio": "titular",
-          "vitoriasEmDuplas": 0
-        },
-        "MARCOS FERNANDO COLOMBO": {
-          "apelido": "Marcos Colombo",
-          "classe": "C",
-          "niver": "01/09/1969",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "MARCUS SCAURI": {
-          "apelido": "Marcus Scauri",
-          "classe": "C",
-          "niver": "09/08/1986",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "MICHELE MORAES": {
-          "apelido": "Michele Moraes",
-          "classe": "C",
-          "niver": "02/09/1998",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "NATAN ARAUJO": {
-          "apelido": "Natan",
-          "classe": "A",
-          "niver": "23/12/1998",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "NIVALDO PEREIRA": {
-          "apelido": "Nivaldo",
-          "classe": "A",
-          "jogosDeDuplasJogados": 0,
-          "niver": "27/10/1970",
-          "piramide": "15",
-          "socio": "titular",
-          "vitoriasEmDuplas": 0
-        },
-        "PAMELA BALBOA": {
-          "apelido": "Pamela Balboa",
-          "classe": "C",
-          "niver": "20/04/1984",
-          "piramide": "64",
-          "socio": "dependente"
-        },
-        "PAULO CARLOS DA CRUZ": {
-          "apelido": "Paulinho",
-          "classe": "B",
-          "niver": "29/06/1986",
-          "piramide": "17",
-          "socio": "titular"
-        },
-        "PEDRO ALCATRAO DE AZEVEDO": {
-          "apelido": "Pedro Azevedo",
-          "classe": "C",
-          "niver": "13/04/2000",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "PEDRO MARTINS LACHOWSKI": {
-          "apelido": "Pedro Lachowski",
-          "classe": "C",
-          "niver": "08/06/1997",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "RAFAEL GREGORIO": {
-          "apelido": "Rafael Gregorio",
-          "classe": "B",
-          "niver": "19/03/1991",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "RAFAL NADAL DE SOUZA": {
-          "apelido": "Nadal",
-          "classe": "A",
-          "niver": "01/01/2001",
-          "piramide": "91",
-          "socio": "titular"
-        },
-        "RAIANNE KAMIYA": {
-          "apelido": "Raianne Kamiya",
-          "classe": "C",
-          "niver": "31/07/2006",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "RICARDO ALVES DE LIMA": {
-          "apelido": "Ricardo Lima",
-          "classe": "C",
-          "niver": "09/12/1996",
-          "piramide": "35",
-          "socio": "titular"
-        },
-        "RILDO SANTOS": {
-          "apelido": "Rildo",
-          "classe": "A",
-          "niver": "08/07/1969",
-          "perfis": {
-            "Professor": true
-          },
-          "piramide": "",
-          "socio": "titular"
-        },
-        "ROBERT MENENDEZ": {
-          "apelido": "Robert Menendez",
-          "classe": "C",
-          "niver": "08/01/1990",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "ROBSON SCHNEIDER DA NATIVIDADE": {
-          "apelido": "Robson Schneider",
-          "classe": "A",
-          "niver": "02/04/1982",
-          "piramide": "28",
-          "socio": "titular"
-        },
-        "RODRIGO ISAAK PEREIRA": {
-          "apelido": "Rodrigo Pereira",
-          "classe": "C",
-          "niver": "27/11/1998",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "RODRIGO VOJCIECHOVSKI": {
-          "apelido": "Rodrigo Voj",
-          "classe": "B",
-          "niver": "23/03/1989",
-          "piramide": "37",
-          "socio": "titular"
-        },
-        "RODRIGO WEICH": {
-          "apelido": "Rodrigo Weich",
-          "classe": "B",
-          "niver": "20/03/1986",
-          "piramide": "18",
-          "socio": "titular"
-        },
-        "ROGER FEDERER": {
-          "apelido": "Federer",
-          "classe": "A",
-          "niver": "01/01/2001",
-          "piramide": "92",
-          "socio": "titular"
-        },
-        "RONALDO BITENCOURT": {
-          "apelido": "Ronaldo Bitencourt",
-          "classe": "B",
-          "niver": "02/03/1987",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "RONALDO TABORDA": {
-          "apelido": "Taborda",
-          "classe": "A",
-          "funcoes": {
-            "admin": false,
-            "arbitro": false,
-            "operador": false,
-            "professor": false
-          },
-          "jogosDeDuplasJogados": 0,
-          "niver": "26/05/1973",
-          "perfis": {
-            "Admin": true
-          },
-          "piramide": "1",
-          "socio": "titular",
-          "vitoriasEmDuplas": 0
-        },
-        "RONY WILMAR DUCK": {
-          "apelido": "Rony Duck",
-          "classe": "B",
-          "niver": "14/04/1970",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "SIDNEI NOVACK JUNIOR": {
-          "apelido": "Sidnei Novack",
-          "classe": "B",
-          "niver": "02/07/1994",
-          "piramide": "5",
-          "socio": "titular"
-        },
-        "SILVANE CORREA": {
-          "apelido": "Silvane",
-          "classe": "C",
-          "niver": "25/02/1973",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "SILVANIO PEREIRA FILHO": {
-          "apelido": "Silvanio Pereira",
-          "classe": "C",
-          "niver": "20/03/1971",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "STEFANY RIBEIRO FERREIRA": {
-          "apelido": "Stefany Ferreira",
-          "classe": "C",
-          "niver": "07/05/1996",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "SUSAN AUGUST": {
-          "apelido": "Susan",
-          "classe": "C",
-          "niver": "30/10/1981",
-          "piramide": "83",
-          "socio": "dependente"
-        },
-        "TESTE DA SILVA SANTOS": {
-          "apelido": "Santos",
-          "classe": "",
-          "niver": "01/01/2001",
-          "piramide": "",
-          "socio": "visitante"
-        },
-        "THAIS FREITAS": {
-          "apelido": "Thais Freitas",
-          "classe": "C",
-          "niver": "27/04/1995",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "THOMAS AUGUST": {
-          "apelido": "Thomas August",
-          "classe": "C",
-          "niver": "15/05/1981",
-          "piramide": "22",
-          "socio": "titular"
-        },
-        "THOMAS WARKENTIN": {
-          "apelido": "Thomas Warkentin",
-          "classe": "B",
-          "niver": "21/07/2008",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "TIMO AUGUST": {
-          "apelido": "Timo",
-          "classe": "C",
-          "niver": "25/08/2008",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "TONI OLIMPICO": {
-          "apelido": "Toni Olimpico",
-          "classe": "",
-          "niver": "30/07/1978",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "VALTEIR ZACARIAS DE SOUZA": {
-          "apelido": "Buiu",
-          "classe": "B",
-          "niver": "25/01/1977",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "VANIA TABORDA": {
-          "apelido": "Vania",
-          "ativo": true,
-          "classe": "C",
-          "niver": "04/10/1979",
-          "perfis": {
-            "Admin": true,
-            "Professor": true
-          },
-          "piramide": "84",
-          "socio": "titular"
-        },
-        "VERIDIANE BULLA VOJCIECHOVSKI": {
-          "apelido": "Veridiane Voj",
-          "classe": "B",
-          "niver": "08/04/1990",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "VICTORIA ZENI LEONOR": {
-          "apelido": "Victoria Zeni",
-          "classe": "B",
-          "niver": "20/11/1998",
-          "piramide": "67",
-          "socio": "dependente"
-        },
-        "VITOR ZAMPROGNA": {
-          "apelido": "Vitor Zamprogna",
-          "classe": "B",
-          "niver": "19/03/1996",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "VIVIANNE LAVERDE": {
-          "apelido": "Vivianne Laverde",
-          "classe": "C",
-          "niver": "26/03/1990",
-          "piramide": "",
-          "socio": "dependente"
-        },
-        "WILMAR KROKER": {
-          "apelido": "Wilmar",
-          "classe": "C",
-          "niver": "28/06/1971",
-          "piramide": "",
-          "socio": "titular"
-        },
-        "YURI HARDER": {
-          "apelido": "Yuri",
-          "classe": "C",
-          "niver": "13/09/1999",
-          "piramide": "",
-          "socio": "titular"
-        }
-      }
-    },
-    "config": {
-      "Abrir": true,
-      "DiasLimpezaLogs": 7,
-      "DiasParaLimpar": 2,
-      "Horarios": {
-        "Aulas": {
-          "Quadra1": {
-            "Ativo": true,
-            "Professor": "Vania"
-          },
-          "Quadra2": {
-            "Ativo": true,
-            "Grade": {
-              "3_7": true,
-              "3_8": true,
-              "3_9": true
-            },
-            "Professor": "Adriano feitosa"
-          },
-          "Quadra3": {
-            "Ativo": true,
-            "Grade": {
-              "1_10": true,
-              "1_6": true,
-              "1_7": true,
-              "1_8": true,
-              "1_9": true,
-              "5_6": true,
-              "5_7": true
-            },
-            "Professor": "Rildo"
-          }
-        },
-        "Convidados": {
-          "Ativo": true,
-          "Quadra1": {
-            "Ativa": true,
-            "Grade": {
-              "6_10": true,
-              "6_11": true,
-              "6_12": true,
-              "6_7": true,
-              "6_8": true,
-              "6_9": true,
-              "7_10": true,
-              "7_11": true,
-              "7_12": true,
-              "7_8": true,
-              "7_9": true
-            }
-          },
-          "Quadra2": {
-            "Ativa": false
-          },
-          "Quadra3": {
-            "Ativa": true
-          },
-          "Recebedor": "Ana Maria Marinho",
-          "Taxa": "15,00",
-          "Whatsapp": "(41) 99917-6972"
-        },
-        "Duplas": {
-          "Ativo": true,
-          "Quadra1": {
-            "Ativo": true,
-            "Grade": {
-              "1_8": true,
-              "1_9": true,
-              "3_8": true,
-              "3_9": true,
-              "5_8": true,
-              "5_9": true
-            }
-          },
-          "Quadra2": {
-            "Ativo": false
-          },
-          "Quadra3": {
-            "Ativo": true
-          },
-          "Ranking": true
-        },
-        "Especiais": {
-          "especial_1766961209879": {
-            "ativo": true,
-            "dias": {
-              "2025-12-22": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2025-12-23": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2025-12-24": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "fechado"
-              },
-              "2025-12-25": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "fechado"
-              },
-              "2025-12-26": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2025-12-27": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2025-12-28": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2025-12-29": {
-                "abertura": "08:00",
-                "fechamento": "18:00",
-                "status": "aberto"
-              },
-              "2025-12-30": {
-                "abertura": "08:00",
-                "fechamento": "13:00",
-                "status": "aberto"
-              },
-              "2025-12-31": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2026-01-01": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "fechado"
-              },
-              "2026-01-02": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2026-01-03": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2026-01-04": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2026-01-05": {
-                "abertura": "08:00",
-                "fechamento": "15:00",
-                "status": "aberto"
-              },
-              "2026-01-06": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2026-01-07": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2026-01-08": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2026-01-09": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2026-01-10": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2026-01-11": {
-                "abertura": "08:00",
-                "fechamento": "15:00",
-                "status": "aberto"
-              }
-            },
-            "fim": "2026-01-11",
-            "inicio": "2025-12-22",
-            "titulo": "Recesso de Natal Ano Novo"
-          },
-          "especial_1771033636818": {
-            "ativo": false,
-            "dias": {
-              "2026-02-16": {
-                "abertura": "08:00",
-                "fechamento": "11:00",
-                "status": "aberto"
-              },
-              "2026-02-17": {
-                "abertura": "08:00",
-                "fechamento": "12:00",
-                "status": "aberto"
-              },
-              "2026-02-18": {
-                "abertura": "08:00",
-                "fechamento": "12:00",
-                "status": "aberto"
-              }
-            },
-            "fim": "2026-02-18",
-            "inicio": "2026-02-16",
-            "titulo": "teste"
-          },
-          "especial_1771428704105": {
-            "ativo": true,
-            "dias": {
-              "2026-02-15": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              },
-              "2026-02-16": {
-                "abertura": "08:00",
-                "fechamento": "23:00",
-                "status": "aberto"
-              },
-              "2026-02-17": {
-                "abertura": "08:00",
-                "fechamento": "23:00",
-                "status": "aberto"
-              },
-              "2026-02-18": {
-                "abertura": "10:00",
-                "fechamento": "23:00",
-                "status": "aberto"
-              },
-              "2026-02-19": {
-                "abertura": "08:00",
-                "fechamento": "23:00",
-                "status": "aberto"
-              },
-              "2026-02-20": {
-                "abertura": "06:00",
-                "fechamento": "23:00",
-                "status": "aberto"
-              },
-              "2026-02-21": {
-                "abertura": "08:00",
-                "fechamento": "21:00",
-                "status": "aberto"
-              }
-            },
-            "fim": "2026-02-21",
-            "inicio": "2026-02-15",
-            "titulo": "Carnavak"
-          },
-          "especial_1772153485587": {
-            "ativo": false,
-            "dias": {
-              "2026-02-27": {
-                "abertura": "08:00",
-                "fechamento": "17:00",
-                "status": "fechado"
-              }
-            },
-            "fim": "2026-02-27",
-            "inicio": "2026-02-27",
-            "titulo": "encontro da piramide"
-          },
-          "especial_1777833378128": {
-            "ativo": false,
-            "dias": {
-              "2026-05-04": {
-                "abertura": "12:00",
-                "fechamento": "17:00",
-                "status": "aberto"
-              }
-            },
-            "fim": "2026-05-04",
-            "inicio": "2026-05-04",
-            "titulo": "teste"
-          }
-        },
-        "Padrao": [
-          null,
-          {
-            "abertura": "06:00",
-            "fechamento": "23:00",
-            "status": "aberto"
-          },
-          {
-            "abertura": "06:00",
-            "fechamento": "23:00",
-            "status": "aberto"
-          },
-          {
-            "abertura": "06:00",
-            "fechamento": "23:00",
-            "status": "aberto"
-          },
-          {
-            "abertura": "06:00",
-            "fechamento": "23:00",
-            "status": "aberto"
-          },
-          {
-            "abertura": "06:00",
-            "fechamento": "23:00",
-            "status": "aberto"
-          },
-          {
-            "abertura": "07:00",
-            "fechamento": "21:00",
-            "status": "aberto"
-          },
-          {
-            "abertura": "08:00",
-            "fechamento": "17:00",
-            "status": "aberto"
-          }
-        ],
-        "Piramide": {
-          "Ativo": true,
-          "Fim": "2026-02-27",
-          "Inicio": "2026-02-20",
-          "Quadra1": {
-            "Ativa": true,
-            "Grade": {
-              "1_17": true,
-              "1_18": true,
-              "1_6": true,
-              "2_6": true,
-              "3_6": true,
-              "4_6": true,
-              "5_6": true,
-              "5_7": true
-            }
-          },
-          "Quadra2": {
-            "Ativa": true
-          },
-          "Quadra3": {
-            "Ativa": true,
-            "Grade": {
-              "1_17": true,
-              "1_18": true
-            }
-          },
-          "Ranking": false
-        }
-      },
-      "LimpezaMural": 3,
-      "OrganizadorEdicao": true,
-      "OtimizacaoHorarios": {
-        "ativa": true,
-        "quadras": {
-          "Quadra-1": true,
-          "Quadra-2": false,
-          "Quadra-3": false
-        }
-      },
-      "Perfis": {
-        "Admin": {
-          "descricao": "Super Usuário Padrão",
-          "permissoes": {
-            "super_admin": true
-          }
-        },
-        "Financeiro": {
-          "abreviacao": "Financ",
-          "cor": "#007bff",
-          "descricao": "Criado via Configurações",
-          "permissoes": {
-            "acesso_config": true,
-            "controle_quadras": false,
-            "gerir_reservas": false,
-            "gestao_jogadores": false,
-            "gestor_aulas": false,
-            "gestor_torneios": false,
-            "super_admin": false
-          }
-        },
-        "Manutenção": {
-          "abreviacao": "Manut",
-          "cor": "#6f42c1",
-          "descricao": "Criado via Configurações",
-          "permissoes": {
-            "acesso_config": false,
-            "controle_quadras": true,
-            "gerir_reservas": false,
-            "gestao_jogadores": false,
-            "gestor_aulas": false,
-            "gestor_torneios": false,
-            "super_admin": false
-          }
-        },
-        "Operador": {
-          "abreviacao": "Oper",
-          "cor": "#007bff",
-          "descricao": "Criado via Configurações",
-          "permissoes": {
-            "acesso_config": false,
-            "controle_quadras": true,
-            "gerir_reservas": true,
-            "gestao_jogadores": false,
-            "gestor_aulas": false,
-            "gestor_torneios": false,
-            "super_admin": false
-          }
-        },
-        "Professor": {
-          "abreviacao": "Prof",
-          "cor": "#406687",
-          "descricao": "Criado via Configurações",
-          "permissoes": {
-            "acesso_config": true,
-            "controle_quadras": false,
-            "gerir_reservas": false,
-            "gestao_jogadores": false,
-            "gestor_aulas": true,
-            "gestor_torneios": false,
-            "super_admin": false
-          }
-        },
-        "Árbitro": {
-          "abreviacao": "Árbitro",
-          "cor": "#fd7e14",
-          "descricao": "Criado via Configurações",
-          "permissoes": {
-            "acesso_config": false,
-            "controle_quadras": false,
-            "gerir_reservas": false,
-            "gestao_jogadores": false,
-            "gestor_aulas": false,
-            "gestor_torneios": true,
-            "super_admin": false
-          }
-        }
-      },
-      "Professor": "Admin",
-      "Quadras": {
-        "Quadra1": "liberada",
-        "Quadra2": "interditada",
-        "Quadra3": "liberada"
-      },
-      "ReservasPorConfirmacao": true,
-      "githubToken": "***SEGREDO_REMOVIDO***",
-      "horasParaExpirar": 3
-    },
-    "mensagens": {
-      "-OlJKvjsPs0L_ar_iFpA": {
-        "ativo": true,
-        "autor": "ADRIANO GOMES FEITOSA (Admin)",
-        "data_envio": 1770941562051,
-        "id": "-OlJKvjsPs0L_ar_iFpA",
-        "texto": "Nao percam!",
-        "titulo": "Torneio da Amizade"
-      },
-      "-Ome7Hrff7YvCUdlyzDO": {
-        "ativo": true,
-        "autor": "RONALDO TABORDA (Admin)",
-        "data_envio": 1772380827263,
-        "id": "-Ome7Hrff7YvCUdlyzDO",
-        "texto": "aguardem noticias!",
-        "titulo": "Jantar da amizade"
-      },
-      "-Omoo1IeEWMa1twwlyIj": {
-        "ativo": true,
-        "autor": "VANIA TABORDA (Admin)",
-        "data_envio": 1772560065963,
-        "id": "-Omoo1IeEWMa1twwlyIj",
-        "texto": "Oi",
-        "titulo": "Teste"
-      },
-      "-Omoo821Z0DXTQckXJ4R": {
-        "ativo": true,
-        "autor": "VANIA TABORDA (Admin)",
-        "data_envio": 1772560093845,
-        "id": "-Omoo821Z0DXTQckXJ4R",
-        "texto": "Teste",
-        "titulo": "Novo"
-      }
-    },
-    "version": "v2.2.4"
   }
 }
